@@ -117,7 +117,13 @@ namespace AIOSflix.Core.Data
                     var n = Str(e["name"]);
                     if (n != null) extras.Add(new CatalogExtra(n, Bool(e["isRequired"]), Strings(e["options"])));
                 }
-            return new CatalogDef(type, id, Str(c["name"]) ?? id, extras);
+            // legacy manifests: extraSupported (names) / extraRequired (names), when "extra" lacks the name
+            var required = Strings(c["extraRequired"]) ?? new List<string>();
+            foreach (var n in Strings(c["extraSupported"]) ?? new List<string>())
+                if (!extras.Any(x => x.Name == n)) extras.Add(new CatalogExtra(n, required.Contains(n), null));
+            foreach (var n in required)
+                if (!extras.Any(x => x.Name == n)) extras.Add(new CatalogExtra(n, true, null));
+            return new CatalogDef(type, id, Str(c["name"]) ?? id, extras, Bool(c["onlyOnDiscover"]));
         }
 
         public static IReadOnlyList<CatalogDef> Catalogs(JToken t)
@@ -216,6 +222,14 @@ namespace AIOSflix.Core.Data
         }
 
         /// <summary>HTTP 200 with {err}/{error} instead of metas is an error (AioException Server), not an empty catalog.</summary>
+        public static CatalogPage CatalogPage(string text)
+        {
+            var metas = Metas(text);
+            var o = (JObject)Parse(text);
+            return new CatalogPage(metas, metas.Count >= Data.CatalogPage.PageSize,
+                Int(o["cacheMaxAge"]), Int(o["staleRevalidate"]), Int(o["staleError"]));
+        }
+
         public static IReadOnlyList<MetaPreview> Metas(string text)
         {
             var o = Parse(text) as JObject ?? throw Bad("not an object");

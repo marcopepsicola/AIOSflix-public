@@ -218,7 +218,7 @@ namespace AIOSflix.Core.Tests
             Assert.Equal(7, profiles.Count);
             var op = await ds.OpenAsync(profiles[0], default);
             var cats = await ds.GetCatalogsAsync(op, default);
-            Assert.Equal(8, cats.Count); // 7 + the Top 10 row (10 items)
+            Assert.Equal(9, cats.Count); // 7 + the two Top 10 rows (10 items each)
             foreach (var cat in cats)
             {
                 var metas = await ds.GetMetasAsync(op, cat, 0, default);

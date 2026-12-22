@@ -78,6 +78,17 @@ public class FocusTests
     }
 
     [Fact]
+    public void EnterTopBarThenDownReturnsToSameRowAndColumn()
+    {
+        var r = new RowsOfRows(new[] { 4, 4 }, new TopBar(5));
+        r.Move(Direction.Down); r.Move(Direction.Right);
+        r.EnterTopBar();
+        Assert.True(r.InTopBar);
+        Assert.True(r.Move(Direction.Down));
+        Assert.False(r.InTopBar); Assert.Equal(1, r.Row); Assert.Equal(1, r.Column);
+    }
+
+    [Fact]
     public void TopBarTabsClampAndHideFourth()
     {
         var t = new TopBar(5);

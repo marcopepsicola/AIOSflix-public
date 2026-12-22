@@ -8,7 +8,8 @@ json.dump(profiles, open(out+"/profiles.json","w"), indent=1)
 cats = [("demo-trending","Trending Now","movie"),("demo-new","New Releases","series"),("demo-drama","Quiet Dramas","movie"),
         ("demo-scifi","Strange Futures","series"),("demo-comedy","Light Laughs","movie"),("demo-docs","True Stories","series"),
         ("demo-channels","Live Channels","channel"),  # keeps the random draws of the others; type channel shows the 4th tab (HomeText.FourthTabLabel)
-        ("demo-top10","Top 10 TV Shows Today","series")]  # last: keeps the draws of the others; the name makes it the numeral row (HomeBadges.IsTop10); only 10 items
+        ("demo-top10","Top 10 TV Shows","series"),
+        ("demo-top10m","Top 10 Movies","movie")]  # last: keep the draws of the others; the names make them the Top 10 row (PageMap); only 10 items each
 json.dump([{"type":t,"id":i,"name":n,"extra":[{"name":"skip"}]} for i,n,t in cats], open(out+"/catalogs.json","w"), indent=1)
 adj = ["Glass","Silent","Copper","Northern","Hollow","Golden","Paper","Midnight","Wandering","Crimson","Velvet","Distant","Iron","Hidden","Last"]
 noun = ["Orchard","Harbor","Lantern","Signal","Garden","Archive","Compass","Winter","Bridge","Kingdom","Letters","Tide","Station","Mirror","Summer"]
@@ -17,7 +18,7 @@ rnd = random.Random(7)
 used=set(); n=0
 for ci,(cid,cname,typ) in enumerate(cats):
     metas=[]
-    for k in range(10 if cid=="demo-top10" else 15):
+    for k in range(10 if cid.startswith("demo-top10") else 15):
         n+=1
         while True:
             title=f"The {rnd.choice(adj)} {rnd.choice(noun)}"
@@ -44,7 +45,7 @@ for ci,(cid,cname,typ) in enumerate(cats):
         bd=[]
         if x.random()<0.35: bd.append("New Season" if typ=="series" else "Recently Added")
         if bd: m["badges"]=bd
-        if cid=="demo-top10": m["rank"]=k+1
+        if cid.startswith("demo-top10"): m["rank"]=k+1
         elif x.random()<0.2: m["rank"]=x.randint(1,10)
         if x.random()<0.3: m["quote"]='"'+x.choice(["Tender and hilarious","Quietly gripping","A joy to watch","Wonderfully strange"])+'" - '+x.choice(["Le Matin","The Courier","Daily Post"])
         metas.append(m)

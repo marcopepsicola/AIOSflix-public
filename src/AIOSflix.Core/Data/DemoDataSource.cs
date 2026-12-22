@@ -30,10 +30,17 @@ namespace AIOSflix.Core.Data
         public Task<IReadOnlyList<CatalogDef>> GetCatalogsAsync(OpenedProfile p, CancellationToken ct) =>
             Task.FromResult(AioJson.CatalogsFromFile(Read("catalogs.json")));
 
-        public Task<IReadOnlyList<MetaPreview>> GetMetasAsync(OpenedProfile p, CatalogDef c, int skip, CancellationToken ct)
+        public async Task<IReadOnlyList<MetaPreview>> GetMetasAsync(OpenedProfile p, CatalogDef c, int skip, CancellationToken ct) =>
+            (await GetPageAsync(p, c, new CatalogQuery(skip), ct).ConfigureAwait(false)).Metas;
+
+        public Task<CatalogPage> GetPageAsync(OpenedProfile p, CatalogDef c, CatalogQuery q, CancellationToken ct)
         {
             var json = Read("metas", Uri.EscapeDataString(c.Id) + ".json");
-            return Task.FromResult(WithExtras(AioJson.Metas(json), json));
+            IEnumerable<MetaPreview> all = WithExtras(AioJson.Metas(json), json);
+            var skip = q?.Skip ?? 0;
+            if (skip > 0) all = all.Skip(skip);
+            var page = all.Take(CatalogPage.PageSize).ToList();
+            return Task.FromResult(new CatalogPage(page, page.Count >= CatalogPage.PageSize, null, null, null));
         }
 
         /// <summary>Finds the meta by id in metas/*.json; series carry videos there.</summary>

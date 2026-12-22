@@ -18,7 +18,10 @@ namespace AIOSflix.Tv.Ui
     /// </summary>
     public class ProfileScreen : Screen
     {
-        public override string SpecId => "picker";
+        public override string SpecId => "S-PICKER";
+
+        /// <summary>X-PICKER-TO-HOME: the picker fades out over the Home it opens (PickerFadeOut).</summary>
+        public override bool CrossFadeTo(Screen next) { return next is HomeScreen; }
 
         sealed class Feature { public string Title, Genres, Image; }
 
@@ -63,7 +66,7 @@ namespace AIOSflix.Tv.Ui
             var wm = Theme.PickerWordmark;
             Root.Add(new ImageView { ResourceUrl = _svc.ImagePath("res/ui/wordmark.png"), Position = new Position(wm[0], wm[1]), Size = new Size(wm[2], wm[3]) });
             var hd = Theme.PickerHeading;   // centred on the box, label wider than the text
-            Root.Add(UiKit.PxLabel("Choose a Profile", Theme.PickerHeadingSize, Theme.PickerHeadingText, hd[0] + hd[2] / 2 - 200, hd[1] + hd[3] / 2 - 20, 400, 40, true));
+            Root.Add(UiKit.PxLabel("Choose a Profile", Theme.PickerHeadingSize, Theme.PickerHeadingText, hd[0] + hd[2] / 2 - 200, hd[1] + hd[3] / 2 - 20, 400, 40, UiKit.Weight.Medium, true));
             _name = UiKit.PxLabel("", Theme.PickerNameSize, Theme.PickerNameText, Theme.PickerName[0], 0, 600, 70, false, true);
             _name.VerticalAlignment = VerticalAlignment.Center;
             Root.Add(_name);
@@ -234,7 +237,12 @@ namespace AIOSflix.Tv.Ui
             _featTitle.Text = f?.Title ?? "";
             _featGenres.Text = f?.Genres ?? "";
             if (f != null) { _featTag.Show(); _featWatch.Show(); } else { _featTag.Hide(); _featWatch.Hide(); }
-            if (f?.Image != null) { _backdrop.ResourceUrl = f.Image; _backdrop.Show(); }
+            if (f?.Image != null)
+            {
+                _backdrop.Show();
+                UiKit.ShowImage(_backdrop, _svc.Images, f.Image, Theme.PickerBackdrop[2], Theme.PickerBackdrop[3], FittingModeType.ScaleToFill, ImagePriority.Normal, Theme.Opaque,
+                    () => _backdrop.Hide()); // failed: no grey slab, the picker shows without a backdrop
+            }
             else _backdrop.Hide();
         }
 

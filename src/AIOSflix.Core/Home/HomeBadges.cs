@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using AIOSflix.Core.Data;
 
 namespace AIOSflix.Core.Home
@@ -36,12 +37,49 @@ namespace AIOSflix.Core.Home
             return l;
         }
 
-        /// <summary>A "Top 10" catalog (name starts with "Top 10" / "Top10") gets the numeral row layout.</summary>
-        public static bool IsTop10(CatalogDef c)
+        /// <summary>Rank pill of the Top 10 row: index 0 is "#1 in ...", for index 0..9, else null.</summary>
+        public static HomePill RankPill(int positionInTop10, string type)
         {
-            if (c == null || c.Name == null) return false;
-            var n = c.Name.TrimStart();
-            return n.StartsWith("Top 10", StringComparison.OrdinalIgnoreCase) || n.StartsWith("Top10", StringComparison.OrdinalIgnoreCase);
+            var t = RankText(new MetaPreview(null, type, null, null, null, null, null, null, null, null, null, null, null, null, positionInTop10 + 1));
+            return t == null ? null : new HomePill(t, false);
+        }
+
+        /// <summary>Days a title counts as new.</summary>
+        public const int NewDays = 30;
+
+        /// <summary>"New Season" (series whose latest season began within NewDays), else "Recently Added" (latest video or the meta released within NewDays), else null.</summary>
+        public static string DateBadge(MetaDetail d, DateTime now)
+        {
+            if (d == null) return null;
+            var vids = d.Videos ?? new Video[0];
+            if (d.Preview != null && string.Equals(d.Preview.Type, "series", StringComparison.OrdinalIgnoreCase))
+            {
+                var seasons = vids.Where(v => v.Season.HasValue && v.Season.Value > 0).ToList();
+                if (seasons.Count > 0)
+                {
+                    var last = seasons.Max(v => v.Season.Value);
+                    var first = seasons.Where(v => v.Season.Value == last).Select(v => Day(v.Released)).Where(x => x.HasValue).Select(x => x.Value).OrderBy(x => x).Cast<DateTime?>().FirstOrDefault();
+                    if (Recent(first, now)) return "New Season";
+                }
+            }
+            var dates = vids.Select(v => Day(v.Released)).Where(x => x.HasValue).Select(x => x.Value).ToList();
+            DateTime? latest = dates.Count > 0 ? dates.Max() : Day(d.Preview?.ReleaseInfo);
+            return Recent(latest, now) ? "Recently Added" : null;
+        }
+
+        static bool Recent(DateTime? day, DateTime now)
+        {
+            if (!day.HasValue) return false;
+            var age = (now.Date - day.Value).TotalDays;
+            return age >= 0 && age <= NewDays;
+        }
+
+        /// <summary>The yyyy-MM-dd start of an ISO date text, else null (a bare year is not a date).</summary>
+        static DateTime? Day(string s)
+        {
+            if (s == null || s.Length < 10) return null;
+            DateTime d;
+            return DateTime.TryParseExact(s.Substring(0, 10), "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, out d) ? d : (DateTime?)null;
         }
     }
 }

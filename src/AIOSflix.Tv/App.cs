@@ -24,8 +24,9 @@ namespace AIOSflix.Tv
         private readonly FpsStats _stats = new FpsStats();
         private TextLabel _fps, _key;
         private Tizen.NUI.Timer _ui, _frameTimer;
-        private FrameProbe _probe;
+        private object _probe; // a FrameProbe; typed object so App loads without Tizen.NUI.FrameCallbackInterface
         private long _frames;
+        private long _startMs = -1; // cold start: process start until the first Home row's posters are ready
         private string _mode = "frame-cb";
         private bool _overlay = true;
         private ScreenStack _screens;
@@ -65,6 +66,7 @@ namespace AIOSflix.Tv
             // Screens added later would cover the FPS overlay, so it is raised after every push.
             _svc.Push = s => { _screens.Push(s); RaiseOverlay(); SyncWindow(); };
             _svc.Pop = () => { _screens.Pop(); SyncWindow(); };
+            _svc.HomeFirstRowReady += RecordStartup;
             _fps = Overlay(60, "FPS 0 | p95 0.0 ms");
             _key = Overlay(110, "Key: -");
 
@@ -83,14 +85,23 @@ namespace AIOSflix.Tv
 
             window.KeyEvent += OnKey;
 
-            _probe = new FrameProbe { Frame = _ => OnFrame() };
-            try { window.AddFrameCallback(_probe); }
+            // FrameProbe derives from a Tizen.NUI type that this TV's runtime does not have (TypeLoadException
+            // at JIT time), so it lives in its own method: a failure there only switches to the timer.
+            try { StartFrameCallback(window); }
             catch (Exception) { _mode = "timer"; }
             if (_mode == "timer") StartFrameTimer();
 
             _ui = new Tizen.NUI.Timer(500);
             _ui.Tick += OnUiTick;
             _ui.Start();
+        }
+
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+        private void StartFrameCallback(Window window)
+        {
+            var probe = new FrameProbe { Frame = _ => OnFrame() };
+            window.AddFrameCallback(probe);
+            _probe = probe;
         }
 
         private void RaiseOverlay()
@@ -127,8 +138,21 @@ namespace AIOSflix.Tv
         private bool OnUiTick(object sender, Tizen.NUI.Timer.TickEventArgs e)
         {
             if (_mode == "frame-cb" && _frames == 0 && _clock.Elapsed.TotalSeconds > 3) StartFrameTimer();
-            _fps.Text = $"FPS {_stats.Fps} | p95 {_stats.P95FrameMs:F1} ms" + (_mode == "timer" ? " (timer)" : "");
+            _fps.Text = $"FPS {_stats.Fps} | p95 {_stats.P95FrameMs:F1} ms" + (_mode == "timer" ? " (timer)" : "") + (_startMs >= 0 ? " | start " + _startMs + " ms" : "");
             return true;
+        }
+
+        // T9: cold start time, shown on the FPS overlay and appended to Data/startup.log. Cache hit = a catalog came from the saved copy.
+        private void RecordStartup()
+        {
+            _startMs = _clock.ElapsedMilliseconds;
+            bool hit = (_svc.Data as AIOSflix.Core.Data.CachedDataSource)?.CatalogServedFromCache ?? false;
+            try
+            {
+                string dir = Tizen.Applications.Application.Current.DirectoryInfo.Data;
+                File.AppendAllText(System.IO.Path.Combine(dir, "startup.log"), AIOSflix.Core.Playback.StartupTiming.FormatLine(DateTime.Now, _startMs, _svc.Demo, hit) + "\n");
+            }
+            catch (Exception) { }
         }
 
         private void OnKey(object sender, Window.KeyEventArgs e)

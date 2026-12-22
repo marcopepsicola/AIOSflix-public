@@ -42,6 +42,7 @@ namespace AIOSflix.Tv.Ui
                 bool on = active && _kb.Keys[i] == f;
                 _cells[i].BackgroundColor = UiKit.Rgb(on ? Theme.TextPrimary : Theme.KeyFill);
                 _labels[i].TextColor = UiKit.Rgb(on ? Theme.Background : Theme.TextPrimary);
+                _labels[i].Text = _kb.Display(_kb.Keys[i]);
             }
         }
     }

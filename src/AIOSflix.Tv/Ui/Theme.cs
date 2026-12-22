@@ -160,6 +160,46 @@ namespace AIOSflix.Tv.Ui
         public const int BillboardTintStrips = 6;                             // own choice: strips of BillboardBgTop fading out below the top
         public const int BillboardTintH = 300;                                // own choice: height of that tint
 
+        // ---- Shows / Movies pages (docs/ui-spec/S-SHOWS-PAGE.json, S-MOVIES-PAGE.json) ----
+        public const int SkelBg = 0x060606;                                   // spec: S-SHOWS-PAGE.ShowsBg
+        public const int SkelFill = 0x151515;                                 // spec: S-SHOWS-PAGE.ShowsSkelFill
+        public const int SkelTop = 1001;                                      // spec: S-SHOWS-PAGE.ShowsSkelTop
+        public const int SkelCardW = 311;                                     // spec: S-SHOWS-PAGE.ShowsSkelCardW
+        public const int SkelPitch = 329;                                     // spec: S-SHOWS-PAGE.ShowsSkelPitch
+        public const int SkelRadius = 9;                                      // spec: S-SHOWS-PAGE.ShowsSkelRadius
+        public static readonly int[] SkelCardX = { 69, 398, 727, 1055, 1383, 1712 }; // own composite of the ShowsSkelCard1..6 boxes (x of each)
+        public const int SkelCardH = PosterH;                                 // own choice: cut by the screen bottom (top 1001 + 505 > 1080)
+        public static readonly int[] PageBbTagA = { 102, 582, 147, 36 };     // spec: S-SHOWS-PAGE.ShowsTagA
+        public static readonly int[] ShowsLogoA = { 102, 627, 567, 162 };    // spec: S-SHOWS-PAGE.ShowsLogoA
+        public static readonly int[] ShowsMetaA = { 102, 828, 459, 24 };     // spec: S-SHOWS-PAGE.ShowsMetaA
+        public static readonly int[] ShowsTagB = { 102, 330, 147, 36 };      // spec: S-SHOWS-PAGE.ShowsTagB
+        public static readonly int[] ShowsLogoB = { 102, 378, 558, 162 };    // spec: S-SHOWS-PAGE.ShowsLogoB
+        public static readonly int[] ShowsMetaB = { 102, 582, 459, 21 };     // spec: S-SHOWS-PAGE.ShowsMetaB
+        public static readonly int[] ShowsSynopsisB = { 102, 636, 771, 105 }; // spec: S-SHOWS-PAGE.ShowsSynopsisB
+        public static readonly int[] ShowsPlayB = { 98, 792, 200, 84 };      // spec: S-SHOWS-PAGE.ShowsPlayB
+        public static readonly int[] ShowsMoreB = { 313, 792, 225, 84 };     // spec: S-SHOWS-PAGE.ShowsMoreB
+        public static readonly int[] ShowsQuote = { 1320, 819, 501, 57 };    // spec: S-SHOWS-PAGE.ShowsQuote
+        public const int ShowsQuoteRadius = 8;                                // spec: S-SHOWS-PAGE.ShowsQuoteRadius
+        public const int ShowsBillboardShiftAB = 249;                         // spec: S-SHOWS-PAGE.ShowsBillboardShiftAB
+        public const int ShowsAmbientTop = 0x29404B;                          // spec: S-SHOWS-PAGE.ShowsAmbientTop
+        public static readonly int[] MoviesLogo = { 102, 579, 408, 210 };    // spec: S-MOVIES-PAGE.MoviesLogo
+        public static readonly int[] MoviesMeta = { 102, 828, 435, 24 };     // spec: S-MOVIES-PAGE.MoviesMeta
+        public static readonly int[] MoviesBadge = { 1608, 819, 217, 57 };   // spec: S-MOVIES-PAGE.MoviesBadge
+        public const int MoviesBadgeRadius = 8;                               // spec: S-MOVIES-PAGE.MoviesBadgeRadius
+        public const int MoviesBadgeIcon = 0xFA3A80;                          // spec: S-MOVIES-PAGE.MoviesBadgeIcon
+        public const int PageBadgeRight = 1825;                               // own choice: right edge of the badge = MoviesBadge right edge (1608 + 217), by symmetry for the quote
+        public const int PageBadgeIconSize = 24;                              // own choice: pink icon tile
+        public const int PageBadgeTextSize = 22;                              // own choice: bold white badge text
+        public const int PageBadgeCharW = 12;                                 // own choice: text width per char at 22 px bold (BadgeCharW 11 at 20 px)
+        public const int PageTagMarkSize = 28;                                // own choice: series tag mark (res/ui/mark.png) square
+        public const int PageTagGap = 10;                                     // own choice: mark to "SERIES" label
+        public const int PageTagTextSize = 22;                                // own choice: "SERIES" label px
+        public const int PageTagText = 0xB3B3B3;                              // own choice: "SERIES" label colour
+        public const int PageBbAToBDelayMs = 1800;                            // own choice: S-SHOWS-PAGE A lasts f2068-f2112, trigger unknown
+        public const int PageBbAToBMs = 200;                                  // own choice: B fades in f2118-2122 (S-SHOWS-PAGE)
+        public static readonly float[] PageBbAToBCurve = { 0f, 0f, 0.58f, 1f }; // own choice: ease-out
+        public const int TabSwitchPopMs = 40;                                 // own choice: X-TAB-SWITCH fills are one step <= 80 ms
+
         // ---- Home: rows (docs/ui-spec/S-HOME-ROW.json, S-HOME-GAMES-ROW.json) ----
         public const int LabelCapInset = 2;                                   // own choice: label box top = cap top - this (the offset the old values had: box 148, cap ~150)
         public const int RowTitleX = 72;                                      // spec: S-HOME-ROW.RowTitleX // was 71
@@ -201,7 +241,7 @@ namespace AIOSflix.Tv.Ui
         public const float Opaque = 1f;                                       // full opacity
         public const int PosterViews = 6;                                     // own choice: posters per row view (3 visible + slide margin)
         public const int RowViews = 3;                                        // own choice: above, current, below-peek
-        public const int MaxRows = 10;                                        // plan: first 10 catalogs
+        public const int MaxRows = 40;                                        // was 10; plan: first 40 catalogs
         public const int RowTitleW = 1200;                                    // own choice
         public const int CardTitleInset = 24;                                 // own choice: item name inset left / bottom, logo box by eye t=00:12.0
         public const int CardTitleSize = 44;                                  // own choice, text px
@@ -348,6 +388,8 @@ namespace AIOSflix.Tv.Ui
         /// Tizen.NUI.xml documents View.PositionX/PositionY/Opacity under those names and Animation.AnimateTo(View, string, object, ...) takes the property name as is; the xml has no remark on casing, so the TV is the last check.</summary>
         public static Tizen.NUI.AlphaFunction Alpha(float[] c) { return new Tizen.NUI.AlphaFunction(new Tizen.NUI.Vector2(c[0], c[1]), new Tizen.NUI.Vector2(c[2], c[3])); }
 
+        public const int ImageFadeInMs = 200;                                 // own choice: a downloaded image fades in over this long (ease-out), UiKit.ShowImage
+
         // X-ROW-FOCUS-MOVE
         public const int RowFocusMoveStripSlideMs = 279;                      // spec: X-ROW-FOCUS-MOVE.StripSlideMs
         public const int RowFocusMoveCardFadeMs = 197;                        // spec: X-ROW-FOCUS-MOVE.CardFadeMs
@@ -367,6 +409,7 @@ namespace AIOSflix.Tv.Ui
         public static readonly float[] RowFocusMoveMetaFadeCurve = { 0f, 0.37f, 0.59f, 0.91f };     // src X-ROW-FOCUS-MOVE.curves.MetaFade
         public static readonly float[] RowFocusMoveSynopsisFadeCurve = { 0f, 0.71f, 0.95f, 1.02f }; // src X-ROW-FOCUS-MOVE.curves.SynopsisFade
         public static readonly float[] RowFocusMoveMetaSlideCurve = { 0f, 0.4f, 0f, 0.88f };        // src X-ROW-FOCUS-MOVE.curves.MetaSlide
+        public const int RowFocusMoveMetaSlideDx = 50;                        // src X-ROW-FOCUS-MOVE.md MetaSlide: the text block starts at x ~122 and rests at 72
 
         // X-ROW-TO-ROW
         public const int RowToRowRowScrollMs = 253;                           // spec: X-ROW-TO-ROW.RowScrollMs
@@ -398,6 +441,12 @@ namespace AIOSflix.Tv.Ui
         public static readonly float[] HomeToTopbarPillLeftInCurve = { 0.42f, 0.3f, 0.15f, 0.81f }; // src X-HOME-TO-TOPBAR.curves.PillLeftIn
         public static readonly float[] HomeToTopbarTabsSpreadOutCurve = { 0f, 0.54f, 0f, 0.46f };   // src X-HOME-TO-TOPBAR.curves.TabsSpreadOut
         public static readonly float[] HomeToTopbarSearchIconOutCurve = { 0f, 0.06f, 0.39f, 0.98f };// src X-HOME-TO-TOPBAR.curves.SearchIconOut
+        // PillFill: spec says `short`, <= 40 ms (md), no duration in the json; delays from the md (In 19, Out 2), curve linear (own: a one-frame flip)
+        public const int HomeToTopbarPillFillInMs = 40;                       // src X-HOME-TO-TOPBAR.md PillFillIn: short, <= 40 ms
+        public const int HomeToTopbarPillFillOutMs = 40;                      // src X-HOME-TO-TOPBAR.md PillFillOut: short, <= 40 ms
+        public const int HomeToTopbarPillFillInDelayMs = 19;                  // src X-HOME-TO-TOPBAR.md PillFillIn: assumed delay 19
+        public const int HomeToTopbarPillFillOutDelayMs = 2;                  // src X-HOME-TO-TOPBAR.md PillFillOut: assumed delay 2
+        public static readonly float[] ShortFlipCurve = { 0f, 0f, 1f, 1f };  // own: linear, for the `short` (<= 40 ms) components
 
         // X-TAB-SWITCH
         public const int TabSwitchPillSlideMs = 397;                          // spec: X-TAB-SWITCH.PillSlideMs
@@ -434,6 +483,7 @@ namespace AIOSflix.Tv.Ui
         public const int BillboardToRowsCardSynopsisFadeDelayMs = 45;         // spec: X-BILLBOARD-TO-ROWS.CardSynopsisFadeDelayMs
         public const int BillboardToRowsBillboardFadeDelayMs = 10;            // spec: X-BILLBOARD-TO-ROWS.BillboardFadeDelayMs
         public const int BillboardToRowsBillboardImageOffDelayMs = 20;        // spec: X-BILLBOARD-TO-ROWS.BillboardImageOffDelayMs
+        public const int BillboardToRowsBillboardImageOffMs = 40;             // src X-BILLBOARD-TO-ROWS.md BillboardImageOff: short, <= 40 ms
         public static readonly float[] BillboardToRowsPageScrollCurve = { 0.06f, 0.88f, 0.61f, 0.94f };// src X-BILLBOARD-TO-ROWS.curves.PageScroll
         public static readonly float[] BillboardToRowsCardFadeCurve = { 0f, 0.63f, 0f, 0.46f };     // src X-BILLBOARD-TO-ROWS.curves.CardFade
         public static readonly float[] BillboardToRowsCardMetaFadeCurve = { 0.46f, 0.78f, 0.23f, 0.58f };// src X-BILLBOARD-TO-ROWS.curves.CardMetaFade

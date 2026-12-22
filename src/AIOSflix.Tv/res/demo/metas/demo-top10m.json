@@ -1,0 +1,190 @@
+{
+ "metas": [
+  {
+   "id": "demo-116",
+   "type": "movie",
+   "name": "The Paper Letters",
+   "genres": [
+    "Romance",
+    "Mystery"
+   ],
+   "imdbRating": "9.0",
+   "poster": "res/demo/img/demo-116.png",
+   "background": "res/demo/img/demo-116-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Paper Letters follows a small town through one unusual season.",
+   "releaseInfo": "2025",
+   "runtime": "82 min",
+   "logo": "res/demo/img/demo-116-logo.png",
+   "rank": 1
+  },
+  {
+   "id": "demo-117",
+   "type": "movie",
+   "name": "The Iron Summer",
+   "genres": [
+    "Romance",
+    "Family"
+   ],
+   "imdbRating": "5.5",
+   "poster": "res/demo/img/demo-117.png",
+   "background": "res/demo/img/demo-117-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Iron Summer follows a small town through one unusual season.",
+   "releaseInfo": "2010",
+   "runtime": "147 min",
+   "rank": 2
+  },
+  {
+   "id": "demo-118",
+   "type": "movie",
+   "name": "The Hidden Winter",
+   "genres": [
+    "Romance",
+    "Documentary"
+   ],
+   "imdbRating": "8.4",
+   "poster": "res/demo/img/demo-118.png",
+   "background": "res/demo/img/demo-118-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Hidden Winter follows a small town through one unusual season.",
+   "releaseInfo": "2005",
+   "runtime": "99 min",
+   "logo": "res/demo/img/demo-118-logo.png",
+   "badges": [
+    "Recently Added"
+   ],
+   "rank": 3
+  },
+  {
+   "id": "demo-119",
+   "type": "movie",
+   "name": "The Copper Bridge",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "imdbRating": "5.8",
+   "poster": "res/demo/img/demo-119.png",
+   "background": "res/demo/img/demo-119-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Copper Bridge follows a small town through one unusual season.",
+   "releaseInfo": "2022",
+   "runtime": "85 min",
+   "rank": 4,
+   "quote": "\"Tender and hilarious\" - The Courier"
+  },
+  {
+   "id": "demo-120",
+   "type": "movie",
+   "name": "The Copper Signal",
+   "genres": [
+    "Family",
+    "Drama"
+   ],
+   "imdbRating": "7.9",
+   "poster": "res/demo/img/demo-120.png",
+   "background": "res/demo/img/demo-120-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Copper Signal follows a small town through one unusual season.",
+   "releaseInfo": "2007",
+   "runtime": "96 min",
+   "rank": 5
+  },
+  {
+   "id": "demo-121",
+   "type": "movie",
+   "name": "The Velvet Garden",
+   "genres": [
+    "Fantasy",
+    "Mystery"
+   ],
+   "imdbRating": "8.1",
+   "poster": "res/demo/img/demo-121.png",
+   "background": "res/demo/img/demo-121-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Velvet Garden follows a small town through one unusual season.",
+   "releaseInfo": "2001",
+   "runtime": "92 min",
+   "rank": 6
+  },
+  {
+   "id": "demo-122",
+   "type": "movie",
+   "name": "The Northern Compass",
+   "genres": [
+    "Thriller",
+    "Documentary"
+   ],
+   "imdbRating": "8.4",
+   "poster": "res/demo/img/demo-122.png",
+   "background": "res/demo/img/demo-122-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Northern Compass follows a small town through one unusual season.",
+   "releaseInfo": "1998",
+   "runtime": "81 min",
+   "rank": 7
+  },
+  {
+   "id": "demo-123",
+   "type": "movie",
+   "name": "The Midnight Garden",
+   "genres": [
+    "Adventure",
+    "Documentary"
+   ],
+   "imdbRating": "7.3",
+   "poster": "res/demo/img/demo-123.png",
+   "background": "res/demo/img/demo-123-bg.png",
+   "posterShape": "poster",
+   "description": "An original adventure tale: The Midnight Garden follows a small town through one unusual season.",
+   "releaseInfo": "2005",
+   "runtime": "150 min",
+   "logo": "res/demo/img/demo-123-logo.png",
+   "badges": [
+    "Recently Added"
+   ],
+   "rank": 8,
+   "quote": "\"Quietly gripping\" - Le Matin"
+  },
+  {
+   "id": "demo-124",
+   "type": "movie",
+   "name": "The Last Letters",
+   "genres": [
+    "Mystery",
+    "Comedy"
+   ],
+   "imdbRating": "6.5",
+   "poster": "res/demo/img/demo-124.png",
+   "background": "res/demo/img/demo-124-bg.png",
+   "posterShape": "poster",
+   "description": "An original mystery tale: The Last Letters follows a small town through one unusual season.",
+   "releaseInfo": "2019",
+   "runtime": "134 min",
+   "badges": [
+    "Recently Added"
+   ],
+   "rank": 9,
+   "quote": "\"Tender and hilarious\" - Daily Post"
+  },
+  {
+   "id": "demo-125",
+   "type": "movie",
+   "name": "The Glass Tide",
+   "genres": [
+    "Adventure",
+    "Mystery"
+   ],
+   "imdbRating": "6.8",
+   "poster": "res/demo/img/demo-125.png",
+   "background": "res/demo/img/demo-125-bg.png",
+   "posterShape": "poster",
+   "description": "An original adventure tale: The Glass Tide follows a small town through one unusual season.",
+   "releaseInfo": "2010",
+   "runtime": "105 min",
+   "rank": 10,
+   "quote": "\"A joy to watch\" - Le Matin"
+  }
+ ]
+}

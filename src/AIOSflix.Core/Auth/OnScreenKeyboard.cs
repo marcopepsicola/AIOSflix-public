@@ -10,11 +10,12 @@ namespace AIOSflix.Core.Auth
         public string Label { get; }
         public string Text { get; }
         public bool IsBackspace { get; }
+        public bool IsShift { get; }
         public int Row { get; }
         public int Col { get; }
         public int Span { get; }
-        public KeyDef(string label, string text, bool backspace, int row, int col, int span)
-        { Label = label; Text = text; IsBackspace = backspace; Row = row; Col = col; Span = span; }
+        public KeyDef(string label, string text, bool backspace, int row, int col, int span, bool shift = false)
+        { Label = label; Text = text; IsBackspace = backspace; IsShift = shift; Row = row; Col = col; Span = span; }
     }
 
     /// <summary>
@@ -31,12 +32,22 @@ namespace AIOSflix.Core.Auth
         public IReadOnlyList<KeyDef> Keys { get { return _keys; } }
         public int Rows { get; }
         public TextBuffer Target { get; set; }
+        /// <summary>Caps lock: the Shift key toggles it and letters are typed in upper case while it is on.</summary>
+        public bool Caps { get; private set; }
+
+        /// <summary>The key's text as shown and typed: letters follow Caps.</summary>
+        public string Display(KeyDef k)
+        {
+            if (k.IsShift) return Caps ? "ABC" : "abc";
+            return Caps && k.Text != null && k.Text.Length == 1 && char.IsLetter(k.Text[0]) ? k.Text.ToUpperInvariant() : k.Label;
+        }
 
         public OnScreenKeyboard(TextBuffer target = null)
         {
             Target = target;
-            _keys.Add(new KeyDef("space", " ", false, 0, 0, 3));
-            _keys.Add(new KeyDef("<-", null, true, 0, 3, 3));
+            _keys.Add(new KeyDef("space", " ", false, 0, 0, 2));
+            _keys.Add(new KeyDef("abc", null, false, 0, 2, 2, true));
+            _keys.Add(new KeyDef("<-", null, true, 0, 4, 2));
             for (int i = 0; i < Chars.Length; i++)
                 _keys.Add(new KeyDef(Chars[i].ToString(), Chars[i].ToString(), false, 1 + i / Columns, i % Columns, 1));
             Rows = 1 + (Chars.Length + Columns - 1) / Columns;
@@ -79,7 +90,9 @@ namespace AIOSflix.Core.Auth
         {
             if (Target == null) return false;
             var k = Focused;
-            if (k.IsBackspace) Target.Backspace(); else Target.Append(k.Text);
+            if (k.IsShift) Caps = !Caps;
+            else if (k.IsBackspace) Target.Backspace();
+            else Target.Append(Caps && char.IsLetter(k.Text[0]) ? k.Text.ToUpperInvariant() : k.Text);
             return true;
         }
     }

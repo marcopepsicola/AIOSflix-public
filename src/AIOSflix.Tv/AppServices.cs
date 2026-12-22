@@ -1,6 +1,7 @@
 using System;
 using System.IO;
 using System.Net.Http;
+using System.Threading;
 using AIOSflix.Core.Data;
 using AIOSflix.Core.Playback;
 
@@ -17,6 +18,20 @@ namespace AIOSflix.Tv
         public Action<Screen> Push { get; set; }
         public Action Pop { get; set; }
         public string DataDir { get; }
+        const long ImageCacheMaxBytes = 150L * 1024 * 1024; // own choice: poster/backdrop files kept on the TV, oldest-used evicted first
+        const int ImageDownloads = 3;                       // own choice: parallel image downloads (the TV's CPU and network are small)
+        /// <summary>Remote art as local files (disk LRU, prioritised queue); screens show it through UiKit.ShowImage.</summary>
+        /// <remarks>Built on first use from UI code (a screen), so its callbacks post to the same SynchronizationContext as every await in the
+        /// screens (T6: capturing it inside OnCreate was unverified on the TV).</remarks>
+        public ImageFileCache Images
+        {
+            get
+            {
+                return _images ?? (_images = new ImageFileCache(Path.Combine(Tizen.Applications.Application.Current.DirectoryInfo.Cache, "images"),
+                    new HttpImageDownloader(new HttpClient { Timeout = TimeSpan.FromSeconds(20) }), ImageCacheMaxBytes, ImageDownloads, SynchronizationContext.Current));
+            }
+        }
+        ImageFileCache _images;
 
         /// <param name="dataDir">App data dir (store.json).</param>
         /// <param name="resourceDir">Tizen resource dir ("&lt;app&gt;/res/"); its parent is the app root that "res/demo/..." paths hang off.</param>
@@ -35,7 +50,7 @@ namespace AIOSflix.Tv
             string cookie = Store.Get(StoreKeys.Cookie);
             if (string.IsNullOrEmpty(cookie) || !Uri.TryCreate(Store.Get(StoreKeys.Server), UriKind.Absolute, out server)) return false;
             Client.RestoreSession(server, cookie);
-            Data = new LiveDataSource(Client);
+            Data = Live();
             Demo = false;
             return true;
         }
@@ -47,8 +62,15 @@ namespace AIOSflix.Tv
             Store.Set(StoreKeys.Server, server.ToString());
             Store.Set(StoreKeys.Uuid, s.Uuid ?? "");
             if (string.IsNullOrEmpty(encryptedPassword)) Store.Remove(StoreKeys.EncryptedPassword); else Store.Set(StoreKeys.EncryptedPassword, encryptedPassword);
-            Data = new LiveDataSource(Client);
+            Data = Live();
             Demo = false;
+        }
+
+        /// <summary>Live data through the request cache (Cache dir of the app, "requests").</summary>
+        IDataSource Live()
+        {
+            var dir = Path.Combine(Tizen.Applications.Application.Current.DirectoryInfo.Cache, "requests");
+            return new CachedDataSource(Client, new RequestCache(new FileCacheStorage(dir), new SystemClock()));
         }
 
         public void UseDemo()
@@ -64,6 +86,10 @@ namespace AIOSflix.Tv
         public LocalWatchState Local { get; private set; }
         /// <summary>The server's Jellyfin API answered 404: progress is kept on this TV only. May be raised off the UI thread.</summary>
         public event Action WatchFellBack;
+        /// <summary>The first Home row's visible posters are ready: raised once per process, on the UI thread (cold start time, T9).</summary>
+        public event Action HomeFirstRowReady;
+        bool _homeSignalled;
+        public void SignalHomeFirstRowReady() { if (_homeSignalled) return; _homeSignalled = true; HomeFirstRowReady?.Invoke(); }
         public bool WatchIsLocalOnly { get { return _watch != null && !_watch.IsServer; } }
 
         /// <summary>Watch state of a profile: the server's (Jellyfin API) when signed in live, else this TV's. Demo mode is local only.</summary>

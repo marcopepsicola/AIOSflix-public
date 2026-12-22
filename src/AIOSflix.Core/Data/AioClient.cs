@@ -56,6 +56,13 @@ namespace AIOSflix.Core.Data
             return AioJson.ProfileData(await ApiAsync(HttpMethod.Post, "/api/v1/profiles", o.ToString(Newtonsoft.Json.Formatting.None), ct).ConfigureAwait(false));
         }
 
+        public async Task<string> GetBodyAsync(string url, CancellationToken ct)
+        {
+            var (resp, body) = await SendAsync(new HttpRequestMessage(HttpMethod.Get, url), ct).ConfigureAwait(false);
+            Check(resp, body);
+            return body;
+        }
+
         public async Task<Manifest> GetManifestAsync(OpenedProfile p, CancellationToken ct)
         {
             var (resp, body) = await SendAsync(new HttpRequestMessage(HttpMethod.Get, AddonUrls.Manifest(Need(), p)), ct).ConfigureAwait(false);
@@ -63,11 +70,15 @@ namespace AIOSflix.Core.Data
             return AioJson.Manifest(body);
         }
 
-        public async Task<IReadOnlyList<MetaPreview>> GetCatalogAsync(OpenedProfile p, CatalogDef c, int skip, CancellationToken ct)
+        public async Task<IReadOnlyList<MetaPreview>> GetCatalogAsync(OpenedProfile p, CatalogDef c, int skip, CancellationToken ct) =>
+            (await GetCatalogPageAsync(p, c, new CatalogQuery(skip), ct).ConfigureAwait(false)).Metas;
+
+        public async Task<CatalogPage> GetCatalogPageAsync(OpenedProfile p, CatalogDef c, CatalogQuery q, CancellationToken ct)
         {
-            var (resp, body) = await SendAsync(new HttpRequestMessage(HttpMethod.Get, AddonUrls.Catalog(Need(), p, c, skip)), ct).ConfigureAwait(false);
+            q ??= new CatalogQuery();
+            var (resp, body) = await SendAsync(new HttpRequestMessage(HttpMethod.Get, AddonUrls.Catalog(Need(), p, c, q.Skip, q.Genre, q.Search)), ct).ConfigureAwait(false);
             Check(resp, body);
-            return AioJson.Metas(body);
+            return AioJson.CatalogPage(body);
         }
 
         public async Task<MetaDetail> GetMetaAsync(OpenedProfile p, string type, string id, CancellationToken ct)

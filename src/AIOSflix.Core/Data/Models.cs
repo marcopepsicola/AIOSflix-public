@@ -36,7 +36,17 @@ namespace AIOSflix.Core.Data
 
     public sealed record CatalogExtra(string Name, bool IsRequired, IReadOnlyList<string> Options);
 
-    public sealed record CatalogDef(string Type, string Id, string Name, IReadOnlyList<CatalogExtra> Extra);
+    /// <summary>OnlyOnDiscover: the manifest's "onlyOnDiscover" flag; such a catalog stays off the Home page.</summary>
+    public sealed record CatalogDef(string Type, string Id, string Name, IReadOnlyList<CatalogExtra> Extra, bool OnlyOnDiscover = false);
+
+    /// <summary>Catalog extras: Skip (offset), Genre, Search.</summary>
+    public sealed record CatalogQuery(int Skip = 0, string Genre = null, string Search = null);
+
+    /// <summary>One catalog response; HasMore = a full page (100) came back. Cache ints come from cacheMaxAge/staleRevalidate/staleError, null when absent.</summary>
+    public sealed record CatalogPage(IReadOnlyList<MetaPreview> Metas, bool HasMore, int? CacheMaxAge, int? StaleRevalidate, int? StaleError)
+    {
+        public const int PageSize = 100;
+    }
 
     public sealed record Manifest(string Id, string Name, string Description, string Version, IReadOnlyList<CatalogDef> Catalogs);
 

@@ -110,6 +110,34 @@ namespace AIOSflix.Core.Focus
             Row = _lengths.Length == 0 ? 0 : Math.Min(Row, _lengths.Length - 1);
         }
 
+        /// <summary>One row grew (or shrank) to n items; every row's column and the focused row stay where they are (a column past the end is clamped).</summary>
+        public void SetRowLength(int row, int n)
+        {
+            if (row < 0 || row >= _lengths.Length) return;
+            _lengths[row] = n;
+            _cols[row] = Math.Min(_cols[row], Math.Max(0, n - 1));
+        }
+
+        /// <summary>
+        /// The rows were replaced (a watch row appeared or emptied): lengths of the new rows, sourceOf[j] = the old index new row j came from (-1 = a new row,
+        /// column 0), focus = the row that gets the focus. Columns follow their rows (clamped); the TopBar state stays.
+        /// </summary>
+        public void Remap(int[] rowLengths, int[] sourceOf, int focus)
+        {
+            var old = _cols;
+            _lengths = (int[])rowLengths.Clone();
+            _cols = new int[_lengths.Length];
+            for (int j = 0; j < _cols.Length; j++)
+                _cols[j] = sourceOf[j] >= 0 && sourceOf[j] < old.Length ? Math.Min(old[sourceOf[j]], Math.Max(0, _lengths[j] - 1)) : 0;
+            Row = _lengths.Length == 0 ? 0 : Math.Max(0, Math.Min(focus, _lengths.Length - 1));
+        }
+
+        /// <summary>Focus goes to the TopBar at once (a page that opens there); Down returns to the same row and column. No effect without a TopBar.</summary>
+        public void EnterTopBar()
+        {
+            if (TopBar != null) InTopBar = true;
+        }
+
         public bool Move(Direction d)
         {
             if (InTopBar)

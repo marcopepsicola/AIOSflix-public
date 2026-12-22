@@ -22,9 +22,10 @@ public class AuthTests
         var kb = new OnScreenKeyboard();
         Assert.Equal("space", kb.Focused.Label);
         Assert.Equal(8, kb.Rows);
-        Assert.Equal(44, kb.Keys.Count);
-        Assert.Equal("a", kb.Keys[2].Label);
-        Assert.Equal("@", kb.Keys[43].Label);
+        Assert.Equal(45, kb.Keys.Count);
+        Assert.Equal("abc", kb.Keys[1].Label);
+        Assert.Equal("a", kb.Keys[3].Label);
+        Assert.Equal("@", kb.Keys[44].Label);
     }
 
     [Fact]
@@ -33,12 +34,14 @@ public class AuthTests
         var kb = new OnScreenKeyboard();
         Assert.False(kb.Move(Direction.Up));
         Assert.False(kb.Move(Direction.Left));
-        Assert.True(kb.Move(Direction.Right));          // space spans 3 cols -> backspace
+        Assert.True(kb.Move(Direction.Right));          // space spans 2 cols -> shift
+        Assert.True(kb.Focused.IsShift);
+        Assert.True(kb.Move(Direction.Right));          // -> backspace
         Assert.True(kb.Focused.IsBackspace);
         Assert.False(kb.Move(Direction.Right));
-        Assert.True(kb.Move(Direction.Down));           // col 3 -> "d"
-        Assert.Equal("d", kb.Focused.Label);
-        Go(kb, Direction.Right, Direction.Right);
+        Assert.True(kb.Move(Direction.Down));           // col 4 -> "e"
+        Assert.Equal("e", kb.Focused.Label);
+        Go(kb, Direction.Right);
         Assert.Equal("f", kb.Focused.Label);
         Assert.False(kb.Move(Direction.Right));
         Assert.True(kb.Move(Direction.Left));
@@ -49,7 +52,7 @@ public class AuthTests
     public void KeyboardKeepsColumnAndStopsAtBottomEdge()
     {
         var kb = new OnScreenKeyboard();
-        Go(kb, Direction.Right, Direction.Down, Direction.Right);   // "e" (row1 col4)
+        Go(kb, Direction.Right, Direction.Right, Direction.Down);   // "e" (row1 col4)
         Go(kb, Direction.Down, Direction.Down, Direction.Down, Direction.Down); // row5 col4 = idx 28
         Assert.Equal("2", kb.Focused.Label);
         Go(kb, Direction.Down);                                     // row6 col4 = idx 34
@@ -67,7 +70,7 @@ public class AuthTests
     public void ShortLastRowHasNoKeyBelow()
     {
         var kb = new OnScreenKeyboard();
-        Go(kb, Direction.Right, Direction.Down, Direction.Right, Direction.Right); // row1 col5 "f"
+        Go(kb, Direction.Right, Direction.Right, Direction.Down, Direction.Right); // row1 col5 "f"
         for (int i = 0; i < 6; i++) kb.Move(Direction.Down);
         Assert.Equal("@", kb.Focused.Label);                        // row7 has 6 keys (idx 36..41)
         Assert.False(kb.Move(Direction.Down));
@@ -80,14 +83,34 @@ public class AuthTests
         var kb = new OnScreenKeyboard(f);
         Assert.True(kb.Press());                 // space
         Assert.Equal("x ", f.Text);
-        Go(kb, Direction.Right);                 // backspace
+        Go(kb, Direction.Right, Direction.Right); // backspace
         kb.Press();
         Assert.Equal("x", f.Text);
         kb.Press(); kb.Press();                  // extra backspace on empty is a no-op
         Assert.Equal("", f.Text);
-        Go(kb, Direction.Down);                  // "d"
+        Go(kb, Direction.Down);                  // "e"
         kb.Press();
-        Assert.Equal("d", f.Text);
+        Assert.Equal("e", f.Text);
+    }
+
+    [Fact]
+    public void ShiftTogglesCapsAndTypesUpperCase()
+    {
+        var f = new TextBuffer("");
+        var kb = new OnScreenKeyboard(f);
+        Go(kb, Direction.Right);                 // shift
+        kb.Press();
+        Assert.True(kb.Caps);
+        Assert.Equal("ABC", kb.Display(kb.Focused));
+        Go(kb, Direction.Right, Direction.Down); // "e"
+        Assert.Equal("E", kb.Display(kb.Focused));
+        kb.Press();
+        Assert.Equal("E", f.Text);
+        Go(kb, Direction.Up, Direction.Left);    // back to shift, off again
+        kb.Press();
+        Go(kb, Direction.Right, Direction.Down);
+        kb.Press();
+        Assert.Equal("Ee", f.Text);
     }
 
     [Fact]

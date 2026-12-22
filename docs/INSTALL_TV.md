@@ -41,6 +41,12 @@ Enter (OK) to type a letter.
 - **Password**: the password of that config.
 Then choose **Sign In**. The app remembers you; next time it opens straight on "Choose a Profile".
 
+**Capital letters**: press the **Shift** key on the on-screen keyboard; the next letter is typed in capitals.
+
+**Why there is no QR sign-in**: AIOStreams' "Quick Connect" is the Jellyfin one. It is approved from a Jellyfin
+app that is already signed in, not from the AIOStreams web page, and it gives the TV only a sealed token, not the
+config the app needs. So AIOSflix signs in with the keyboard form above.
+
 **Demo mode**: choose **Try demo** instead of signing in. The app then uses built-in sample titles with no
 server, which is enough to check the look, the animations and the frame rate.
 
@@ -183,10 +189,8 @@ R1.3-005). If step 4 says "Permission denied" or "closed", tell Claude: the fall
 the captures to a small HTTP receiver on the PC (a later task).
 
 **9.6 Run the compare**
-1. Rename each file to the spec id of its moment (your notes from 9.2), keeping the number:
-   `picker-1.png` to `S-PICKER-1.png`, billboard to `S-HOME-BILLBOARD-1.png`, rows to `S-HOME-ROW-1.png`,
-   `S-HOME-ROW-2.png`, Top 10 to `S-HOME-TOP10-1.png`, top bar to `S-TOPBAR-1.png`. The compare reads the spec
-   from the name (`docs/ui-spec/<id>.json`); a name with no spec stops it with "unknown spec id".
+1. The TV already names each capture by the spec id of what had focus (`S-PICKER-1.png`, `S-HOME-BILLBOARD-1.png`,
+   `S-HOME-ROW-1.png`, `S-HOME-TOP10-1.png`, `S-TOPBAR-1.png`), so no renaming: the batch runs as-is.
 2. In the project folder: `python scripts/ui_compare.py batch <captures> --out <captures>/out`
 3. It prints one score per capture (0 = identical) and "batch: N compared, M flagged". Flagged means the
    difference is over the threshold: look at those first.
@@ -209,3 +213,80 @@ lowest number you see while moving.
 
 Send back: the `out` folder (or the flagged side images), the FPS list per screen, and anything that looked
 unlike the video, with the step number.
+
+## 10. TV check for phase 1.4 (catalog pages, Continue Watching, speed)
+Goal: check Home, Shows and Movies with your real catalogs against the video, see Continue Watching update,
+measure FPS and start time, try the app offline, and bring back captures. Keep `2025 Netflix TV UI.mp4` open
+on the PC. Write down everything you see, with the step number (e.g. "10.4 step 3: no Top 10 row").
+
+**10.1 Install the new build**
+1. On the PC, in the project folder: `dotnet build AIOSflix.sln -c Release` (makes `dist/AIOSflix.tpk`).
+2. Install it as in section 3 (apps2samsung, "Install a file", pick `dist/AIOSflix.tpk`). It replaces the old
+   app; your sign-in is kept.
+3. If you were in demo mode: open the app, Sign out, then sign in with your real server (section 4).
+   Every step below is in live mode.
+
+**10.2 Before you start: delete old captures**
+Old captures would mix with the new ones. If you pulled them before, empty
+`<captures>/` on the PC. On the TV, new captures get the next free number, so old
+ones do not get overwritten: only compare the new numbers.
+
+**10.3 FPS and capture keys (same as section 9)**
+- **Red** (or **1** / **Info**): show or hide the FPS line top-left. It reads `FPS <n> | p95 <ms> | start <ms>`.
+- **Green** (or **2**): capture. The file is named after what has focus (`S-HOME-ROW-1.png`,
+  `S-SHOWS-PAGE-1.png`...), so `ui_compare.py batch` reads it with no renaming.
+
+**10.4 Home against the video**
+1. Open your profile. Wait until the posters load.
+2. Billboard at the top (big picture, title art, buttons): capture (S-HOME-BILLBOARD; video 4-11 s).
+3. Press Down. The rows should be: Continue Watching (if you watched something), Next Up (if any), then the
+   Top 10 row third (big outlined numbers 1-10 behind the posters), then your catalogs in their order.
+   Capture on the first row (S-HOME-ROW; video 11-46 s).
+4. Press Down to the Top 10 row: capture (S-HOME-TOP10; video 44-58 s). No Top 10 row at all is fine only
+   if none of your catalog names contains "Top 10", "Trending" or "Popular": note it.
+5. Press Right a few times on a row: the focused card shows title art and badges, the metadata line and
+   synopsis slide in under it. Compare the motion with the video.
+
+**10.5 Tab switch with skeleton**
+1. Press Up until the top bar opens: capture (S-TOPBAR). The focused tab has a white pill.
+2. Move Right to **Shows** and press OK. Watch closely: grey placeholder shapes (the skeleton) should show
+   for a moment, then fade to the Shows page with its own billboard and series rows. Capture once loaded
+   (S-SHOWS-PAGE).
+3. Back to the top bar, go to **Movies**, press OK: same skeleton, then movie rows. Capture (S-MOVIES-PAGE).
+4. Go back to **Home**. Check the switch looks smooth, with no black flash or jump.
+
+**10.6 Play a title, see Continue Watching update**
+1. On Home, open any title and play it (section "Try playback" / section 8). Let it play at least 2 minutes.
+2. Press Back to stop and return to Home.
+3. Without restarting the app, Continue Watching should now be the first row with that title first and a
+   red progress bar under it. If the row only appears after a restart, note it.
+
+**10.7 Fast scroll and FPS**
+1. Show the FPS line (Red / 1 / Info).
+2. On Home, hold Down until you have passed 20 rows (or the last row), then hold Up back to the top.
+3. Then hold Right along a long row for about 5 seconds.
+4. Write down the lowest FPS you saw while moving, and the p95 number. 60 is the target. Note any stutter
+   or posters that stay blank for long.
+5. Repeat step 2 on Shows and on Movies.
+
+**10.8 Start time (first and second start)**
+1. Close the app completely: Home button, then in the TV's app list close AIOSflix (or turn the TV off and
+   on with the remote's power button held for 3 s, to be sure).
+2. Open AIOSflix, open your profile, show the FPS line: note the `start <ms>` number (first start).
+3. Close it completely again and repeat: note the second `start` number. The second is usually faster
+   because catalogs come from the saved copy. Each start is also written to `startup.log` in the app data
+   dir (section 6), with "cache hit" or not.
+
+**10.9 Start with the network off**
+1. Close the app completely. On the TV: Settings, General, Network, turn Wi-Fi off (or unplug the cable).
+2. Open AIOSflix and your profile. Expected: Home shows the rows saved last time (posters may be missing),
+   or a clear error message. Not expected: a crash, a black screen, or the app hanging. Note what you see.
+3. Turn the network back on and reopen the app: everything loads again.
+
+**10.10 Bring the captures back and compare**
+1. Pull the captures as in 9.5 into `<captures>/`.
+2. In the project folder: `python scripts/ui_compare.py batch <captures> --out <captures>/out`
+3. Look first at the flagged ones; open `out/side-<name>.png` (TV left, video right). What to look at: 9.7.
+
+Send back: the `out` folder (or the flagged side images), photos of anything wrong, the FPS numbers from 10.7,
+the two start times from 10.8, what happened in 10.6 and 10.9, all with step numbers.

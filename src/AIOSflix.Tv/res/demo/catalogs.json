@@ -72,7 +72,17 @@
  {
   "type": "series",
   "id": "demo-top10",
-  "name": "Top 10 TV Shows Today",
+  "name": "Top 10 TV Shows",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "movie",
+  "id": "demo-top10m",
+  "name": "Top 10 Movies",
   "extra": [
    {
     "name": "skip"

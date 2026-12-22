@@ -21,6 +21,9 @@ namespace AIOSflix.Core.Data
         public Task<IReadOnlyList<MetaPreview>> GetMetasAsync(OpenedProfile p, CatalogDef c, int skip, CancellationToken ct) =>
             _client.GetCatalogAsync(p, c, skip, ct);
 
+        public Task<CatalogPage> GetPageAsync(OpenedProfile p, CatalogDef c, CatalogQuery q, CancellationToken ct) =>
+            _client.GetCatalogPageAsync(p, c, q, ct);
+
         public Task<MetaDetail> GetMetaAsync(OpenedProfile p, string type, string id, CancellationToken ct) =>
             _client.GetMetaAsync(p, type, id, ct);
 

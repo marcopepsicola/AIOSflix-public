@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using AIOSflix.Core.Data;
 using AIOSflix.Core.Home;
 using Xunit;
@@ -76,12 +77,129 @@ public class HomeTests
         Assert.Equal(2, HomeBadges.Pills(Badged("series", new[] { "A", "B", "C" }, null, 1)).Count);
     }
 
-    [Fact]
-    public void Top10ByCatalogName()
+    static CatalogDef C(string type, string id, string name, bool req = false, bool disc = false)
     {
-        Assert.True(HomeBadges.IsTop10(Cat("series", "Top 10 TV Shows Today")));
-        Assert.True(HomeBadges.IsTop10(Cat("movie", "top10 movies")));
-        Assert.False(HomeBadges.IsTop10(Cat("movie", "Trending Now")));
-        Assert.False(HomeBadges.IsTop10(null));
+        return new CatalogDef(type, id, name, req ? new[] { new CatalogExtra("search", true, null) } : new CatalogExtra[0], disc);
+    }
+
+    static readonly CatalogDef[] Mixed =
+    {
+        C("movie", "m1", "Movies One"), C("series", "s1", "Shows One"), C("movie", "m2", "Movies Two"),
+        C("series", "s2", "Shows Two"), C("movie", "m3", "Top 10 Movies"), C("series", "s3", "Trending Shows"),
+    };
+
+    static string[] Ids(PagePlan p) { return p.Rows.Select(r => r.Catalog == null ? r.Title : r.Catalog.Id).ToArray(); }
+
+    [Fact]
+    public void PagesFilterByType()
+    {
+        Assert.All(PageMap.Build(PageKind.Shows, Mixed, true, true, null).Rows, r => Assert.Equal("series", r.Catalog.Type));
+        Assert.All(PageMap.Build(PageKind.Movies, Mixed, false, false, null).Rows, r => Assert.Equal("movie", r.Catalog.Type));
+        var home = PageMap.Build(PageKind.Home, new[] { C("movie", "m", "M"), C("channel", "c", "C"), C("series", "s", "S") }, false, false, null);
+        Assert.Equal(new[] { "m", "s" }, Ids(home));
+    }
+
+    [Fact]
+    public void RequiredExtraCatalogIsNeverARow()
+    {
+        var p = PageMap.Build(PageKind.Home, new[] { C("movie", "a", "A"), C("movie", "b", "B", req: true) }, false, false, null);
+        Assert.Equal(new[] { "a" }, Ids(p));
+    }
+
+    [Fact]
+    public void EmptyRowsAreDropped()
+    {
+        var p = PageMap.Build(PageKind.Home, Mixed, true, false, null).WithoutEmpty(c => c.Id == "m2" || c.Id == "m1");
+        Assert.DoesNotContain("m2", Ids(p));
+        Assert.Equal("Continue Watching", p.Rows[0].Title);
+        Assert.Equal("s1", p.BillboardSource.Id);
+        Assert.Equal(RowRole.Top10, p.Rows[2].Role);
+    }
+
+    [Fact]
+    public void Top10IsThird()
+    {
+        var p = PageMap.Build(PageKind.Movies, Mixed, false, false, null);
+        Assert.Equal(new[] { "m1", "m2", "m3" }, Ids(p));
+        Assert.Equal(RowRole.Top10, p.Rows[2].Role);
+        var h = PageMap.Build(PageKind.Shows, Mixed, false, false, null);
+        Assert.Equal(new[] { "s1", "s2", "s3" }, Ids(h));
+        Assert.Equal("s3", h.Rows[2].Catalog.Id);
+        var few = PageMap.Build(PageKind.Home, new[] { C("movie", "a", "A"), C("movie", "t", "Popular") }, false, false, null);
+        Assert.Equal(RowRole.Top10, few.Rows[1].Role);
+        var none = PageMap.Build(PageKind.Home, new[] { C("movie", "a", "A") }, false, false, null);
+        Assert.DoesNotContain(none.Rows, r => r.Role == RowRole.Top10);
+    }
+
+    [Fact]
+    public void Top10OnHomeIsFirstMatchOfEitherTypeAtThirdPlace()
+    {
+        var p = PageMap.Build(PageKind.Home, Mixed, true, true, null);
+        Assert.Equal(new[] { "Continue Watching", "Next Up", "m3", "m1", "s1", "m2", "s2", "s3" }, Ids(p));
+        Assert.Equal(RowRole.Top10, p.Rows[2].Role);
+    }
+
+    [Fact]
+    public void WatchRowsFirstOnHomeOnly()
+    {
+        var home = PageMap.Build(PageKind.Home, Mixed, true, true, null);
+        Assert.Equal(RowRole.ContinueWatching, home.Rows[0].Role);
+        Assert.Equal(RowRole.NextUp, home.Rows[1].Role);
+        Assert.Null(home.Rows[0].Catalog);
+        Assert.Equal("m3", home.BillboardSource.Id); // first non-watch row; the Top 10 row sits third
+        Assert.Equal("m1", PageMap.Build(PageKind.Home, Mixed, false, false, null).BillboardSource.Id);
+        Assert.DoesNotContain(PageMap.Build(PageKind.Shows, Mixed, true, true, null).Rows, r => r.Catalog == null);
+        Assert.DoesNotContain(PageMap.Build(PageKind.Movies, Mixed, true, true, null).Rows, r => r.Catalog == null);
+        Assert.Equal("s1", PageMap.Build(PageKind.Shows, Mixed, true, true, null).BillboardSource.Id);
+        Assert.Null(PageMap.Build(PageKind.Shows, new CatalogDef[0], true, true, null).BillboardSource);
+    }
+
+    [Fact]
+    public void OverrideWinsWhenEligible()
+    {
+        var p = PageMap.Build(PageKind.Shows, Mixed, false, false, new CatalogOverrides("s1"));
+        Assert.Equal(RowRole.Top10, p.Rows.Single(r => r.Catalog.Id == "s1").Role);
+        Assert.Equal(RowRole.Row, p.Rows.Single(r => r.Catalog.Id == "s3").Role);
+        var bad = PageMap.Build(PageKind.Shows, Mixed, false, false, new CatalogOverrides("m1"));
+        Assert.Equal(RowRole.Top10, bad.Rows.Single(r => r.Catalog.Id == "s3").Role);
+    }
+
+    [Fact]
+    public void OnlyOnDiscoverIsOffHomeOnly()
+    {
+        var cats = new[] { C("movie", "a", "A"), C("movie", "d", "D", disc: true) };
+        Assert.Equal(new[] { "a" }, Ids(PageMap.Build(PageKind.Home, cats, false, false, null)));
+        Assert.Equal(new[] { "a", "d" }, Ids(PageMap.Build(PageKind.Movies, cats, false, false, null)));
+    }
+
+    [Fact]
+    public void ManifestParsesOnlyOnDiscover()
+    {
+        var c = AioJson.Catalogs(Newtonsoft.Json.Linq.JToken.Parse("[{\"type\":\"movie\",\"id\":\"x\",\"onlyOnDiscover\":true},{\"type\":\"movie\",\"id\":\"y\"}]"));
+        Assert.True(c[0].OnlyOnDiscover);
+        Assert.False(c[1].OnlyOnDiscover);
+    }
+
+    [Fact]
+    public void RankPillIsIndexPlusOne()
+    {
+        Assert.Equal("#1 in TV Shows", HomeBadges.RankPill(0, "series").Text);
+        Assert.Equal("#10 in Movies", HomeBadges.RankPill(9, "movie").Text);
+        Assert.Null(HomeBadges.RankPill(10, "movie"));
+    }
+
+    static MetaDetail Detail(string type, params Video[] v) { return new MetaDetail(new MetaPreview("id", type, "N", null, null, null, null, null, null, null, null, null), v); }
+    static Video V(int s, int e, string d) { return new Video("v" + s + e, s, e, "t", d, null, null); }
+    static readonly System.DateTime Now = new System.DateTime(2026, 6, 30);
+
+    [Fact]
+    public void DateBadgeRules()
+    {
+        Assert.Equal("New Season", HomeBadges.DateBadge(Detail("series", V(1, 1, "2020-01-01T00:00:00Z"), V(2, 1, "2026-06-10T00:00:00Z")), Now));
+        Assert.Equal("Recently Added", HomeBadges.DateBadge(Detail("series", V(1, 1, "2020-01-01T00:00:00Z"), V(1, 2, "2026-06-20T00:00:00Z")), Now));
+        Assert.Equal("Recently Added", HomeBadges.DateBadge(Detail("movie", V(1, 1, "2026-06-29T00:00:00Z")), Now));
+        Assert.Null(HomeBadges.DateBadge(Detail("series", V(2, 1, "2026-04-01T00:00:00Z")), Now));
+        Assert.Null(HomeBadges.DateBadge(Detail("movie", V(1, 1, "2026-08-01T00:00:00Z")), Now));
+        Assert.Null(HomeBadges.DateBadge(Detail("movie"), Now));
     }
 }

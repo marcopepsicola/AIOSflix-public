@@ -7,7 +7,7 @@ namespace AIOSflix.Core.Data
     {
         public static string Base(Uri server) => server.ToString().TrimEnd('/');
 
-        static string Root(Uri server, OpenedProfile p) =>
+        internal static string Root(Uri server, OpenedProfile p) =>
             Base(server) + "/stremio/" + Uri.EscapeDataString(p.Uuid) + "/" + Uri.EscapeDataString(p.EncryptedPassword);
 
         /// <summary>AIOStreams' Jellyfin API root; the credentials ride in the path (R1.2-009).</summary>
@@ -16,10 +16,19 @@ namespace AIOSflix.Core.Data
 
         public static string Manifest(Uri server, OpenedProfile p) => Root(server, p) + "/manifest.json";
 
-        public static string Catalog(Uri server, OpenedProfile p, CatalogDef c, int skip = 0)
+        public static string Catalog(Uri server, OpenedProfile p, CatalogDef c, int skip = 0) =>
+            Catalog(server, p, c, skip, null, null);
+
+        /// <summary>Extras go in one "/skip=N&amp;genre=G&amp;search=S" segment (fixed order, values escaped), omitted when none.</summary>
+        public static string Catalog(Uri server, OpenedProfile p, CatalogDef c, int skip, string genre, string search)
         {
             var path = Root(server, p) + "/catalog/" + Uri.EscapeDataString(c.Type) + "/" + Uri.EscapeDataString(c.Id);
-            return skip > 0 ? path + "/skip=" + skip + ".json" : path + ".json";
+            var ex = new System.Collections.Generic.List<string>();
+            if (skip > 0) ex.Add("skip=" + skip);
+            if (!string.IsNullOrEmpty(genre)) ex.Add("genre=" + Uri.EscapeDataString(genre));
+            if (!string.IsNullOrEmpty(search)) ex.Add("search=" + Uri.EscapeDataString(search));
+            if (ex.Count > 0) path += "/" + string.Join("&", ex);
+            return path + ".json";
         }
 
         public static string Meta(Uri server, OpenedProfile p, string type, string id) =>
