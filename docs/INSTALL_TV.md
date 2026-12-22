@@ -290,3 +290,78 @@ ones do not get overwritten: only compare the new numbers.
 
 Send back: the `out` folder (or the flagged side images), photos of anything wrong, the FPS numbers from 10.7,
 the two start times from 10.8, what happened in 10.6 and 10.9, all with step numbers.
+
+## 11. TV check for phase 1.5 (title pages)
+Goal: open the new title page from every way in, compare it with the video, rate a title, play from it, and
+bring back captures. Keep `2025 Netflix TV UI.mp4` open on the PC (title page: the part after a card is opened).
+Write down everything you see with the step number (e.g. "11.5 step 2: wrong episode").
+
+**11.1 Install the new build**
+1. On the PC, in the project folder: `dotnet build AIOSflix.sln -c Release` (makes `dist/AIOSflix.tpk`).
+2. Install it as in section 3 (apps2samsung, "Install a file", pick `dist/AIOSflix.tpk`). Sign-in is kept.
+3. Use live mode (your real server), not demo. Empty `<captures>/` on the PC (see 10.2).
+Keys as in 10.3: **Red** (or **1** / **Info**) shows the FPS line, **Green** (or **2**) captures.
+
+**11.2 Open the title page from each billboard and from a card**
+1. Home: on the billboard press Right to **More Info**, then OK. The title page opens (big picture, title art,
+   meta line, synopsis, buttons). Press Back: you are on Home again.
+2. Top bar, **Shows**, OK; on its billboard do the same (More Info, OK, Back). Then **Movies**, the same.
+3. On Home press Down to a catalog row (not Continue Watching), move Right to any card, press OK: the title
+   page of that card opens. Also try one card of the Top 10 row.
+4. On a Continue Watching or Next Up card, OK still plays at once (on purpose); its title page opens from
+   the billboard's More Info only when that title is on the billboard.
+
+**11.3 Check the title page against the video**
+1. Open a series. Wait until the picture and text load. Compare with the video: title art top-left, grey meta
+   line (year, seasons, rating), 3 lines of synopsis, cast line, the three round icons, then the buttons
+   (Play white when focused, Episodes & More, More Like This).
+2. Capture (S-DETAIL; the file is `S-DETAIL-<n>.png`).
+3. Show the FPS line: note the number at rest and while moving Up/Down on the buttons. 60 is the target.
+4. Open a movie too: there is no Episodes & More button, the rest is the same.
+
+**11.4 Episodes & More and More Like This**
+1. On a series, go to **Episodes & More**, OK. Left: small logo, seasons; right: episode list with pictures,
+   "Episode n", title, synopsis, runtime; the focused picture has a white ring. Move Down past 4 episodes:
+   the list scrolls. Move Left to the seasons and pick another season.
+2. Capture (S-DETAIL-EPISODES; file `S-DETAIL-EPISODES-<n>.png`). Press Back: you are on the title page.
+3. Go to **More Like This**, OK: a heading and a grid of 4 posters per line. OK on a poster: that title
+   replaces the page. Back returns to the title before, Back again closes the grid. Capture (S-DETAIL-SIMILAR).
+   An empty grid, or titles that are not similar at all, is worth a note.
+
+**11.5 Rate a title, see it stay after a restart**
+1. On the title page press Up to the round icons (Not for me, Like, Love). Pick **Like** with OK: the icon
+   fills. Note which one you picked.
+2. Close the app completely (as in 10.8 step 1), open it again, open the same title: the same icon must
+   still be filled. If it is empty, note it.
+
+**11.6 Play from the title page**
+1. On a series you have half watched, press **Play**: the player must start at the right episode and at the
+   point where you stopped (or the next episode if that one was finished).
+2. Back to the title page, Episodes & More, pick a different episode, OK: that episode plays from its
+   start (or from its own resume point).
+3. A movie: Play starts it (from the resume point if you watched part of it).
+4. After the player, press Back to the title page, then Back again: you must land on Home on the same card
+   you opened, with Continue Watching updated.
+
+**11.7 Bring the captures back and compare**
+1. Pull the captures as in 9.5 into `<captures>/`. No renaming: the names are spec ids.
+2. In the project folder: `python scripts/ui_compare.py batch <captures> --out <captures>/out`
+3. Look at the flagged ones first (`out/side-<name>.png`, TV left, video right; what to look at: 9.7).
+   Expected differences: the video's backdrop is a trailer playing, ours is a still picture.
+
+**11.8 Photos of anything wrong**
+Anything that looks wrong (cut text, wrong colours, missing pictures, a crash): take a phone photo of the
+TV and note the step. After a crash, send `crash.log` (section 6).
+
+**11.9 Still-open checks from earlier phases** (yes/no; do each once if not done yet)
+- [ ] Posters and pictures appear at all (the plain image path works), on Home and on the title page. (10.4)
+- [ ] Top bar tabs look medium weight (a bit bolder than plain text), not regular. (10.5 step 1)
+- [ ] With the network off the app opens and shows the saved rows, no crash or hang. (10.9)
+- [ ] Continue Watching updates after playing without a restart. (10.6)
+- [ ] FPS while holding arrows on Home, Shows and Movies, and both start times. (10.7, 10.8)
+- [ ] Captures of the 1.3/1.4 screens compared with `ui_compare.py batch`. (9.3-9.7, 10.10)
+- [ ] Playback of real streams: start, seek, audio and subtitles, resume. (section 8)
+- [ ] Morning checklist items still open. (section 7)
+
+Send back: the `out` folder (or the flagged side images), the FPS numbers from 11.3, the photos, the answers
+to 11.5, 11.6 and the 11.9 checklist, all with step numbers.

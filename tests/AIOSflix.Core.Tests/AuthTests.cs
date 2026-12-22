@@ -93,6 +93,29 @@ public class AuthTests
         Assert.Equal("e", f.Text);
     }
 
+    [Theory]
+    [InlineData("https://aio.example.com", "https://aio.example.com/")]
+    [InlineData("aio.example.com", "https://aio.example.com/")]
+    [InlineData("https://aio.example.com/jellyfin", "https://aio.example.com/")]
+    [InlineData("https://aio.example.com/jellyfin/", "https://aio.example.com/")]
+    [InlineData("  https://aio.example.com/stremio/u/p/manifest.json ", "https://aio.example.com/")]
+    [InlineData("https://aio.example.com/configure", "https://aio.example.com/")]
+    [InlineData("http://192.168.1.20:3000/api/v1/status", "http://192.168.1.20:3000/")]
+    [InlineData("https://host.example.com/aio/jellyfin", "https://host.example.com/aio/")]
+    public void ServerAddressKeepsOnlyTheRoot(string typed, string expected)
+    {
+        Assert.Equal(expected, ServerAddress.Parse(typed).ToString());
+    }
+
+    [Theory]
+    [InlineData("")]
+    [InlineData("   ")]
+    [InlineData("ftp://aio.example.com")]
+    public void ServerAddressRejectsNonAddresses(string typed)
+    {
+        Assert.Null(ServerAddress.Parse(typed));
+    }
+
     [Fact]
     public void ShiftTogglesCapsAndTypesUpperCase()
     {

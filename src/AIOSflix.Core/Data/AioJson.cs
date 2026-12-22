@@ -160,7 +160,29 @@ namespace AIOSflix.Core.Data
             if (id == null || type == null || name == null) return null;
             return new MetaPreview(id, type, name, Str(m["poster"]), Str(m["posterShape"]), Str(m["background"]),
                 Str(m["logo"]), Strings(m["genres"]), Str(m["imdbRating"]), Str(m["releaseInfo"]),
-                Str(m["runtime"]), Str(m["description"]));
+                Str(m["runtime"]), Str(m["description"]), Cast: Cast(m));
+        }
+
+        /// <summary>`cast` string array, else `links` entries with category "actor" (their names).</summary>
+        static IReadOnlyList<string> Cast(JToken m)
+        {
+            var c = Strings(m["cast"]);
+            if (c.Count > 0) return c;
+            var l = new List<string>();
+            if (m["links"] is JArray a)
+                foreach (var x in a)
+                    if (Str(x["category"]) == "actor") { var n = Str(x["name"]); if (n != null) l.Add(n); }
+            return l;
+        }
+
+        /// <summary>Minutes from a number or text such as "45 min" (first integer); null when none.</summary>
+        static int? RuntimeMin(JToken t)
+        {
+            var n = Int(t);
+            if (n != null) return n;
+            var s = Str(t); if (s == null) return null;
+            var mt = System.Text.RegularExpressions.Regex.Match(s, @"\d+");
+            return mt.Success && int.TryParse(mt.Value, out var r) ? r : (int?)null;
         }
 
         /// <summary>Tolerant {meta}: videos without season/episode/title are kept; sorted by season then episode, nulls last (stable).</summary>
@@ -176,7 +198,7 @@ namespace AIOSflix.Core.Data
                     var id = Str(v["id"]);
                     if (id == null) continue;
                     videos.Add(new Video(id, Int(v["season"]), Int(v["episode"]), Str(v["title"]) ?? Str(v["name"]),
-                        Str(v["released"]), Str(v["thumbnail"]), Str(v["overview"]) ?? Str(v["description"])));
+                        Str(v["released"]), Str(v["thumbnail"]), Str(v["overview"]) ?? Str(v["description"]), RuntimeMin(v["runtime"])));
                 }
             var sorted = videos.Select((v, i) => (v, i))
                 .OrderBy(x => x.v.Season == null).ThenBy(x => x.v.Season ?? 0)

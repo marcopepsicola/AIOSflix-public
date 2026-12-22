@@ -76,6 +76,35 @@ namespace AIOSflix.Core.Tests
         }
 
         [Fact]
+        public async Task SignIn_KeepsEveryCookieNameValuePair()
+        {
+            var (c, _) = Make(r =>
+            {
+                var resp = Fixture("session_number");
+                resp.Headers.Add("Set-Cookie", "aiostreams.config-session=abc123; Path=/api; HttpOnly; Secure");
+                resp.Headers.Add("Set-Cookie", "aiostreams.has-config-session=1; Path=/");
+                return resp;
+            });
+            await c.SignInAsync(Server, "u", "p", default);
+            Assert.Equal("aiostreams.config-session=abc123; aiostreams.has-config-session=1", c.SessionCookie);
+        }
+
+        [Fact]
+        public async Task RedirectToLoginPage_IsASessionProblem_NotNotJson()
+        {
+            var (c, _) = Make(r =>
+            {
+                var resp = new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("<html>login</html>", Encoding.UTF8, "text/html") };
+                resp.RequestMessage = new HttpRequestMessage(HttpMethod.Get, "https://aio.example.test/login?next=%2Fapi%2Fv1%2Fprofiles");
+                return resp;
+            });
+            c.RestoreSession(Server, "aiostreams.config-session=expired");
+            var ex = await Assert.ThrowsAsync<AioException>(() => c.GetProfilesAsync(default));
+            Assert.Equal(AioErrorKind.WrongPassword, ex.Kind);
+            Assert.Contains("Sign in again", ex.UserMessage);
+        }
+
+        [Fact]
         public async Task SignIn_ExpiresAt_NumberAndIsoBoth()
         {
             var (c, _) = Make(r => Fixture("session_number"));

@@ -1,11 +1,10 @@
 """Netflix TV UI reference video: scene cuts, focus moves, frame extraction.
 Needs ffmpeg/ffprobe on PATH. Frame numbers are 1-based (frame 1 = t 0.0 s).
 """
-import argparse, bisect, json, math, re, subprocess, sys
+import argparse, bisect, json, math, os, re, subprocess, sys
 from pathlib import Path
 
-import os
-VIDEO = Path(os.environ.get("UI_VIDEO", "ui-reference.mp4"))  # set UI_VIDEO to the reference video path
+VIDEO = Path(os.environ.get("UI_VIDEO", "ui-reference.mp4"))
 CACHE = Path(__file__).resolve().parent.parent / ".cache" / "ui-frames"
 FPS = 25.0
 W, H = 64, 36  # low-res gray frames for the focus-move analysis

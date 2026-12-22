@@ -4,6 +4,7 @@ using System.Net.Http;
 using System.Threading;
 using AIOSflix.Core.Data;
 using AIOSflix.Core.Playback;
+using AIOSflix.Core.Title;
 
 namespace AIOSflix.Tv
 {
@@ -39,7 +40,9 @@ namespace AIOSflix.Tv
         {
             DataDir = dataDir;
             Store = new FileSecureStore(dataDir);
-            Client = new AioClient(new HttpClientHandler());
+            // UseCookies off: the client keeps the session cookie itself and sends it on every call, so it does not
+            // depend on the platform's cookie jar (path and Secure rules differ on the TV).
+            Client = new AioClient(new HttpClientHandler { UseCookies = false });
             _root = Path.GetFullPath(Path.Combine(resourceDir, ".."));
         }
 
@@ -108,6 +111,21 @@ namespace AIOSflix.Tv
             }
             _watchUuid = op.Uuid;
             return _watch;
+        }
+
+        TitleRatings _ratings;
+        string _ratingsUuid;
+        /// <summary>Title ratings of a profile: stored on this TV, mirrored to the server when signed in live (same test as WatchFor).</summary>
+        public TitleRatings RatingsFor(OpenedProfile op)
+        {
+            if (_ratings != null && _ratingsUuid == op.Uuid) return _ratings;
+            RatingMirror mirror = null;
+            Uri server;
+            if (!Demo && !_jellyfinOff && Uri.TryCreate(Store.Get(StoreKeys.Server), UriKind.Absolute, out server))
+                mirror = new RatingMirror(new HttpClientHandler(), server, op);
+            _ratings = new TitleRatings(new RatingStore(Path.Combine(DataDir, "ratings")), mirror, op.Uuid);
+            _ratingsUuid = op.Uuid;
+            return _ratings;
         }
 
         void LogWatch(string line)

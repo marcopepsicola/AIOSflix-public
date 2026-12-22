@@ -19,7 +19,8 @@ namespace AIOSflix.Tv.Ui
     /// below-peek) and are recycled on Up/Down; metas per row are cached as data only. Left/Right slide the posters and
     /// crossfade the card; Up/Down slide the rows. A key during an animation completes it first (nothing is dropped).
     /// "Continue Watching" and "Next Up" (T5) come first when non-empty: rows made from the watch state, with a red progress
-    /// bar under each poster; Select on them resumes. Their posters are filled in from the metas afterwards.
+    /// bar under each poster; Select on them resumes. Their posters are filled in from the metas afterwards. Select on any other
+    /// card, and More Info on the billboard, push the title page (DetailScreen); billboard Play still plays.
     /// </summary>
     public sealed class HomeScreen : Screen
     {
@@ -80,6 +81,7 @@ namespace AIOSflix.Tv.Ui
         {
             _svc = svc;
             _op = op;
+            _play = new PlayLauncher(svc, op);
             _catalogs = catalogs;
             _resume = resume ?? new ResumeItem[0];
             _nextUp = nextUp ?? new ResumeItem[0];
@@ -533,7 +535,7 @@ namespace AIOSflix.Tv.Ui
             if (action == KeyAction.Select)
             {
                 if (p.BbBtn == 0) PlayAt(p, p.BbRow, 0);
-                // More Info: no-op until 1.5 (detail page)
+                else if (BbReady(p)) OpenDetail(BbMeta(p), p.Cats[p.BbRow]); // More Info: the title page
                 return true;
             }
             Direction d;
@@ -892,46 +894,38 @@ namespace AIOSflix.Tv.Ui
             LoadAhead(_p);
         }
 
-        bool _opening;
+        PlayLauncher _play;
 
-        /// <summary>Select on a card: a watch-state card resumes its item; a movie plays from its saved position; a series plays its
-        /// resume / next-up episode, else the first episode.</summary>
-        void PlayFocused() { PlayAt(_p, _p.Nav.Row, _p.Nav.Column); }
+        /// <summary>Select on a card: a watch-state card (Continue Watching / Next Up) resumes its item (a movie from its saved position; a series
+        /// its resume / next-up episode, else the first); any other card opens its title page (DetailScreen), as More Info does.</summary>
+        void PlayFocused()
+        {
+            var p = _p;
+            if (p.N == 0) return;
+            int row = p.Nav.Row, col = p.Nav.Column;
+            if (p.Items[row] != null) { PlayAt(p, row, col); return; } // Continue Watching / Next Up cards keep resuming
+            var list = p.Metas[row];
+            if (list != null && col < list.Count) OpenDetail(list[col], p.Cats[row]);
+        }
+
+        /// <summary>Pushes the title page of a movie / series (More Info, Select on a catalog card); queued prefetches stop first.</summary>
+        void OpenDetail(MetaPreview m, CatalogDef source)
+        {
+            if (m == null || (m.Type != "movie" && m.Type != "series")) return;
+            _svc.Images.CancelQueued(ImagePriority.Prefetch);
+            _svc.Push(new DetailScreen(_svc, _op, m, _play, _resume.Concat(_nextUp).ToList(), _catalogs,
+                source != null && source.Id != "resume" && source.Id != "nextup" ? source : null)); // the row's catalog is More Like This's fallback
+        }
 
         async void PlayAt(Page p, int row, int col)
         {
-            if (_opening || p.N == 0) return;
+            if (p.N == 0) return;
             var list = p.Metas[row];
             if (list == null || col >= list.Count) return;
             var m = list[col];
             if (m.Type != "movie" && m.Type != "series") return;
-            var hint = p.Items[row] != null ? p.Items[row][col]
-                : _resume.Concat(_nextUp).FirstOrDefault(x => x.MetaId == m.Id && (m.Type == "series" || x.VideoId == m.Id));
-            _opening = true;
-            try
-            {
-                MetaDetail meta = null;
-                Video ep = null;
-                string videoId = m.Id;
-                if (m.Type == "series")
-                {
-                    meta = await _svc.Data.GetMetaAsync(_op, m.Type, m.Id, CancellationToken.None);
-                    ep = (hint == null ? null : meta.Videos.FirstOrDefault(v => v.Id == hint.VideoId)) ?? EpisodeOrder.First(meta.Videos);
-                    if (ep == null) { Toast("No episodes"); return; }
-                    if (hint != null && hint.VideoId != ep.Id) hint = null;
-                    videoId = ep.Id;
-                }
-                var streams = await _svc.Data.GetStreamsAsync(_op, m.Type, videoId, CancellationToken.None);
-                var pick = StreamPicker.Pick(streams);
-                if (pick.AutoPick == null) { Toast(pick.NoPlayableReason); return; }
-                long start = hint == null ? 0 : ResumeRules.ResumePositionMs(hint.PositionMs, hint.DurationMs);
-                _svc.WatchFor(_op);
-                _svc.Local?.Describe(m.Id, m.Name, m.Poster);
-                _svc.Images.CancelQueued(ImagePriority.Prefetch); // the player needs the network
-                _svc.Push(new PlayerScreen(_svc, new PlayRequest(_op, m.Type, m.Id, m.Name, meta, ep, pick, start)));
-            }
-            catch (Exception ex) { Toast(AppServices.Message(ex)); }
-            finally { _opening = false; }
+            var hint = p.Items[row] != null ? p.Items[row][col] : PlayLauncher.HintFor(m, _resume.Concat(_nextUp));
+            await _play.ChooseAndPlayAsync(m, null, hint, Toast);
         }
 
         TextLabel _toast;

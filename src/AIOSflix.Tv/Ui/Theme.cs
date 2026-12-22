@@ -160,6 +160,128 @@ namespace AIOSflix.Tv.Ui
         public const int BillboardTintStrips = 6;                             // own choice: strips of BillboardBgTop fading out below the top
         public const int BillboardTintH = 300;                                // own choice: height of that tint
 
+        // ---- Title page (docs/ui-spec/S-DETAIL.json) ----
+        public static readonly int[] DetailBackdrop = { 0, 0, 1920, 1080 };   // spec: S-DETAIL.DetailBackdrop
+        public static readonly int[] DetailSeriesTag = { 69, 48, 147, 36 };   // spec: S-DETAIL.DetailSeriesTag
+        public static readonly int[] DetailTitleArt = { 72, 93, 561, 111 };   // spec: S-DETAIL.DetailTitleArt
+        public static readonly int[] DetailMeta = { 72, 228, 447, 30 };       // spec: S-DETAIL.DetailMeta
+        public static readonly int[] DetailRating = { 72, 267, 42, 27 };      // spec: S-DETAIL.DetailRating (age rating chip: not shown, no data)
+        public static readonly int[] DetailAdvisory = { 129, 273, 36, 18 };   // spec: S-DETAIL.DetailAdvisory (not shown, no data)
+        public static readonly int[] DetailSynopsis = { 72, 318, 792, 105 };  // spec: S-DETAIL.DetailSynopsis
+        public static readonly int[] DetailCast = { 72, 450, 543, 18 };       // spec: S-DETAIL.DetailCast
+        public static readonly int[] DetailIconDislike = { 108, 516, 30, 39 };// spec: S-DETAIL.DetailIconDislike
+        public static readonly int[] DetailIconLike = { 198, 516, 30, 39 };   // spec: S-DETAIL.DetailIconLike
+        public static readonly int[] DetailIconLove = { 282, 516, 36, 39 };   // spec: S-DETAIL.DetailIconLove
+        public static readonly int[] DetailPlayPill = { 68, 580, 570, 63 };   // spec: S-DETAIL.DetailPlayPill
+        public static readonly int[] DetailPlayIcon = { 108, 597, 27, 30 };   // spec: S-DETAIL.DetailPlayIcon
+        public static readonly int[] DetailPlayLabel = { 153, 603, 192, 24 }; // spec: S-DETAIL.DetailPlayLabel
+        public static readonly int[] DetailEpisodesPill = { 68, 649, 570, 63 };// spec: S-DETAIL.DetailEpisodesPill
+        public static readonly int[] DetailEpisodesIcon = { 99, 666, 36, 27 };// spec: S-DETAIL.DetailEpisodesIcon
+        public static readonly int[] DetailEpisodesLabel = { 153, 672, 231, 24 }; // spec: S-DETAIL.DetailEpisodesLabel
+        public static readonly int[] DetailMoreIcon = { 99, 735, 36, 27 };    // spec: S-DETAIL.DetailMoreIcon
+        public static readonly int[] DetailMoreLabel = { 153, 741, 198, 21 }; // spec: S-DETAIL.DetailMoreLabel
+        public const int DetailBgLeft = 0x060606;                             // spec: S-DETAIL.DetailBgLeft
+        public const int DetailMetaText = 0x9E9E9E;                           // spec: S-DETAIL.DetailMetaText
+        public const int DetailSynopsisText = 0xAEAEAE;                       // spec: S-DETAIL.DetailSynopsisText
+        public const int DetailCastText = 0x838383;                           // spec: S-DETAIL.DetailCastText
+        public const int DetailIconStroke = 0xAEAEAE;                         // spec: S-DETAIL.DetailIconStroke
+        public const int DetailPlayFill = 0xFFFFFF;                           // spec: S-DETAIL.DetailPlayFill
+        public const int DetailPlayText = 0x111313;                           // spec: S-DETAIL.DetailPlayText
+        public const int DetailEpisodesFill = 0xFFFFFF;                       // spec: S-DETAIL.DetailEpisodesFill
+        public const int DetailEpisodesText = 0x111313;                       // spec: S-DETAIL.DetailEpisodesText
+        public const int DetailButtonText = 0xB0B0B0;                         // spec: S-DETAIL.DetailButtonText
+        public const int DetailMoreDimText = 0x5B5B5B;                        // spec: S-DETAIL.DetailMoreDimText
+        public const int DetailRatingFill = 0x4A4A4A;                         // spec: S-DETAIL.DetailRatingFill (age chip, not shown)
+        public const int DetailRatingText = 0xC0C0C0;                         // spec: S-DETAIL.DetailRatingText (age chip, not shown)
+        public const int DetailTitlePink = 0xE93476;                          // spec: S-DETAIL.DetailTitlePink (the trailer's title colour, not used)
+        public const int DetailMetaSize = 24;                                 // spec: S-DETAIL.DetailMetaSize
+        public const int DetailMetaWeight = 500;                              // spec: S-DETAIL.DetailMetaWeight (Medium)
+        public const int DetailSynopsisSize = 29;                             // spec: S-DETAIL.DetailSynopsisSize
+        public const int DetailSynopsisWeight = 400;                          // spec: S-DETAIL.DetailSynopsisWeight (Regular)
+        public const int DetailSynopsisLine = 39;                             // spec: S-DETAIL.DetailSynopsisLine
+        public const int DetailCastSize = 21;                                 // spec: S-DETAIL.DetailCastSize
+        public const int DetailButtonSize = 29;                               // spec: S-DETAIL.DetailButtonSize
+        public const int DetailButtonWeight = 500;                            // spec: S-DETAIL.DetailButtonWeight (Medium)
+        public const int DetailButtonW = 570;                                 // spec: S-DETAIL.DetailButtonW
+        public const int DetailButtonH = 63;                                  // spec: S-DETAIL.DetailButtonH
+        public const int DetailButtonPitch = 69;                              // spec: S-DETAIL.DetailButtonPitch
+        public const int DetailButtonRadius = 6;                              // spec: S-DETAIL.DetailButtonRadius
+        public const int DetailButtonLabelX = 153;                            // spec: S-DETAIL.DetailButtonLabelX
+        public const int DetailButtonIconX = 99;                              // spec: S-DETAIL.DetailButtonIconX
+        public const int DetailLeftX = 72;                                    // spec: S-DETAIL.DetailLeftX
+        public const int DetailShadeW = 1200;                                 // own choice: width of the left shade strips (DetailBgLeft, alpha 1 at x 0 to 0) over the backdrop
+        public const int DetailShadeStrips = 12;                              // own choice: number of those strips
+        public const int DetailTitleSize = 72;                                // own choice: title as bold text when the item has no logo (spec art box h 111)
+        public const int DetailPlayIconSize = 24;                             // own choice: px of the play triangle glyph (as the Home billboard)
+        public const int DetailIconRingD = 66;                                // own choice: focused rating icon: white circle diameter, centred on the icon
+        public const int DetailIconRingInnerD = 60;                           // own choice: inner DetailBgLeft circle (leaves a 3 px white ring)
+        public const int DetailGlyphLineH = 3;                                // own choice: stroke of the Episodes / More glyphs (small Views, so they recolour)
+        public const float DetailPlayFadeFrom = 0.67f;                        // own choice: focused Play fill starts here and fades to 1 (spec trace starts at 0, f1645 -> f1646 jumps to 0.72)
+
+        // ---- Episodes (docs/ui-spec/S-DETAIL-EPISODES.json, X-DETAIL-TO-EPISODES.json) ----
+        public static readonly int[] EpsTitleArt = { 72, 126, 393, 78 };      // spec: S-DETAIL-EPISODES.EpsTitleArt
+        public static readonly int[] EpsMeta = { 72, 234, 219, 24 };          // spec: S-DETAIL-EPISODES.EpsMeta
+        public static readonly int[] EpsSeasonRow = { 68, 346, 546, 63 };     // spec: S-DETAIL-EPISODES.EpsSeasonRow
+        public static readonly int[] EpsSeasonLabel = { 102, 369, 102, 21 };  // spec: S-DETAIL-EPISODES.EpsSeasonLabel
+        public static readonly int[] EpsSeasonCount = { 462, 369, 120, 21 };  // spec: S-DETAIL-EPISODES.EpsSeasonCount (right aligned to x 582)
+        public static readonly int[] EpsThumb1 = { 780, 143, 450, 252 };      // spec: S-DETAIL-EPISODES.EpsThumb1
+        public static readonly int[] EpsLabel1 = { 804, 354, 111, 21 };       // spec: S-DETAIL-EPISODES.EpsLabel1
+        public static readonly int[] EpsTitle1 = { 1272, 186, 144, 21 };      // spec: S-DETAIL-EPISODES.EpsTitle1
+        public static readonly int[] EpsSyn1 = { 1269, 231, 558, 87 };        // spec: S-DETAIL-EPISODES.EpsSyn1
+        public static readonly int[] EpsRun1 = { 1269, 336, 63, 21 };         // spec: S-DETAIL-EPISODES.EpsRun1
+        public const int EpsBg = 0x060606;                                    // spec: S-DETAIL-EPISODES.EpsBg
+        public const int EpsSeasonFill = 0x444444;                            // spec: S-DETAIL-EPISODES.EpsSeasonFill
+        public const int EpsSeasonText = 0xC2C2C2;                            // spec: S-DETAIL-EPISODES.EpsSeasonText
+        public const int EpsSeasonCountText = 0xB2B2B2;                       // src S-DETAIL-EPISODES.colours.EpsSeasonCount (the key is also a box name, so check-theme cannot tag it)
+        public const int EpsMetaText = 0x9E9E9E;                              // spec: S-DETAIL-EPISODES.EpsMetaText
+        public const int EpsRing = 0xFFFFFF;                                  // spec: S-DETAIL-EPISODES.EpsRing
+        public const int EpsTitleText = 0xFFFFFF;                             // spec: S-DETAIL-EPISODES.EpsTitleText
+        public const int EpsSynText = 0xA9ABAB;                               // spec: S-DETAIL-EPISODES.EpsSynText
+        public const int EpsRunText = 0x6F6F6C;                               // spec: S-DETAIL-EPISODES.EpsRunText
+        public const int EpsPitch = 282;                                      // spec: S-DETAIL-EPISODES.EpsPitch
+        public const int EpsRingThick = 5;                                    // spec: S-DETAIL-EPISODES.EpsRingThick
+        public const int EpsThumbRadius = 12;                                 // spec: S-DETAIL-EPISODES.EpsThumbRadius
+        public const int EpsSeasonRadius = 6;                                 // spec: S-DETAIL-EPISODES.EpsSeasonRadius
+        public const int EpsTitleSize = 29;                                   // spec: S-DETAIL-EPISODES.EpsTitleSize
+        public const int EpsSynSize = 25;                                     // spec: S-DETAIL-EPISODES.EpsSynSize
+        public const int EpsSynLine = 33;                                     // spec: S-DETAIL-EPISODES.EpsSynLine
+        public const int EpsRunSize = 25;                                     // spec: S-DETAIL-EPISODES.EpsRunSize
+        public const int EpsLabelSize = 29;                                   // spec: S-DETAIL-EPISODES.EpsLabelSize
+        public const int EpsSeasonLabelSize = 29;                             // spec: S-DETAIL-EPISODES.EpsSeasonLabelSize
+        public const int EpsMetaSize = 24;                                    // spec: S-DETAIL-EPISODES.EpsMetaSize
+        public const int EpsSeasonPitch = 69;                                 // own choice: pitch of the season rows (EpsSeasonLabel 369 to EpsTrailersLabel 438)
+        public const int EpsLabelText = 0xEEEEEE;                            // own choice: "Episode n" label colour (the spec measures ~#EEE)
+        public const int EpsPanelRing = 4;                                    // own choice: white ring around the season row while the season column has the focus (spec shows none)
+        public const int EpsRingRadius = 14;                                  // own choice: radius of the focus ring (the spec says ~14, not measured)
+        public const int EpsSeasonCountSize = 24;                             // own choice: season count text (spec box 120 wide fits "6 episodes" at about 24 px)
+        public const int EpsRows = 4;                                         // own choice: row views in the pool (4 rows reach the screen bottom: thumb tops 143, 425, 707, 989)
+        public const int EpsFocusSlots = 3;                                   // own choice: the focus stays in the first 3 slots; the list scrolls by one row beyond (the 4th row is cut by the screen)
+        public const int EpsBarInset = 12;                                    // own choice: progress bar inset from the thumb's side edges (its rounded corners)
+        // X-DETAIL-TO-EPISODES: no slide; the page appears in steps (shorts <= 40 ms), Back fades the content out
+        public const int DetailToEpisodesLogoAppearDelayMs = 360;             // spec: X-DETAIL-TO-EPISODES.LogoAppearDelayMs
+        public const int DetailToEpisodesPanelAppearDelayMs = 600;            // spec: X-DETAIL-TO-EPISODES.PanelAppearDelayMs
+        public const int DetailToEpisodesListRowsAppearDelayMs = 960;         // spec: X-DETAIL-TO-EPISODES.ListRowsAppearDelayMs
+        public const int DetailToEpisodesStepMs = 40;                         // src X-DETAIL-TO-EPISODES.md LogoAppear / PanelAppear / ListRowsAppear: short, <= 40 ms
+        public const int DetailToEpisodesBackFadeMs = 476;                    // spec: X-DETAIL-TO-EPISODES.BackDetailFadeOutMs
+        public const int DetailToEpisodesBackFadeDelayMs = 8;                 // spec: X-DETAIL-TO-EPISODES.BackDetailFadeOutDelayMs
+        public static readonly float[] DetailToEpisodesBackFadeCurve = { 0.27f, 0.50f, 0f, 0.66f }; // src X-DETAIL-TO-EPISODES.curves.BackDetailFadeOut
+        public static readonly float[] DetailToEpisodesStepCurve = { 0.71f, 0.44f, 0.31f, 0.63f };  // src X-DETAIL-TO-EPISODES.curves.BannerDim (the shorts assume it)
+
+        // ---- More Like This grid (T6; not in the video: S-SEARCH poster card, docs/ui-spec/S-SEARCH.json) ----
+        public const int SimilarBg = 0x060606;                                // spec: S-SEARCH.SearchBg
+        public static readonly int[] SimilarHeading = { 567, 159, 642, 30 };  // spec: S-SEARCH.SearchRecTitle
+        public const int SimilarHeadingSize = 41;                             // spec: S-SEARCH.SearchRecTitleSize
+        public const int SimilarHeadingText = 0xFCFCFC;                       // spec: S-SEARCH.SearchRecTitleText
+        public static readonly int[] SimilarPoster1 = { 565, 231, 297, 416 }; // spec: S-SEARCH.SearchPoster1
+        public const int SimilarPosterW = 297;                                // spec: S-SEARCH.SearchPosterW
+        public const int SimilarPosterH = 416;                                // spec: S-SEARCH.SearchPosterH
+        public const int SimilarPitchX = 306;                                 // spec: S-SEARCH.SearchPosterPitchX
+        public const int SimilarPitchY = 424;                                 // spec: S-SEARCH.SearchPosterPitchY
+        public const int SimilarCols = 4;                                     // spec: S-SEARCH.SearchPosterCols
+        public const int SimilarRadius = 12;                                  // spec: S-SEARCH.SearchPosterRadius
+        public const int SimilarRing = 4;                                     // own choice: white focus ring around the card (S-SEARCH has no poster focus; same white as the episode ring)
+        public const int SimilarRows = 2;                                     // own choice: grid rows on screen (S-SEARCH shows 2)
+
         // ---- Shows / Movies pages (docs/ui-spec/S-SHOWS-PAGE.json, S-MOVIES-PAGE.json) ----
         public const int SkelBg = 0x060606;                                   // spec: S-SHOWS-PAGE.ShowsBg
         public const int SkelFill = 0x151515;                                 // spec: S-SHOWS-PAGE.ShowsSkelFill
@@ -489,6 +611,19 @@ namespace AIOSflix.Tv.Ui
         public static readonly float[] BillboardToRowsCardMetaFadeCurve = { 0.46f, 0.78f, 0.23f, 0.58f };// src X-BILLBOARD-TO-ROWS.curves.CardMetaFade
         public static readonly float[] BillboardToRowsCardSynopsisFadeCurve = { 0f, 0.31f, 0f, 0.43f };// src X-BILLBOARD-TO-ROWS.curves.CardSynopsisFade
         public static readonly float[] BillboardToRowsBillboardFadeCurve = { 0f, 0.42f, 0f, 0.06f };// src X-BILLBOARD-TO-ROWS.curves.BillboardFade
+
+        // X-ROW-TO-DETAIL (components with no duration in the json: `short` <= 40 ms, like HomeOff / LogoAppear / ListIconsAppear)
+        public const int RowToDetailBackdropFadeMs = 647;                     // spec: X-ROW-TO-DETAIL.BackdropFadeMs
+        public const int RowToDetailPlayButtonFadeMs = 280;                   // spec: X-ROW-TO-DETAIL.PlayButtonFadeMs
+        public const int RowToDetailBackdropFadeDelayMs = 15;                 // spec: X-ROW-TO-DETAIL.BackdropFadeDelayMs
+        public const int RowToDetailPlayButtonFadeDelayMs = 620;              // spec: X-ROW-TO-DETAIL.PlayButtonFadeDelayMs
+        public const int RowToDetailHomeOffDelayMs = 0;                       // spec: X-ROW-TO-DETAIL.HomeOffDelayMs (Home hides at once on Push)
+        public const int RowToDetailLogoAppearDelayMs = 640;                  // spec: X-ROW-TO-DETAIL.LogoAppearDelayMs
+        public const int RowToDetailListIconsAppearDelayMs = 920;             // spec: X-ROW-TO-DETAIL.ListIconsAppearDelayMs
+        public const int RowToDetailLogoAppearMs = 40;                        // src X-ROW-TO-DETAIL.md LogoAppear: short, <= 40 ms (logo + meta + synopsis + cast together)
+        public const int RowToDetailListIconsAppearMs = 40;                   // src X-ROW-TO-DETAIL.md ListIconsAppear: short, <= 40 ms
+        public static readonly float[] RowToDetailBackdropFadeCurve = { 0.54f, 0.11f, 0.46f, 1.01f }; // src X-ROW-TO-DETAIL.curves.BackdropFade (LogoAppear / ListIconsAppear assume it)
+        public static readonly float[] RowToDetailPlayButtonFadeCurve = { 0f, 0.85f, 0f, 0.68f };     // src X-ROW-TO-DETAIL.curves.PlayButtonFade
 
         // ---- Colours ----
         public const int Background = 0x000000;                               // frame t=00:12.0

@@ -202,4 +202,54 @@ public class HomeTests
         Assert.Null(HomeBadges.DateBadge(Detail("movie", V(1, 1, "2026-08-01T00:00:00Z")), Now));
         Assert.Null(HomeBadges.DateBadge(Detail("movie"), Now));
     }
+
+    static CatalogDef CatId(string type, string id, string name) { return new CatalogDef(type, id, name, new List<CatalogExtra>()); }
+
+    [Fact]
+    public void WithoutEmpty_EmptyTop10_HandsRoleToNextMatch_InThirdSlot()
+    {
+        var cats = new[] { CatId("movie", "a", "Action"), CatId("movie", "t", "Top 10 Movies"), CatId("series", "b", "Drama"), CatId("series", "p", "Popular Shows") };
+        var plan = PageMap.Build(PageKind.Home, cats, true, true, null).WithoutEmpty(c => c.Id == "t");
+        Assert.Equal(RowRole.Top10, plan.Rows[PageMap.Top10Slot].Role);
+        Assert.Equal("p", plan.Rows[PageMap.Top10Slot].Catalog.Id);
+        Assert.Single(plan.Rows, r => r.Role == RowRole.Top10);
+    }
+
+    [Fact]
+    public void WithoutEmpty_EmptyTop10_NextMatchMustBePageType()
+    {
+        var cats = new[] { CatId("series", "t", "Trending Shows"), CatId("movie", "p", "Popular Movies"), CatId("series", "d", "Drama") };
+        var plan = PageMap.Build(PageKind.Shows, cats, false, false, null).WithoutEmpty(c => c.Id == "t");
+        Assert.DoesNotContain(plan.Rows, r => r.Role == RowRole.Top10);
+        Assert.DoesNotContain(plan.Rows, r => r.Catalog?.Id == "p");
+    }
+
+    [Fact]
+    public void WithoutEmpty_EmptyTop10_NoMatchLeft_DropsRole()
+    {
+        var cats = new[] { CatId("movie", "t", "Top 10"), CatId("movie", "p", "Popular"), CatId("movie", "a", "Action") };
+        var plan = PageMap.Build(PageKind.Movies, cats, false, false, null).WithoutEmpty(c => c.Id != "a");
+        Assert.DoesNotContain(plan.Rows, r => r.Role == RowRole.Top10);
+        Assert.Equal("a", Assert.Single(plan.Rows).Catalog.Id);
+    }
+
+    [Fact]
+    public void WithoutEmpty_EmptyOverrideTop10_NoReplacement()
+    {
+        var cats = new[] { CatId("movie", "a", "Action"), CatId("movie", "o", "My Pick"), CatId("movie", "p", "Popular") };
+        var plan = PageMap.Build(PageKind.Movies, cats, false, false, new CatalogOverrides("o"));
+        Assert.True(plan.Top10FromOverride);
+        var after = plan.WithoutEmpty(c => c.Id == "o");
+        Assert.DoesNotContain(after.Rows, r => r.Role == RowRole.Top10);
+        Assert.Equal(new[] { "a", "p" }, after.Rows.Select(r => r.Catalog.Id));
+    }
+
+    [Fact]
+    public void WithoutEmpty_NonEmptyTop10_Unchanged()
+    {
+        var cats = new[] { CatId("movie", "a", "Action"), CatId("movie", "b", "B"), CatId("movie", "t", "Trending"), CatId("movie", "p", "Popular") };
+        var plan = PageMap.Build(PageKind.Movies, cats, false, false, null).WithoutEmpty(c => false);
+        Assert.Equal("t", plan.Rows[PageMap.Top10Slot].Catalog.Id);
+        Assert.Equal(RowRole.Row, plan.Rows.Single(r => r.Catalog.Id == "p").Role);
+    }
 }

@@ -37,9 +37,18 @@ namespace AIOSflix.Core.Data
             req.Content = Json("{\"remember\":true}");
             var (resp, body) = await SendAsync(req, ct).ConfigureAwait(false);
             var data = Data(resp, body);
+            // Every cookie the server sets goes back on later calls (name=value only): the session cookie is the one
+            // that matters, and a server behind a proxy may add others it expects to see again.
             if (resp.Headers.TryGetValues("Set-Cookie", out var cookies))
+            {
+                var pairs = new List<string>();
                 foreach (var c in cookies)
-                    if (c.StartsWith(CookieName + "=", StringComparison.Ordinal)) { SessionCookie = c.Split(';')[0]; break; }
+                {
+                    var nv = c.Split(';')[0].Trim();
+                    if (nv.IndexOf('=') > 0 && !nv.EndsWith("=", StringComparison.Ordinal)) pairs.Add(nv);
+                }
+                if (pairs.Count > 0) SessionCookie = string.Join("; ", pairs);
+            }
             return AioJson.Session(data);
         }
 
@@ -140,6 +149,11 @@ namespace AIOSflix.Core.Data
         // Maps HTTP errors to AioException; for envelope calls the code in the body refines the kind.
         static void Check(HttpResponseMessage resp, string body)
         {
+            // Without a valid session cookie the server redirects API calls to its login page (HTTP follows it and
+            // gets HTML): say that, instead of a confusing "not JSON".
+            var final = resp.RequestMessage?.RequestUri;
+            if (final != null && final.AbsolutePath.StartsWith("/login", StringComparison.OrdinalIgnoreCase))
+                throw new AioException(AioErrorKind.WrongPassword, "The server did not accept the sign-in session. Sign in again.");
             if (resp.IsSuccessStatusCode) return;
             string code = null;
             try { code = AioJson.ParseEnvelope(body).Error?.Code; } catch (AioException) { }

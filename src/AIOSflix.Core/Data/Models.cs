@@ -53,9 +53,10 @@ namespace AIOSflix.Core.Data
     /// <summary>Badges/Quote/Rank are optional demo-data fields (HomeBadges); a real addon leaves them empty.</summary>
     public sealed record MetaPreview(string Id, string Type, string Name, string Poster, string PosterShape,
         string Background, string Logo, IReadOnlyList<string> Genres, string ImdbRating, string ReleaseInfo,
-        string Runtime, string Description, IReadOnlyList<string> Badges = null, string Quote = null, int Rank = 0);
+        string Runtime, string Description, IReadOnlyList<string> Badges = null, string Quote = null, int Rank = 0,
+        IReadOnlyList<string> Cast = null);
 
-    public sealed record Video(string Id, int? Season, int? Episode, string Title, string Released, string Thumbnail, string Overview);
+    public sealed record Video(string Id, int? Season, int? Episode, string Title, string Released, string Thumbnail, string Overview, int? RuntimeMin = null);
 
     public sealed record MetaDetail(MetaPreview Preview, IReadOnlyList<Video> Videos);
 

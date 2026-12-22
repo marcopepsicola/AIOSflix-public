@@ -17,6 +17,8 @@ namespace AIOSflix.Core.Focus
             Index = Count == 0 ? 0 : Math.Min(Index, Count - 1);
         }
 
+        public void Set(int index) { if (Count > 0) Index = Math.Max(0, Math.Min(index, Count - 1)); }
+
         public bool Move(Direction d)
         {
             int next = d == Direction.Up ? Index - 1 : d == Direction.Down ? Index + 1 : Index;

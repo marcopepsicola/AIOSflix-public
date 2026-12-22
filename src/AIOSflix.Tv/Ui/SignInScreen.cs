@@ -26,9 +26,9 @@ namespace AIOSflix.Tv.Ui
             }
             string url = Fields[0].Text.Trim(), user = Fields[1].Text.Trim(), pw = Fields[2].Text;
             if (url.Length == 0 || user.Length == 0 || pw.Length == 0) throw new AioException(AioErrorKind.BadResponse, "Fill in the server, username and password.");
-            if (url.IndexOf("://", StringComparison.Ordinal) < 0) url = "https://" + url;
-            Uri server;
-            if (!Uri.TryCreate(url, UriKind.Absolute, out server) || (server.Scheme != "http" && server.Scheme != "https"))
+            // Accepts the root or any pasted part of the server (".../jellyfin", the manifest, the configure page).
+            var server = AIOSflix.Core.Auth.ServerAddress.Parse(url);
+            if (server == null)
                 throw new AioException(AioErrorKind.BadResponse, "That server address does not look right. Example: https://aio.example.com");
             var session = await Svc.Client.SignInAsync(server, user, pw, CancellationToken.None);
             // Best effort: a failure here must not fail sign-in (the profile tile then asks for Add profile).

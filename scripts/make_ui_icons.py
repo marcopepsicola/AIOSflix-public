@@ -1,6 +1,7 @@
 # Writes the UI icons (RGBA PNG, anti-aliased, one colour per icon) to src/AIOSflix.Tv/res/ui/: search.png 30x30 (magnifier),
 # caret.png 12x8 (down caret), and the T4 player icons: back_arrow 48, play/pause/back10/fwd10/audio_subs/next_ep/versions 44,
-# check 28 (white) and spinner 96 (Accent red arc). Pure Python (zlib + struct), no Pillow. Run from the repo root.
+# check 28 (white) and spinner 96 (Accent red arc); the title page rating icons thumb_down / thumb_up 30x39 and thumbs_love 36x39
+# (outline #AEAEAE, plus a filled white *_on variant each). Pure Python (zlib + struct), no Pillow. Run from the repo root.
 import math, os, struct, zlib
 
 OUT = "src/AIOSflix.Tv/res/ui"
@@ -121,6 +122,39 @@ def spinner(x, y):
     return arc or caps
 
 
+def thumb_up_sdf(x, y):
+    """Signed distance (< 0 inside) of a thumbs-up in a 30x39 box: cuff, palm and a thumb capsule (union = min)."""
+    cuff = rr_sdf(x, y, 4.5, 28.5, 4.5, 9.5, 1.5)
+    palm = rr_sdf(x, y, 19.5, 29.5, 10.5, 8.5, 3.5)
+    thumb = seg_dist(x, y, 14.5, 18, 16.5, 5.5) - 4.0
+    return min(cuff, palm, thumb)
+
+
+def thumb_down_sdf(x, y):
+    return thumb_up_sdf(x, 39 - y)
+
+
+def heart_sdf(x, y, cx, cy, h):
+    """Heart: a square rotated 45 degrees (point down) plus a circle on each upper edge."""
+    k = h * 0.7071
+    sq = rr_sdf((x - cx + (y - cy)) * 0.7071 + cx, (y - cy - (x - cx)) * 0.7071 + cy, cx, cy, h, h, 0.0)
+    c1 = math.hypot(x - (cx - k), y - (cy - k)) - h
+    c2 = math.hypot(x - (cx + k), y - (cy - k)) - h
+    return min(sq, c1, c2)
+
+
+def thumbs_love_sdf(x, y):
+    return min(thumb_up_sdf(x, y), heart_sdf(x, y, 31.2, 7.0, 2.8))
+
+
+def outline(sdf):
+    return lambda x, y: abs(sdf(x, y)) <= 1.2
+
+
+def filled(sdf):
+    return lambda x, y: sdf(x, y) <= 0
+
+
 os.makedirs(OUT, exist_ok=True)
 png(OUT + "/search.png", 30, 30, magnifier)
 png(OUT + "/caret.png", 12, 8, caret)
@@ -134,4 +168,8 @@ png(OUT + "/next_ep.png", 44, 44, next_ep)
 png(OUT + "/versions.png", 44, 44, versions)
 png(OUT + "/check.png", 28, 28, check)
 png(OUT + "/spinner.png", 96, 96, spinner, (0xE5, 0x09, 0x14))
-print("wrote 12 icons to", OUT)
+GREY, WHITE = (0xAE, 0xAE, 0xAE), (255, 255, 255)  # title page rating icons: outline #AEAEAE, set = filled white
+for name, w, sdf in (("thumb_down", 30, thumb_down_sdf), ("thumb_up", 30, thumb_up_sdf), ("thumbs_love", 36, thumbs_love_sdf)):
+    png("%s/%s.png" % (OUT, name), w, 39, outline(sdf), GREY)
+    png("%s/%s_on.png" % (OUT, name), w, 39, filled(sdf), WHITE)
+print("wrote 18 icons to", OUT)
