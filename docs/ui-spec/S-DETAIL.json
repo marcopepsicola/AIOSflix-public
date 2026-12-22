@@ -1,0 +1,249 @@
+{
+ "id": "S-DETAIL",
+ "frame": 1670,
+ "group": [
+  "detail"
+ ],
+ "overlays": [
+  {
+   "frame": 1670,
+   "boxes": [
+    "DetailBackdrop",
+    "DetailSeriesTag",
+    "DetailTitleArt",
+    "DetailMeta",
+    "DetailRating",
+    "DetailAdvisory",
+    "DetailSynopsis",
+    "DetailCast",
+    "DetailIconDislike",
+    "DetailIconLike",
+    "DetailIconLove",
+    "DetailPlayIcon",
+    "DetailPlayLabel",
+    "DetailEpisodesIcon",
+    "DetailEpisodesLabel",
+    "DetailMoreIcon",
+    "DetailMoreLabel",
+    "DetailPlayPill"
+   ]
+  },
+  {
+   "frame": 1690,
+   "boxes": [
+    "DetailBackdrop",
+    "DetailSeriesTag",
+    "DetailTitleArt",
+    "DetailMeta",
+    "DetailRating",
+    "DetailAdvisory",
+    "DetailSynopsis",
+    "DetailCast",
+    "DetailIconDislike",
+    "DetailIconLike",
+    "DetailIconLove",
+    "DetailPlayIcon",
+    "DetailPlayLabel",
+    "DetailEpisodesIcon",
+    "DetailEpisodesLabel",
+    "DetailMoreIcon",
+    "DetailMoreLabel",
+    "DetailPlayPill"
+   ]
+  },
+  {
+   "frame": 1720,
+   "boxes": [
+    "DetailBackdrop",
+    "DetailSeriesTag",
+    "DetailTitleArt",
+    "DetailMeta",
+    "DetailRating",
+    "DetailAdvisory",
+    "DetailSynopsis",
+    "DetailCast",
+    "DetailIconDislike",
+    "DetailIconLike",
+    "DetailIconLove",
+    "DetailPlayIcon",
+    "DetailPlayLabel",
+    "DetailEpisodesIcon",
+    "DetailEpisodesLabel",
+    "DetailMoreIcon",
+    "DetailMoreLabel",
+    "DetailEpisodesPill"
+   ]
+  },
+  {
+   "frame": 1880,
+   "boxes": [
+    "DetailSeriesTag",
+    "DetailTitleArt",
+    "DetailMeta",
+    "DetailRating",
+    "DetailAdvisory",
+    "DetailSynopsis",
+    "DetailCast",
+    "DetailIconDislike",
+    "DetailIconLike",
+    "DetailIconLove",
+    "DetailPlayIcon",
+    "DetailPlayLabel",
+    "DetailEpisodesIcon",
+    "DetailEpisodesLabel",
+    "DetailMoreIcon",
+    "DetailMoreLabel",
+    "DetailEpisodesPill"
+   ]
+  }
+ ],
+ "boxes": {
+  "DetailBackdrop": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "DetailSeriesTag": [
+   69,
+   48,
+   147,
+   36
+  ],
+  "DetailTitleArt": [
+   72,
+   93,
+   561,
+   111
+  ],
+  "DetailMeta": [
+   72,
+   228,
+   447,
+   30
+  ],
+  "DetailRating": [
+   72,
+   267,
+   42,
+   27
+  ],
+  "DetailAdvisory": [
+   129,
+   273,
+   36,
+   18
+  ],
+  "DetailSynopsis": [
+   72,
+   318,
+   792,
+   105
+  ],
+  "DetailCast": [
+   72,
+   450,
+   543,
+   18
+  ],
+  "DetailIconDislike": [
+   108,
+   516,
+   30,
+   39
+  ],
+  "DetailIconLike": [
+   198,
+   516,
+   30,
+   39
+  ],
+  "DetailIconLove": [
+   282,
+   516,
+   36,
+   39
+  ],
+  "DetailPlayPill": [
+   68,
+   580,
+   570,
+   63
+  ],
+  "DetailPlayIcon": [
+   108,
+   597,
+   27,
+   30
+  ],
+  "DetailPlayLabel": [
+   153,
+   603,
+   192,
+   24
+  ],
+  "DetailEpisodesPill": [
+   68,
+   649,
+   570,
+   63
+  ],
+  "DetailEpisodesIcon": [
+   99,
+   666,
+   36,
+   27
+  ],
+  "DetailEpisodesLabel": [
+   153,
+   672,
+   231,
+   24
+  ],
+  "DetailMoreIcon": [
+   99,
+   735,
+   36,
+   27
+  ],
+  "DetailMoreLabel": [
+   153,
+   741,
+   198,
+   21
+  ]
+ },
+ "colours": {
+  "DetailBgLeft": "#060606",
+  "DetailMetaText": "#9E9E9E",
+  "DetailSynopsisText": "#AEAEAE",
+  "DetailCastText": "#838383",
+  "DetailIconStroke": "#AEAEAE",
+  "DetailPlayFill": "#FFFFFF",
+  "DetailPlayText": "#111313",
+  "DetailEpisodesFill": "#FFFFFF",
+  "DetailEpisodesText": "#111313",
+  "DetailButtonText": "#B0B0B0",
+  "DetailMoreDimText": "#5B5B5B",
+  "DetailRatingFill": "#4A4A4A",
+  "DetailRatingText": "#C0C0C0",
+  "DetailTitlePink": "#E93476"
+ },
+ "values": {
+  "DetailMetaSize": 24,
+  "DetailMetaWeight": 500,
+  "DetailSynopsisSize": 29,
+  "DetailSynopsisWeight": 400,
+  "DetailSynopsisLine": 39,
+  "DetailCastSize": 21,
+  "DetailButtonSize": 29,
+  "DetailButtonWeight": 500,
+  "DetailButtonW": 570,
+  "DetailButtonH": 63,
+  "DetailButtonPitch": 69,
+  "DetailButtonRadius": 6,
+  "DetailButtonLabelX": 153,
+  "DetailButtonIconX": 99,
+  "DetailLeftX": 72
+ }
+}

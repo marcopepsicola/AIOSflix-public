@@ -1,0 +1,149 @@
+{
+ "id": "S-MOVIES-PAGE",
+ "frame": 2700,
+ "group": [
+  "detail"
+ ],
+ "overlays": [
+  {
+   "frame": 2630,
+   "boxes": [
+    "MoviesSkelCard1",
+    "MoviesSkelCard2",
+    "MoviesSkelCard3",
+    "MoviesSkelCard4",
+    "MoviesSkelCard5",
+    "MoviesSkelCard6",
+    "MoviesTabPillFocus"
+   ]
+  },
+  {
+   "frame": 2650,
+   "boxes": [
+    "MoviesSkelCard1",
+    "MoviesSkelCard2",
+    "MoviesSkelCard3",
+    "MoviesSkelCard4",
+    "MoviesSkelCard5",
+    "MoviesSkelCard6",
+    "MoviesTabPillFocus"
+   ]
+  },
+  {
+   "frame": 2700,
+   "boxes": [
+    "MoviesTabPillFocus",
+    "MoviesFrame",
+    "MoviesLogo",
+    "MoviesMeta",
+    "MoviesBadge",
+    "MoviesRowTitle",
+    "MoviesPeekCard1"
+   ]
+  },
+  {
+   "frame": 2750,
+   "boxes": [
+    "MoviesTabPillFocus",
+    "MoviesFrame",
+    "MoviesLogo",
+    "MoviesMeta",
+    "MoviesBadge",
+    "MoviesRowTitle",
+    "MoviesPeekCard1"
+   ]
+  }
+ ],
+ "boxes": {
+  "MoviesSkelCard1": [
+   69,
+   1001,
+   311,
+   79
+  ],
+  "MoviesSkelCard2": [
+   398,
+   1001,
+   311,
+   79
+  ],
+  "MoviesSkelCard3": [
+   727,
+   1001,
+   311,
+   79
+  ],
+  "MoviesSkelCard4": [
+   1055,
+   1001,
+   311,
+   79
+  ],
+  "MoviesSkelCard5": [
+   1383,
+   1001,
+   311,
+   79
+  ],
+  "MoviesSkelCard6": [
+   1712,
+   1001,
+   208,
+   79
+  ],
+  "MoviesTabPillFocus": [
+   881,
+   33,
+   176,
+   75
+  ],
+  "MoviesFrame": [
+   67,
+   141,
+   1793,
+   771
+  ],
+  "MoviesLogo": [
+   102,
+   579,
+   408,
+   210
+  ],
+  "MoviesMeta": [
+   102,
+   828,
+   435,
+   24
+  ],
+  "MoviesBadge": [
+   1608,
+   819,
+   217,
+   57
+  ],
+  "MoviesRowTitle": [
+   69,
+   945,
+   480,
+   33
+  ],
+  "MoviesPeekCard1": [
+   69,
+   1001,
+   310,
+   79
+  ]
+ },
+ "colours": {
+  "MoviesBg": "#060606",
+  "MoviesSkelFill": "#151515",
+  "MoviesPillFocus": "#FFFFFF",
+  "MoviesBadgeIcon": "#FA3A80"
+ },
+ "values": {
+  "MoviesSkelCardW": 311,
+  "MoviesSkelPitch": 329,
+  "MoviesBillboardRadius": 32,
+  "MoviesBadgeRadius": 8
+ }
+}

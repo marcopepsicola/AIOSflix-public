@@ -1,0 +1,266 @@
+{
+ "metas": [
+  {
+   "id": "demo-061",
+   "type": "movie",
+   "name": "The Wandering Kingdom",
+   "genres": [
+    "Thriller",
+    "Fantasy"
+   ],
+   "imdbRating": "9.1",
+   "poster": "res/demo/img/demo-061.png",
+   "background": "res/demo/img/demo-061-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Wandering Kingdom follows a small town through one unusual season.",
+   "releaseInfo": "2001",
+   "runtime": "109 min",
+   "rank": 3
+  },
+  {
+   "id": "demo-062",
+   "type": "movie",
+   "name": "The Last Harbor",
+   "genres": [
+    "Comedy",
+    "Thriller"
+   ],
+   "imdbRating": "6.5",
+   "poster": "res/demo/img/demo-062.png",
+   "background": "res/demo/img/demo-062-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Last Harbor follows a small town through one unusual season.",
+   "releaseInfo": "2022",
+   "runtime": "103 min",
+   "logo": "res/demo/img/demo-062-logo.png",
+   "badges": [
+    "Recently Added"
+   ]
+  },
+  {
+   "id": "demo-063",
+   "type": "movie",
+   "name": "The Hollow Station",
+   "genres": [
+    "Sci-Fi",
+    "Mystery"
+   ],
+   "imdbRating": "8.6",
+   "poster": "res/demo/img/demo-063.png",
+   "background": "res/demo/img/demo-063-bg.png",
+   "posterShape": "poster",
+   "description": "An original sci-fi tale: The Hollow Station follows a small town through one unusual season.",
+   "releaseInfo": "2019",
+   "runtime": "113 min"
+  },
+  {
+   "id": "demo-064",
+   "type": "movie",
+   "name": "The Paper Lantern",
+   "genres": [
+    "Fantasy",
+    "Family"
+   ],
+   "imdbRating": "7.6",
+   "poster": "res/demo/img/demo-064.png",
+   "background": "res/demo/img/demo-064-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Paper Lantern follows a small town through one unusual season.",
+   "releaseInfo": "2020",
+   "runtime": "121 min",
+   "logo": "res/demo/img/demo-064-logo.png",
+   "quote": "\"Wonderfully strange\" - Le Matin"
+  },
+  {
+   "id": "demo-065",
+   "type": "movie",
+   "name": "The Silent Garden",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "imdbRating": "7.1",
+   "poster": "res/demo/img/demo-065.png",
+   "background": "res/demo/img/demo-065-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Silent Garden follows a small town through one unusual season.",
+   "releaseInfo": "2000",
+   "runtime": "114 min",
+   "quote": "\"Tender and hilarious\" - Daily Post"
+  },
+  {
+   "id": "demo-066",
+   "type": "movie",
+   "name": "The Hollow Harbor",
+   "genres": [
+    "Family",
+    "Documentary"
+   ],
+   "imdbRating": "5.7",
+   "poster": "res/demo/img/demo-066.png",
+   "background": "res/demo/img/demo-066-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Hollow Harbor follows a small town through one unusual season.",
+   "releaseInfo": "2025",
+   "runtime": "95 min",
+   "quote": "\"Tender and hilarious\" - The Courier"
+  },
+  {
+   "id": "demo-067",
+   "type": "movie",
+   "name": "The Midnight Orchard",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "imdbRating": "7.0",
+   "poster": "res/demo/img/demo-067.png",
+   "background": "res/demo/img/demo-067-bg.png",
+   "posterShape": "poster",
+   "description": "An original adventure tale: The Midnight Orchard follows a small town through one unusual season.",
+   "releaseInfo": "2006",
+   "runtime": "159 min",
+   "logo": "res/demo/img/demo-067-logo.png",
+   "quote": "\"Tender and hilarious\" - The Courier"
+  },
+  {
+   "id": "demo-068",
+   "type": "movie",
+   "name": "The Copper Orchard",
+   "genres": [
+    "Fantasy",
+    "Documentary"
+   ],
+   "imdbRating": "9.0",
+   "poster": "res/demo/img/demo-068.png",
+   "background": "res/demo/img/demo-068-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Copper Orchard follows a small town through one unusual season.",
+   "releaseInfo": "2003",
+   "runtime": "113 min",
+   "rank": 3,
+   "quote": "\"A joy to watch\" - The Courier"
+  },
+  {
+   "id": "demo-069",
+   "type": "movie",
+   "name": "The Glass Lantern",
+   "genres": [
+    "Documentary",
+    "Thriller"
+   ],
+   "imdbRating": "7.8",
+   "poster": "res/demo/img/demo-069.png",
+   "background": "res/demo/img/demo-069-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Glass Lantern follows a small town through one unusual season.",
+   "releaseInfo": "2014",
+   "runtime": "106 min"
+  },
+  {
+   "id": "demo-070",
+   "type": "movie",
+   "name": "The Wandering Letters",
+   "genres": [
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "imdbRating": "6.8",
+   "poster": "res/demo/img/demo-070.png",
+   "background": "res/demo/img/demo-070-bg.png",
+   "posterShape": "poster",
+   "description": "An original sci-fi tale: The Wandering Letters follows a small town through one unusual season.",
+   "releaseInfo": "1998",
+   "runtime": "112 min",
+   "quote": "\"Tender and hilarious\" - The Courier"
+  },
+  {
+   "id": "demo-071",
+   "type": "movie",
+   "name": "The Glass Orchard",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "imdbRating": "7.5",
+   "poster": "res/demo/img/demo-071.png",
+   "background": "res/demo/img/demo-071-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Glass Orchard follows a small town through one unusual season.",
+   "releaseInfo": "2004",
+   "runtime": "145 min",
+   "rank": 7,
+   "quote": "\"Wonderfully strange\" - The Courier"
+  },
+  {
+   "id": "demo-072",
+   "type": "movie",
+   "name": "The Last Winter",
+   "genres": [
+    "Comedy",
+    "Mystery"
+   ],
+   "imdbRating": "7.9",
+   "poster": "res/demo/img/demo-072.png",
+   "background": "res/demo/img/demo-072-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Last Winter follows a small town through one unusual season.",
+   "releaseInfo": "2015",
+   "runtime": "130 min",
+   "badges": [
+    "Recently Added"
+   ],
+   "quote": "\"A joy to watch\" - The Courier"
+  },
+  {
+   "id": "demo-073",
+   "type": "movie",
+   "name": "The Wandering Garden",
+   "genres": [
+    "Documentary",
+    "Family"
+   ],
+   "imdbRating": "6.8",
+   "poster": "res/demo/img/demo-073.png",
+   "background": "res/demo/img/demo-073-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Wandering Garden follows a small town through one unusual season.",
+   "releaseInfo": "2024",
+   "runtime": "97 min",
+   "logo": "res/demo/img/demo-073-logo.png",
+   "quote": "\"Tender and hilarious\" - Le Matin"
+  },
+  {
+   "id": "demo-074",
+   "type": "movie",
+   "name": "The Silent Letters",
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ],
+   "imdbRating": "6.1",
+   "poster": "res/demo/img/demo-074.png",
+   "background": "res/demo/img/demo-074-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Silent Letters follows a small town through one unusual season.",
+   "releaseInfo": "2000",
+   "runtime": "128 min"
+  },
+  {
+   "id": "demo-075",
+   "type": "movie",
+   "name": "The Hidden Bridge",
+   "genres": [
+    "Thriller",
+    "Documentary"
+   ],
+   "imdbRating": "8.1",
+   "poster": "res/demo/img/demo-075.png",
+   "background": "res/demo/img/demo-075-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Hidden Bridge follows a small town through one unusual season.",
+   "releaseInfo": "1999",
+   "runtime": "138 min"
+  }
+ ]
+}

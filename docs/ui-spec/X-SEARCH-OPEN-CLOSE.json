@@ -1,0 +1,645 @@
+{
+ "id": "X-SEARCH-OPEN-CLOSE",
+ "frame": 2788,
+ "components": [
+  {
+   "name": "OpenPageFadeOut",
+   "what": "opacity",
+   "probe": "--at 960,450,30",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2783,
+      2800
+     ],
+     "trace": [
+      [
+       2783,
+       0.0
+      ],
+      [
+       2784,
+       0.0
+      ],
+      [
+       2785,
+       0.0
+      ],
+      [
+       2786,
+       0.0
+      ],
+      [
+       2787,
+       0.1032
+      ],
+      [
+       2788,
+       0.3918
+      ],
+      [
+       2789,
+       0.5494
+      ],
+      [
+       2790,
+       0.7382
+      ],
+      [
+       2791,
+       0.8305
+      ],
+      [
+       2792,
+       0.9539
+      ],
+      [
+       2793,
+       1.0
+      ],
+      [
+       2794,
+       1.0
+      ],
+      [
+       2795,
+       1.0
+      ],
+      [
+       2796,
+       1.0
+      ],
+      [
+       2797,
+       1.0
+      ],
+      [
+       2798,
+       1.0
+      ],
+      [
+       2799,
+       1.0
+      ],
+      [
+       2800,
+       1.0
+      ]
+     ],
+     "t0": 2786.894,
+     "move": 2787
+    }
+   ],
+   "delay_ms": 0,
+   "duration_ms": 226,
+   "curve": "cubic-bezier(0.00,0.32,0.62,0.82)",
+   "alpha": "AlphaFunction(new Vector2(0.00f, 0.32f), new Vector2(0.62f, 0.82f))",
+   "fit": {
+    "rms": 0.0075,
+    "max": 0.0223,
+    "units": "rgb",
+    "rms_native": 2.16,
+    "max_native": 6.44,
+    "n": 18
+   },
+   "refs": {
+    "linear": 0.0266,
+    "ease": 0.0168,
+    "ease-out": 0.0137,
+    "ease-in-out": 0.0267
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 68,
+    "90": 186,
+    "98": 217
+   }
+  },
+  {
+   "name": "OpenKeyboardFadeIn",
+   "what": "opacity",
+   "probe": "--at 270,400,25,20",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2795,
+      2810
+     ],
+     "trace": [
+      [
+       2795,
+       0.0
+      ],
+      [
+       2796,
+       0.0
+      ],
+      [
+       2797,
+       0.013
+      ],
+      [
+       2798,
+       0.6409
+      ],
+      [
+       2799,
+       0.8398
+      ],
+      [
+       2800,
+       0.945
+      ],
+      [
+       2801,
+       0.9759
+      ],
+      [
+       2802,
+       0.9988
+      ],
+      [
+       2803,
+       1.0121
+      ],
+      [
+       2804,
+       1.0005
+      ],
+      [
+       2805,
+       1.003
+      ],
+      [
+       2806,
+       0.9986
+      ],
+      [
+       2807,
+       0.9959
+      ],
+      [
+       2808,
+       0.9959
+      ],
+      [
+       2809,
+       0.9999
+      ],
+      [
+       2810,
+       1.0
+      ]
+     ],
+     "t0": 2796.987,
+     "move": 2797
+    }
+   ],
+   "delay_ms": 404,
+   "duration_ms": 286,
+   "curve": "cubic-bezier(0.10,0.68,0.17,1.07)",
+   "alpha": "AlphaFunction(new Vector2(0.10f, 0.68f), new Vector2(0.17f, 1.07f))",
+   "fit": {
+    "rms": 0.0037,
+    "max": 0.0091,
+    "units": "rgb",
+    "rms_native": 0.19,
+    "max_native": 0.48,
+    "n": 16
+   },
+   "refs": {
+    "linear": 0.0429,
+    "ease": 0.0252,
+    "ease-out": 0.0319,
+    "ease-in-out": 0.0429
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 27,
+    "90": 103,
+    "98": 160
+   }
+  },
+  {
+   "name": "OpenResultsFill",
+   "what": "opacity",
+   "probe": "--at 1100,480,30",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2809,
+      2818
+     ],
+     "trace": [
+      [
+       2809,
+       0.0
+      ],
+      [
+       2810,
+       0.0
+      ],
+      [
+       2811,
+       0.0
+      ],
+      [
+       2812,
+       0.0284
+      ],
+      [
+       2813,
+       1.0
+      ],
+      [
+       2814,
+       1.0
+      ],
+      [
+       2815,
+       1.0
+      ],
+      [
+       2816,
+       1.0
+      ],
+      [
+       2817,
+       1.0
+      ],
+      [
+       2818,
+       1.0
+      ]
+     ],
+     "move": 2812
+    }
+   ],
+   "delay_ms": 1024,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.10,0.68,0.17,1.07)",
+   "alpha": "AlphaFunction(new Vector2(0.10f, 0.68f), new Vector2(0.17f, 1.07f))",
+   "fit": null,
+   "refs": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "assumed": true,
+   "assumed_like": "OpenKeyboardFadeIn"
+  },
+  {
+   "name": "CloseCardFade",
+   "what": "opacity",
+   "probe": "--at 600,330,40 --from-colour #000000 --pre0",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2923,
+      2937
+     ],
+     "trace": [
+      [
+       2922,
+       0.0
+      ],
+      [
+       2923,
+       0.1417
+      ],
+      [
+       2924,
+       0.4745
+      ],
+      [
+       2925,
+       0.6437
+      ],
+      [
+       2926,
+       0.7676
+      ],
+      [
+       2927,
+       0.8729
+      ],
+      [
+       2928,
+       0.9171
+      ],
+      [
+       2929,
+       0.9685
+      ],
+      [
+       2930,
+       0.9736
+      ],
+      [
+       2931,
+       0.9912
+      ],
+      [
+       2932,
+       0.9944
+      ],
+      [
+       2933,
+       0.9949
+      ],
+      [
+       2934,
+       0.9999
+      ],
+      [
+       2935,
+       1.0
+      ],
+      [
+       2936,
+       1.0
+      ],
+      [
+       2937,
+       1.0
+      ]
+     ],
+     "t0": 2922.838,
+     "move": 2923,
+     "pre0": true
+    }
+   ],
+   "delay_ms": 32,
+   "duration_ms": 349,
+   "curve": "cubic-bezier(0.01,0.27,0.22,1.00)",
+   "alpha": "AlphaFunction(new Vector2(0.01f, 0.27f), new Vector2(0.22f, 1.00f))",
+   "fit": {
+    "rms": 0.0062,
+    "max": 0.0138,
+    "units": "rgb",
+    "rms_native": 1.45,
+    "max_native": 3.24,
+    "n": 16
+   },
+   "refs": {
+    "linear": 0.0434,
+    "ease": 0.0192,
+    "ease-out": 0.0299,
+    "ease-in-out": 0.0419
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 53,
+    "90": 194,
+    "98": 277
+   }
+  },
+  {
+   "name": "CloseMetaFade",
+   "what": "opacity",
+   "probe": "--at 300,744,40,3 --from-colour #000000 --pre0",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2923,
+      2937
+     ],
+     "trace": [
+      [
+       2922,
+       0.0
+      ],
+      [
+       2923,
+       0.1869
+      ],
+      [
+       2924,
+       0.4971
+      ],
+      [
+       2925,
+       0.7015
+      ],
+      [
+       2926,
+       0.8139
+      ],
+      [
+       2927,
+       0.9084
+      ],
+      [
+       2928,
+       0.933
+      ],
+      [
+       2929,
+       0.958
+      ],
+      [
+       2930,
+       0.9665
+      ],
+      [
+       2931,
+       0.9982
+      ],
+      [
+       2932,
+       0.991
+      ],
+      [
+       2933,
+       1.0013
+      ],
+      [
+       2934,
+       1.0022
+      ],
+      [
+       2935,
+       1.0
+      ],
+      [
+       2936,
+       1.0
+      ],
+      [
+       2937,
+       1.0
+      ]
+     ],
+     "t0": 2922.531,
+     "move": 2923,
+     "pre0": true
+    }
+   ],
+   "delay_ms": 20,
+   "duration_ms": 394,
+   "curve": "cubic-bezier(0.24,1.00,0.46,0.94)",
+   "alpha": "AlphaFunction(new Vector2(0.24f, 1.00f), new Vector2(0.46f, 0.94f))",
+   "fit": {
+    "rms": 0.0058,
+    "max": 0.013,
+    "units": "rgb",
+    "rms_native": 0.74,
+    "max_native": 1.66,
+    "n": 16
+   },
+   "refs": {
+    "linear": 0.0403,
+    "ease": 0.0181,
+    "ease-out": 0.029,
+    "ease-in-out": 0.0388
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 59,
+    "90": 183,
+    "98": 320
+   }
+  },
+  {
+   "name": "CloseSynopsisFade",
+   "what": "opacity",
+   "probe": "--at 560,806,80,15 --from-colour #000000 --pre0",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2923,
+      2937
+     ],
+     "trace": [
+      [
+       2922,
+       0.0
+      ],
+      [
+       2923,
+       0.2967
+      ],
+      [
+       2924,
+       0.572
+      ],
+      [
+       2925,
+       0.7813
+      ],
+      [
+       2926,
+       0.901
+      ],
+      [
+       2927,
+       0.9827
+      ],
+      [
+       2928,
+       0.9923
+      ],
+      [
+       2929,
+       0.9851
+      ],
+      [
+       2930,
+       0.9779
+      ],
+      [
+       2931,
+       1.0084
+      ],
+      [
+       2932,
+       0.9993
+      ],
+      [
+       2933,
+       0.9991
+      ],
+      [
+       2934,
+       1.0047
+      ],
+      [
+       2935,
+       1.0
+      ],
+      [
+       2936,
+       1.0
+      ],
+      [
+       2937,
+       1.0
+      ]
+     ],
+     "t0": 2922.043,
+     "move": 2923,
+     "pre0": true
+    }
+   ],
+   "delay_ms": 0,
+   "duration_ms": 205,
+   "curve": "cubic-bezier(0.59,0.97,0.69,0.84)",
+   "alpha": "AlphaFunction(new Vector2(0.59f, 0.97f), new Vector2(0.69f, 0.84f))",
+   "fit": {
+    "rms": 0.0074,
+    "max": 0.0221,
+    "units": "rgb",
+    "rms_native": 0.39,
+    "max_native": 1.18,
+    "n": 16
+   },
+   "refs": {
+    "linear": 0.0285,
+    "ease": 0.0123,
+    "ease-out": 0.0112,
+    "ease-in-out": 0.0275
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 68,
+    "90": 158,
+    "98": 198
+   }
+  }
+ ],
+ "durations": {
+  "OpenPageFadeOut": 226,
+  "OpenKeyboardFadeIn": 286,
+  "CloseCardFade": 349,
+  "CloseMetaFade": 394,
+  "CloseSynopsisFade": 205
+ },
+ "values": {
+  "OpenPageFadeOutMs": 226,
+  "OpenKeyboardFadeInMs": 286,
+  "CloseCardFadeMs": 349,
+  "CloseMetaFadeMs": 394,
+  "CloseSynopsisFadeMs": 205,
+  "OpenPageFadeOutDelayMs": 0,
+  "OpenKeyboardFadeInDelayMs": 404,
+  "CloseCardFadeDelayMs": 32,
+  "CloseMetaFadeDelayMs": 20,
+  "CloseSynopsisFadeDelayMs": 0
+ },
+ "curves": {
+  "OpenPageFadeOut": "cubic-bezier(0.00,0.32,0.62,0.82)",
+  "OpenKeyboardFadeIn": "cubic-bezier(0.10,0.68,0.17,1.07)",
+  "CloseCardFade": "cubic-bezier(0.01,0.27,0.22,1.00)",
+  "CloseMetaFade": "cubic-bezier(0.24,1.00,0.46,0.94)",
+  "CloseSynopsisFade": "cubic-bezier(0.59,0.97,0.69,0.84)"
+ },
+ "moves": [
+  2787,
+  2797,
+  2812,
+  2923
+ ]
+}

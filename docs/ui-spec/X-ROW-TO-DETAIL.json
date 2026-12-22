@@ -1,0 +1,381 @@
+{
+ "id": "X-ROW-TO-DETAIL",
+ "frame": 1640,
+ "components": [
+  {
+   "name": "BackdropFade",
+   "what": "opacity",
+   "probe": "--at 1400,540,150,100 --from-colour #060606",
+   "instances": [
+    {
+     "frames": [
+      1631,
+      1646
+     ],
+     "trace": [
+      [
+       1631,
+       0.0
+      ],
+      [
+       1632,
+       0.0344
+      ],
+      [
+       1633,
+       0.0413
+      ],
+      [
+       1634,
+       0.0732
+      ],
+      [
+       1635,
+       0.1471
+      ],
+      [
+       1636,
+       0.2116
+      ],
+      [
+       1637,
+       0.3348
+      ],
+      [
+       1638,
+       0.4263
+      ],
+      [
+       1639,
+       0.5287
+      ],
+      [
+       1640,
+       0.6716
+      ],
+      [
+       1641,
+       0.7664
+      ],
+      [
+       1642,
+       0.8924
+      ],
+      [
+       1643,
+       0.9212
+      ],
+      [
+       1644,
+       0.944
+      ],
+      [
+       1645,
+       0.9602
+      ],
+      [
+       1646,
+       1.0
+      ]
+     ],
+     "t0": 1630.87,
+     "move": 1632
+    }
+   ],
+   "delay_ms": 15,
+   "duration_ms": 647,
+   "curve": "cubic-bezier(0.54,0.11,0.46,1.01)",
+   "alpha": "AlphaFunction(new Vector2(0.54f, 0.11f), new Vector2(0.46f, 1.01f))",
+   "fit": {
+    "rms": 0.015,
+    "max": 0.0347,
+    "units": "rgb",
+    "rms_native": 1.81,
+    "max_native": 4.19,
+    "n": 16
+   },
+   "refs": {
+    "linear": 0.0296,
+    "ease": 0.0386,
+    "ease-out": 0.0346,
+    "ease-in-out": 0.0176
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 310,
+    "90": 473,
+    "98": 562
+   },
+   "fit_args": "--nodup (see README)"
+  },
+  {
+   "name": "PlayButtonFade",
+   "what": "opacity",
+   "probe": "--at 400,612,40,3",
+   "instances": [
+    {
+     "frames": [
+      1645,
+      1657
+     ],
+     "trace": [
+      [
+       1645,
+       0.0
+      ],
+      [
+       1646,
+       0.1611
+      ],
+      [
+       1647,
+       0.7157
+      ],
+      [
+       1648,
+       0.7757
+      ],
+      [
+       1649,
+       0.8238
+      ],
+      [
+       1650,
+       0.883
+      ],
+      [
+       1651,
+       0.9106
+      ],
+      [
+       1652,
+       0.9519
+      ],
+      [
+       1653,
+       0.9527
+      ],
+      [
+       1654,
+       0.9802
+      ],
+      [
+       1655,
+       1.0
+      ],
+      [
+       1656,
+       1.0
+      ],
+      [
+       1657,
+       1.0
+      ]
+     ],
+     "t0": 1645.998,
+     "move": 1646
+    }
+   ],
+   "delay_ms": 620,
+   "duration_ms": 280,
+   "curve": "cubic-bezier(0.00,0.85,0.00,0.68)",
+   "alpha": "AlphaFunction(new Vector2(0.00f, 0.85f), new Vector2(0.00f, 0.68f))",
+   "fit": {
+    "rms": 0.0073,
+    "max": 0.0198,
+    "units": "rgb",
+    "rms_native": 2.8,
+    "max_native": 7.57,
+    "n": 12
+   },
+   "refs": {
+    "linear": 0.0895,
+    "ease": 0.0669,
+    "ease-out": 0.0799,
+    "ease-in-out": 0.0862
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 6,
+    "90": 191,
+    "98": 263
+   },
+   "fit_args": "--nodup (see README)"
+  },
+  {
+   "name": "HomeOff",
+   "what": "opacity",
+   "probe": "--at 600,330,40",
+   "instances": [
+    {
+     "frames": [
+      1629,
+      1633
+     ],
+     "trace": [
+      [
+       1629,
+       0.0
+      ],
+      [
+       1630,
+       0.0176
+      ],
+      [
+       1631,
+       1.0163
+      ],
+      [
+       1632,
+       0.9978
+      ],
+      [
+       1633,
+       1.0
+      ]
+     ],
+     "move": 1631
+    }
+   ],
+   "delay_ms": 0,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.54,0.11,0.46,1.01)",
+   "alpha": "AlphaFunction(new Vector2(0.54f, 0.11f), new Vector2(0.46f, 1.01f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "assumed": true,
+   "assumed_like": "BackdropFade"
+  },
+  {
+   "name": "LogoAppear",
+   "what": "opacity",
+   "probe": "--at 400,152,20,8",
+   "instances": [
+    {
+     "frames": [
+      1644,
+      1649
+     ],
+     "trace": [
+      [
+       1644,
+       0.0
+      ],
+      [
+       1645,
+       -0.0185
+      ],
+      [
+       1646,
+       -0.0271
+      ],
+      [
+       1647,
+       0.9993
+      ],
+      [
+       1648,
+       1.0006
+      ],
+      [
+       1649,
+       1.0
+      ]
+     ],
+     "move": 1647
+    }
+   ],
+   "delay_ms": 640,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.54,0.11,0.46,1.01)",
+   "alpha": "AlphaFunction(new Vector2(0.54f, 0.11f), new Vector2(0.46f, 1.01f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "note": "logo + meta + synopsis + cast appear together (f1646: 6 % backdrop-level leak, f1647: 96 %)",
+   "assumed": true,
+   "assumed_like": "BackdropFade"
+  },
+  {
+   "name": "ListIconsAppear",
+   "what": "opacity",
+   "probe": "--at 120,680,6,3",
+   "instances": [
+    {
+     "frames": [
+      1651,
+      1657
+     ],
+     "trace": [
+      [
+       1651,
+       0.0
+      ],
+      [
+       1652,
+       -0.0006
+      ],
+      [
+       1653,
+       -0.0006
+      ],
+      [
+       1654,
+       0.9243
+      ],
+      [
+       1655,
+       0.9727
+      ],
+      [
+       1656,
+       0.9727
+      ],
+      [
+       1657,
+       1.0
+      ]
+     ],
+     "move": 1654
+    }
+   ],
+   "delay_ms": 920,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.54,0.11,0.46,1.01)",
+   "alpha": "AlphaFunction(new Vector2(0.54f, 0.11f), new Vector2(0.46f, 1.01f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "note": "icons beside Episodes & More / More Like This",
+   "assumed": true,
+   "assumed_like": "BackdropFade"
+  }
+ ],
+ "durations": {
+  "BackdropFade": 647,
+  "PlayButtonFade": 280
+ },
+ "values": {
+  "BackdropFadeMs": 647,
+  "PlayButtonFadeMs": 280,
+  "BackdropFadeDelayMs": 15,
+  "PlayButtonFadeDelayMs": 620,
+  "HomeOffDelayMs": 0,
+  "LogoAppearDelayMs": 640,
+  "ListIconsAppearDelayMs": 920
+ },
+ "curves": {
+  "BackdropFade": "cubic-bezier(0.54,0.11,0.46,1.01)",
+  "PlayButtonFade": "cubic-bezier(0.00,0.85,0.00,0.68)"
+ },
+ "static": {
+  "note": "no zoom or slide of the card into the backdrop: f1630 Home -> f1631 black -> backdrop fades in from black; backdrop is a playing video, hard cut of the shot at f1655"
+ },
+ "moves": [
+  1631
+ ]
+}

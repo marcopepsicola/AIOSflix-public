@@ -1,0 +1,267 @@
+{
+ "id": "S-SEARCH",
+ "frame": 2850,
+ "group": [
+  "detail"
+ ],
+ "overlays": [
+  {
+   "frame": 2830,
+   "boxes": [
+    "SearchPillRest",
+    "SearchKbdSpace",
+    "SearchKbdDelete",
+    "SearchKbdGrid",
+    "SearchKbdFocusA",
+    "SearchGenres",
+    "SearchRecTitle",
+    "SearchRibbon1",
+    "SearchBadge1",
+    "SearchBadge2",
+    "SearchBadge4Episode",
+    "SearchBadge4Watch",
+    "SearchPoster1",
+    "SearchPoster2",
+    "SearchPoster3",
+    "SearchPoster4",
+    "SearchPoster5",
+    "SearchPoster6",
+    "SearchPoster7",
+    "SearchPoster8"
+   ]
+  },
+  {
+   "frame": 2850,
+   "boxes": [
+    "SearchPillRest",
+    "SearchKbdSpace",
+    "SearchKbdDelete",
+    "SearchKbdGrid",
+    "SearchKbdFocusA",
+    "SearchGenres",
+    "SearchRecTitle",
+    "SearchRibbon1",
+    "SearchBadge1",
+    "SearchBadge2",
+    "SearchBadge4Episode",
+    "SearchBadge4Watch",
+    "SearchPoster1",
+    "SearchPoster2",
+    "SearchPoster3",
+    "SearchPoster4",
+    "SearchPoster5",
+    "SearchPoster6",
+    "SearchPoster7",
+    "SearchPoster8"
+   ]
+  },
+  {
+   "frame": 2870,
+   "boxes": [
+    "SearchPillFocus",
+    "SearchKbdSpace",
+    "SearchKbdDelete",
+    "SearchKbdGrid",
+    "SearchGenres",
+    "SearchRecTitle",
+    "SearchRibbon1",
+    "SearchBadge1",
+    "SearchBadge2",
+    "SearchBadge4Episode",
+    "SearchBadge4Watch",
+    "SearchPoster1",
+    "SearchPoster2",
+    "SearchPoster3",
+    "SearchPoster4",
+    "SearchPoster5",
+    "SearchPoster6",
+    "SearchPoster7",
+    "SearchPoster8"
+   ]
+  },
+  {
+   "frame": 2890,
+   "boxes": [
+    "SearchPillFocus",
+    "SearchKbdSpace",
+    "SearchKbdDelete",
+    "SearchKbdGrid",
+    "SearchGenres",
+    "SearchRecTitle",
+    "SearchRibbon1",
+    "SearchBadge1",
+    "SearchBadge2",
+    "SearchBadge4Episode",
+    "SearchBadge4Watch",
+    "SearchPoster1",
+    "SearchPoster2",
+    "SearchPoster3",
+    "SearchPoster4",
+    "SearchPoster5",
+    "SearchPoster6",
+    "SearchPoster7",
+    "SearchPoster8"
+   ]
+  }
+ ],
+ "boxes": {
+  "SearchPillRest": [
+   540,
+   36,
+   63,
+   63
+  ],
+  "SearchPillFocus": [
+   461,
+   33,
+   75,
+   75
+  ],
+  "SearchKbdSpace": [
+   68,
+   161,
+   193,
+   61
+  ],
+  "SearchKbdDelete": [
+   267,
+   161,
+   193,
+   61
+  ],
+  "SearchKbdGrid": [
+   68,
+   228,
+   392,
+   391
+  ],
+  "SearchKbdFocusA": [
+   68,
+   227,
+   62,
+   63
+  ],
+  "SearchGenres": [
+   102,
+   672,
+   204,
+   372
+  ],
+  "SearchRecTitle": [
+   567,
+   159,
+   642,
+   30
+  ],
+  "SearchRibbon1": [
+   811,
+   231,
+   51,
+   65
+  ],
+  "SearchBadge1": [
+   615,
+   598,
+   192,
+   46
+  ],
+  "SearchBadge2": [
+   900,
+   598,
+   241,
+   46
+  ],
+  "SearchBadge4Episode": [
+   1548,
+   564,
+   170,
+   42
+  ],
+  "SearchBadge4Watch": [
+   1548,
+   606,
+   170,
+   39
+  ],
+  "SearchPoster1": [
+   565,
+   231,
+   297,
+   416
+  ],
+  "SearchPoster2": [
+   872,
+   231,
+   297,
+   416
+  ],
+  "SearchPoster3": [
+   1178,
+   231,
+   297,
+   416
+  ],
+  "SearchPoster4": [
+   1484,
+   231,
+   297,
+   416
+  ],
+  "SearchPoster5": [
+   565,
+   655,
+   297,
+   415
+  ],
+  "SearchPoster6": [
+   872,
+   655,
+   297,
+   415
+  ],
+  "SearchPoster7": [
+   1178,
+   655,
+   297,
+   415
+  ],
+  "SearchPoster8": [
+   1484,
+   655,
+   297,
+   415
+  ]
+ },
+ "colours": {
+  "SearchBg": "#060606",
+  "SearchKbdFill": "#1F1F1F",
+  "SearchKbdLetter": "#919191",
+  "SearchKbdFocusLetter": "#EFEFEF",
+  "SearchKbdFocusOutline": "#FFFFFF",
+  "SearchPillRest": "#2D2D2D",
+  "SearchPillFocus": "#FFFFFF",
+  "SearchRecTitleText": "#FCFCFC",
+  "SearchGenreText": "#A5A5A5",
+  "SearchBadgeRed": "#F9070B"
+ },
+ "values": {
+  "SearchKbdCols": 6,
+  "SearchKbdPitch": 66,
+  "SearchKbdCellW": 61,
+  "SearchKbdCellH": 61,
+  "SearchKbdRows": 6,
+  "SearchKbdLetterSize": 36,
+  "SearchKbdOutline": 3,
+  "SearchGenreSize": 29,
+  "SearchGenrePitch": 71,
+  "SearchGenreX": 102,
+  "SearchRecTitleSize": 41,
+  "SearchPosterW": 297,
+  "SearchPosterH": 416,
+  "SearchPosterPitchX": 306,
+  "SearchPosterPitchY": 424,
+  "SearchPosterCols": 4,
+  "SearchPosterRows": 2,
+  "SearchPosterRadius": 12
+ }
+}

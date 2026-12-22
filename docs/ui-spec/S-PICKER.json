@@ -1,0 +1,251 @@
+{
+ "id": "S-PICKER",
+ "frame": 60,
+ "group": [
+  "picker"
+ ],
+ "overlays": [
+  {
+   "frame": 50,
+   "boxes": [
+    "PickerWordmark",
+    "PickerHeading",
+    "PickerFocusedAvatar",
+    "PickerPencil",
+    "PickerName",
+    "PickerAvatar2",
+    "PickerAvatar3",
+    "PickerAvatar4",
+    "PickerAvatar5",
+    "PickerBackdrop",
+    "PickerFadeLeft",
+    "PickerFadeBottom",
+    "PickerFeatureTag",
+    "PickerFeatureTitle",
+    "PickerFeatureGenres",
+    "PickerFeatureWatch"
+   ]
+  },
+  {
+   "frame": 60,
+   "boxes": [
+    "PickerWordmark",
+    "PickerHeading",
+    "PickerFocusedAvatar",
+    "PickerPencil",
+    "PickerName",
+    "PickerAvatar2",
+    "PickerAvatar3",
+    "PickerAvatar4",
+    "PickerAvatar5",
+    "PickerBackdrop",
+    "PickerFadeLeft",
+    "PickerFadeBottom",
+    "PickerFeatureTag",
+    "PickerFeatureTitle",
+    "PickerFeatureGenres",
+    "PickerFeatureWatch"
+   ]
+  },
+  {
+   "frame": 80,
+   "boxes": [
+    "PickerWordmark",
+    "PickerHeading",
+    "PickerFocusedAvatar",
+    "PickerPencil",
+    "PickerName",
+    "PickerAvatar2",
+    "PickerAvatar3",
+    "PickerAvatar4",
+    "PickerAvatar5",
+    "PickerBackdrop",
+    "PickerFadeLeft",
+    "PickerFadeBottom",
+    "PickerFeatureTag",
+    "PickerFeatureTitle",
+    "PickerFeatureGenres",
+    "PickerFeatureWatch"
+   ]
+  },
+  {
+   "frame": 1,
+   "boxes": [
+    "PickerIntroWordmark",
+    "PickerIntroHeading",
+    "PickerIntroAvatar"
+   ]
+  },
+  {
+   "frame": 5,
+   "boxes": [
+    "PickerIntroWordmark",
+    "PickerIntroHeading",
+    "PickerIntroAvatar"
+   ]
+  },
+  {
+   "frame": 10,
+   "boxes": [
+    "PickerIntroWordmark",
+    "PickerIntroHeading",
+    "PickerIntroAvatar"
+   ]
+  }
+ ],
+ "boxes": {
+  "PickerWordmark": [
+   192,
+   54,
+   204,
+   57
+  ],
+  "PickerHeading": [
+   198,
+   126,
+   192,
+   21
+  ],
+  "PickerFocusedAvatar": [
+   197,
+   169,
+   195,
+   195
+  ],
+  "PickerPencil": [
+   120,
+   246,
+   33,
+   36
+  ],
+  "PickerName": [
+   423,
+   249,
+   105,
+   36
+  ],
+  "PickerAvatar2": [
+   231,
+   390,
+   126,
+   126
+  ],
+  "PickerAvatar3": [
+   231,
+   546,
+   126,
+   126
+  ],
+  "PickerAvatar4": [
+   231,
+   702,
+   126,
+   126
+  ],
+  "PickerAvatar5": [
+   231,
+   858,
+   126,
+   126
+  ],
+  "PickerBackdrop": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "PickerFadeLeft": [
+   400,
+   0,
+   600,
+   1080
+  ],
+  "PickerFadeBottom": [
+   0,
+   780,
+   1920,
+   300
+  ],
+  "PickerFeatureTag": [
+   1710,
+   744,
+   117,
+   24
+  ],
+  "PickerFeatureTitle": [
+   1230,
+   777,
+   597,
+   57
+  ],
+  "PickerFeatureGenres": [
+   1449,
+   876,
+   378,
+   27
+  ],
+  "PickerFeatureWatch": [
+   1530,
+   945,
+   294,
+   21
+  ],
+  "PickerIntroWordmark": [
+   192,
+   114,
+   204,
+   57
+  ],
+  "PickerIntroHeading": [
+   198,
+   186,
+   192,
+   21
+  ],
+  "PickerIntroAvatar": [
+   231,
+   234,
+   126,
+   126
+  ]
+ },
+ "colours": {
+  "PickerBg": "#060606",
+  "PickerWordmarkRed": "#FF0A0F",
+  "PickerHeadingText": "#A6A6A6",
+  "PickerNameText": "#FFFFFF",
+  "PickerFocusBorder": "#FFFFFF",
+  "PickerPencilStroke": "#BDBDBD",
+  "PickerFadeColour": "#060606",
+  "PickerGenresText": "#F0E5E1",
+  "PickerWatchText": "#E9E2DF",
+  "PickerTitleText": "#FFFAF6"
+ },
+ "values": {
+  "PickerHeadingSize": 28,
+  "PickerHeadingWeight": 500,
+  "PickerNameSize": 46,
+  "PickerNameWeight": 700,
+  "PickerGenresSize": 28,
+  "PickerGenresWeight": 400,
+  "PickerWatchSize": 28,
+  "PickerWatchWeight": 700,
+  "PickerAvatarSize": 126,
+  "PickerAvatarX": 231,
+  "PickerAvatarPitch": 156,
+  "PickerAvatarRadius": 8,
+  "PickerFocusedSize": 195,
+  "PickerFocusedX": 197,
+  "PickerFocusedY": 169,
+  "PickerFocusScalePct": 155,
+  "PickerFocusBorder": 5,
+  "PickerFocusedRadius": 12,
+  "PickerFadeStartX": 400,
+  "PickerFadeEndX": 1000,
+  "PickerFadeStartAlphaPct": 100,
+  "PickerFadeEndAlphaPct": 0,
+  "PickerBottomFadeStartY": 780,
+  "PickerBottomFadeEndY": 1000,
+  "PickerIntroDy": 60
+ }
+}

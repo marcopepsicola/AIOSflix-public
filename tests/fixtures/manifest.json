@@ -1,0 +1,3 @@
+{"id":"synthetic.addon","name":"Synthetic","description":"d","version":"1.0.0","resources":["catalog"],"types":["movie"],
+ "catalogs":[{"type":"movie","id":"top/rated","name":"Top Rated","extra":[{"name":"skip"},{"name":"genre","isRequired":true,"options":["Drama","Comedy"]}]},
+ {"type":"series","id":"s1","name":"Series One"},{"name":"no type or id"}],"behaviorHints":{"x":1}}

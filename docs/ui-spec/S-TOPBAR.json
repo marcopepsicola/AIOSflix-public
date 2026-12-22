@@ -1,0 +1,229 @@
+{
+ "id": "S-TOPBAR",
+ "frame": 300,
+ "group": [
+  "home-rows"
+ ],
+ "overlays": [
+  {
+   "frame": 300,
+   "boxes": [
+    "TopAvatar",
+    "TopCaret",
+    "TopNMark",
+    "TopSearchRest",
+    "TopPillRest",
+    "TopTabHomeRest",
+    "TopTabShowsRest",
+    "TopTabMoviesRest",
+    "TopTabGamesRest",
+    "TopTabMyRest"
+   ]
+  },
+  {
+   "frame": 700,
+   "boxes": [
+    "TopAvatar",
+    "TopCaret",
+    "TopNMark",
+    "TopSearchRest",
+    "TopPillRest",
+    "TopTabHomeRest",
+    "TopTabShowsRest",
+    "TopTabMoviesRest",
+    "TopTabGamesRest",
+    "TopTabMyRest"
+   ]
+  },
+  {
+   "frame": 900,
+   "boxes": [
+    "TopAvatar",
+    "TopCaret",
+    "TopNMark",
+    "TopSearchRest",
+    "TopPillRest",
+    "TopTabHomeRest",
+    "TopTabShowsRest",
+    "TopTabMoviesRest",
+    "TopTabGamesRest",
+    "TopTabMyRest"
+   ]
+  },
+  {
+   "frame": 2490,
+   "boxes": [
+    "TopAvatar",
+    "TopCaret",
+    "TopNMark",
+    "TopSearchFocus",
+    "TopPillFocus",
+    "TopTabHomeFocus",
+    "TopTabShowsFocus",
+    "TopTabMoviesFocus",
+    "TopTabGamesFocus",
+    "TopTabMyFocus"
+   ]
+  },
+  {
+   "frame": 2500,
+   "boxes": [
+    "TopAvatar",
+    "TopCaret",
+    "TopNMark",
+    "TopSearchFocus",
+    "TopPillFocus",
+    "TopTabHomeFocus",
+    "TopTabShowsFocus",
+    "TopTabMoviesFocus",
+    "TopTabGamesFocus",
+    "TopTabMyFocus"
+   ]
+  },
+  {
+   "frame": 3040,
+   "boxes": [
+    "TopAvatar",
+    "TopCaret",
+    "TopNMark",
+    "TopSearchFocus",
+    "TopPillFocus",
+    "TopTabHomeFocus",
+    "TopTabShowsFocus",
+    "TopTabMoviesFocus",
+    "TopTabGamesFocus",
+    "TopTabMyFocus"
+   ]
+  }
+ ],
+ "boxes": {
+  "TopAvatar": [
+   66,
+   45,
+   51,
+   51
+  ],
+  "TopCaret": [
+   138,
+   69,
+   9,
+   6
+  ],
+  "TopNMark": [
+   1824,
+   42,
+   30,
+   54
+  ],
+  "TopSearchRest": [
+   558,
+   51,
+   27,
+   30
+  ],
+  "TopPillRest": [
+   609,
+   36,
+   136,
+   63
+  ],
+  "TopTabHomeRest": [
+   642,
+   60,
+   69,
+   18
+  ],
+  "TopTabShowsRest": [
+   780,
+   57,
+   75,
+   21
+  ],
+  "TopTabMoviesRest": [
+   927,
+   60,
+   81,
+   18
+  ],
+  "TopTabGamesRest": [
+   1080,
+   57,
+   78,
+   21
+  ],
+  "TopTabMyRest": [
+   1230,
+   60,
+   114,
+   21
+  ],
+  "TopSearchFocus": [
+   480,
+   51,
+   36,
+   36
+  ],
+  "TopPillFocus": [
+   542,
+   33,
+   159,
+   75
+  ],
+  "TopTabHomeFocus": [
+   582,
+   60,
+   81,
+   24
+  ],
+  "TopTabShowsFocus": [
+   747,
+   60,
+   90,
+   24
+  ],
+  "TopTabMoviesFocus": [
+   921,
+   60,
+   96,
+   24
+  ],
+  "TopTabGamesFocus": [
+   1101,
+   60,
+   96,
+   24
+  ],
+  "TopTabMyFocus": [
+   1281,
+   60,
+   135,
+   27
+  ]
+ },
+ "colours": {
+  "TopBg": "#060606",
+  "TopPillRestFill": "#2C2C2C",
+  "TopPillFocusFill": "#FFFFFF",
+  "TopPillFocusText": "#1D1D1D",
+  "TopTabTextRest": "#D8D8DA",
+  "TopTabTextFocus": "#FFFFFF",
+  "TopNMarkRed": "#FF0708"
+ },
+ "values": {
+  "TopTabSizeRest": 24,
+  "TopTabSizeFocus": 28,
+  "TopTabWeight": 500,
+  "TopTabGapRest": 72,
+  "TopTabGapFocus": 84,
+  "TopPillPadRest": 33,
+  "TopPillPadFocus": 40,
+  "TopPillHRest": 63,
+  "TopPillHFocus": 75,
+  "TopPillRadiusRest": 32,
+  "TopPillRadiusFocus": 38,
+  "TopBarScalePct": 118,
+  "TopAvatarRadius": 6,
+  "TopBarCentreYRest": 68,
+  "TopBarCentreYFocus": 70
+ }
+}

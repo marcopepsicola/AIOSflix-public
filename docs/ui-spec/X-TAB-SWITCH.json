@@ -1,0 +1,756 @@
+{
+ "id": "X-TAB-SWITCH",
+ "frame": 2012,
+ "components": [
+  {
+   "name": "PillSlide",
+   "what": "edge",
+   "probe": "--row 54 --from 520 --to 1000 --thr 24 --pick first",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      1991,
+      2008
+     ],
+     "trace": [
+      [
+       1991,
+       543
+      ],
+      [
+       1992,
+       543
+      ],
+      [
+       1993,
+       543
+      ],
+      [
+       1994,
+       558
+      ],
+      [
+       1995,
+       600
+      ],
+      [
+       1996,
+       624
+      ],
+      [
+       1997,
+       651
+      ],
+      [
+       1998,
+       666
+      ],
+      [
+       1999,
+       678
+      ],
+      [
+       2000,
+       693
+      ],
+      [
+       2001,
+       699
+      ],
+      [
+       2002,
+       705
+      ],
+      [
+       2003,
+       708
+      ],
+      [
+       2004,
+       708
+      ],
+      [
+       2005,
+       708
+      ],
+      [
+       2006,
+       708
+      ],
+      [
+       2007,
+       708
+      ],
+      [
+       2008,
+       708
+      ]
+     ],
+     "t0": 1993.27,
+     "move": 1994
+    },
+    {
+     "frames": [
+      2457,
+      2473
+     ],
+     "trace": [
+      [
+       2457,
+       708
+      ],
+      [
+       2458,
+       708
+      ],
+      [
+       2459,
+       708
+      ],
+      [
+       2460,
+       693
+      ],
+      [
+       2461,
+       663
+      ],
+      [
+       2462,
+       639
+      ],
+      [
+       2463,
+       609
+      ],
+      [
+       2464,
+       591
+      ],
+      [
+       2465,
+       573
+      ],
+      [
+       2466,
+       564
+      ],
+      [
+       2467,
+       558
+      ],
+      [
+       2468,
+       549
+      ],
+      [
+       2469,
+       546
+      ],
+      [
+       2470,
+       543
+      ],
+      [
+       2471,
+       543
+      ],
+      [
+       2472,
+       543
+      ],
+      [
+       2473,
+       543
+      ]
+     ],
+     "t0": 2459.574,
+     "move": 2460
+    },
+    {
+     "frames": [
+      2516,
+      2532
+     ],
+     "trace": [
+      [
+       2516,
+       543
+      ],
+      [
+       2517,
+       543
+      ],
+      [
+       2518,
+       543
+      ],
+      [
+       2519,
+       573
+      ],
+      [
+       2520,
+       600
+      ],
+      [
+       2521,
+       636
+      ],
+      [
+       2522,
+       651
+      ],
+      [
+       2523,
+       672
+      ],
+      [
+       2524,
+       684
+      ],
+      [
+       2525,
+       696
+      ],
+      [
+       2526,
+       702
+      ],
+      [
+       2527,
+       705
+      ],
+      [
+       2528,
+       708
+      ],
+      [
+       2529,
+       708
+      ],
+      [
+       2530,
+       708
+      ],
+      [
+       2531,
+       708
+      ],
+      [
+       2532,
+       708
+      ]
+     ],
+     "t0": 2517.992,
+     "move": 2519
+    },
+    {
+     "frames": [
+      2579,
+      2596
+     ],
+     "trace": [
+      [
+       2579,
+       708
+      ],
+      [
+       2580,
+       708
+      ],
+      [
+       2581,
+       708
+      ],
+      [
+       2582,
+       741
+      ],
+      [
+       2583,
+       768
+      ],
+      [
+       2584,
+       804
+      ],
+      [
+       2585,
+       822
+      ],
+      [
+       2586,
+       846
+      ],
+      [
+       2587,
+       858
+      ],
+      [
+       2588,
+       864
+      ],
+      [
+       2589,
+       873
+      ],
+      [
+       2590,
+       879
+      ],
+      [
+       2591,
+       882
+      ],
+      [
+       2592,
+       882
+      ],
+      [
+       2593,
+       882
+      ],
+      [
+       2594,
+       882
+      ],
+      [
+       2595,
+       882
+      ],
+      [
+       2596,
+       882
+      ]
+     ],
+     "t0": 2580.998,
+     "move": 2582
+    }
+   ],
+   "delay_ms": 0,
+   "duration_ms": 397,
+   "curve": "cubic-bezier(0.26,0.42,0.38,0.90)",
+   "alpha": "AlphaFunction(new Vector2(0.26f, 0.42f), new Vector2(0.38f, 0.90f))",
+   "fit": {
+    "rms": 0.011,
+    "max": 0.0369,
+    "units": "units",
+    "rms_native": 1.84,
+    "max_native": 6.1,
+    "n": 70
+   },
+   "refs": {
+    "linear": 0.0376,
+    "ease": 0.0138,
+    "ease-out": 0.0198,
+    "ease-in-out": 0.0348
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 111,
+    "90": 273,
+    "98": 358
+   }
+  },
+  {
+   "name": "PageOut",
+   "what": "opacity",
+   "probe": "--at 600,330,40",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2010,
+      2014
+     ],
+     "trace": [
+      [
+       2010,
+       0.0
+      ],
+      [
+       2011,
+       0.0
+      ],
+      [
+       2012,
+       1.0
+      ],
+      [
+       2013,
+       1.0
+      ],
+      [
+       2014,
+       1.0
+      ]
+     ],
+     "move": 2012
+    },
+    {
+     "frames": [
+      2597,
+      2601
+     ],
+     "trace": [
+      [
+       2597,
+       0.0
+      ],
+      [
+       2598,
+       0.0
+      ],
+      [
+       2599,
+       1.0
+      ],
+      [
+       2600,
+       1.0
+      ],
+      [
+       2601,
+       1.0
+      ]
+     ],
+     "move": 2599
+    }
+   ],
+   "delay_ms": 715,
+   "duration_ms": 80,
+   "curve": "cubic-bezier(0.26,0.42,0.38,0.90)",
+   "alpha": "AlphaFunction(new Vector2(0.26f, 0.42f), new Vector2(0.38f, 0.90f))",
+   "fit": null,
+   "refs": null,
+   "short": "<3 frames, duration <= 80 ms (this stretch of the video repeats every frame twice: 12.5 fps steps)",
+   "assumed": true,
+   "assumed_like": "PillSlide"
+  },
+  {
+   "name": "SkeletonIn",
+   "what": "opacity",
+   "probe": "--at 270,1040,15,3",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2010,
+      2014
+     ],
+     "trace": [
+      [
+       2010,
+       0.0
+      ],
+      [
+       2011,
+       0.0
+      ],
+      [
+       2012,
+       1.0
+      ],
+      [
+       2013,
+       1.0
+      ],
+      [
+       2014,
+       1.0
+      ]
+     ],
+     "move": 2012
+    },
+    {
+     "frames": [
+      2597,
+      2601
+     ],
+     "trace": [
+      [
+       2597,
+       0.0
+      ],
+      [
+       2598,
+       0.0
+      ],
+      [
+       2599,
+       1.0
+      ],
+      [
+       2600,
+       1.0
+      ],
+      [
+       2601,
+       1.0
+      ]
+     ],
+     "move": 2599
+    }
+   ],
+   "delay_ms": 715,
+   "duration_ms": 80,
+   "curve": "cubic-bezier(0.26,0.42,0.38,0.90)",
+   "alpha": "AlphaFunction(new Vector2(0.26f, 0.42f), new Vector2(0.38f, 0.90f))",
+   "fit": null,
+   "refs": null,
+   "short": "<3 frames, duration <= 80 ms (this stretch of the video repeats every frame twice: 12.5 fps steps)",
+   "assumed": true,
+   "assumed_like": "PillSlide"
+  },
+  {
+   "name": "BackdropFill",
+   "what": "opacity",
+   "probe": "--at 960,450,30",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2062,
+      2065
+     ],
+     "trace": [
+      [
+       2062,
+       0.0
+      ],
+      [
+       2063,
+       0.0
+      ],
+      [
+       2064,
+       1.0
+      ],
+      [
+       2065,
+       1.0
+      ]
+     ],
+     "move": 2064
+    },
+    {
+     "frames": [
+      2654,
+      2657
+     ],
+     "trace": [
+      [
+       2654,
+       0.0
+      ],
+      [
+       2655,
+       0.0
+      ],
+      [
+       2656,
+       1.0
+      ],
+      [
+       2657,
+       1.0
+      ]
+     ],
+     "move": 2656
+    }
+   ],
+   "delay_ms": 2895,
+   "duration_ms": 80,
+   "curve": "cubic-bezier(0.26,0.42,0.38,0.90)",
+   "alpha": "AlphaFunction(new Vector2(0.26f, 0.42f), new Vector2(0.38f, 0.90f))",
+   "fit": null,
+   "refs": null,
+   "short": "<3 frames, duration <= 80 ms (this stretch of the video repeats every frame twice: 12.5 fps steps)",
+   "assumed": true,
+   "assumed_like": "PillSlide"
+  },
+  {
+   "name": "ImageFill",
+   "what": "opacity",
+   "probe": "--at 960,450,30",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2064,
+      2068
+     ],
+     "trace": [
+      [
+       2064,
+       0.0
+      ],
+      [
+       2065,
+       0.0
+      ],
+      [
+       2066,
+       1.0102
+      ],
+      [
+       2067,
+       1.0049
+      ],
+      [
+       2068,
+       1.0
+      ]
+     ],
+     "move": 2066
+    },
+    {
+     "frames": [
+      2656,
+      2660
+     ],
+     "trace": [
+      [
+       2656,
+       0.0
+      ],
+      [
+       2657,
+       0.0
+      ],
+      [
+       2658,
+       1.0001
+      ],
+      [
+       2659,
+       1.0001
+      ],
+      [
+       2660,
+       1.0
+      ]
+     ],
+     "move": 2658
+    }
+   ],
+   "delay_ms": 2975,
+   "duration_ms": 80,
+   "curve": "cubic-bezier(0.26,0.42,0.38,0.90)",
+   "alpha": "AlphaFunction(new Vector2(0.26f, 0.42f), new Vector2(0.38f, 0.90f))",
+   "fit": null,
+   "refs": null,
+   "short": "<3 frames, duration <= 80 ms (this stretch of the video repeats every frame twice: 12.5 fps steps)",
+   "assumed": true,
+   "assumed_like": "PillSlide"
+  },
+  {
+   "name": "RowsFill",
+   "what": "opacity",
+   "probe": "--at 700,1050,12,6",
+   "fit_args": "--nodup (see README)",
+   "instances": [
+    {
+     "frames": [
+      2069,
+      2073
+     ],
+     "trace": [
+      [
+       2069,
+       0.0
+      ],
+      [
+       2070,
+       0.0
+      ],
+      [
+       2071,
+       1.0
+      ],
+      [
+       2072,
+       1.0
+      ],
+      [
+       2073,
+       1.0
+      ]
+     ],
+     "move": 2071
+    },
+    {
+     "frames": [
+      2661,
+      2665
+     ],
+     "trace": [
+      [
+       2661,
+       0.0
+      ],
+      [
+       2662,
+       -0.0205
+      ],
+      [
+       2663,
+       1.0
+      ],
+      [
+       2664,
+       1.0
+      ],
+      [
+       2665,
+       1.0
+      ]
+     ],
+     "move": 2663
+    }
+   ],
+   "delay_ms": 3175,
+   "duration_ms": 80,
+   "curve": "cubic-bezier(0.26,0.42,0.38,0.90)",
+   "alpha": "AlphaFunction(new Vector2(0.26f, 0.42f), new Vector2(0.38f, 0.90f))",
+   "fit": null,
+   "refs": null,
+   "short": "<3 frames, duration <= 80 ms (this stretch of the video repeats every frame twice: 12.5 fps steps)",
+   "assumed": true,
+   "assumed_like": "PillSlide"
+  }
+ ],
+ "durations": {
+  "PillSlide": 397
+ },
+ "values": {
+  "PillSlideMs": 397,
+  "PillSlideDelayMs": 0,
+  "PageSwapAfterPillStartMs": 700,
+  "BackdropToImageMs": 80,
+  "ImageToRowsMs": 200,
+  "SkeletonHoldMs": 2180
+ },
+ "curves": {
+  "PillSlide": "cubic-bezier(0.26,0.42,0.38,0.90)"
+ },
+ "static": {
+  "note": "page swap = 1-step cut to skeleton 720/680 ms after the pill starts moving (f1994->f2012, f2582->f2599); skeleton held 52/57 frames (2080/2280 ms, data wait, not an animation); backdrop gradient, image+title, rows appear as three steps 80 / 200 ms apart"
+ },
+ "moves": [
+  1994,
+  2012,
+  2064,
+  2066,
+  2071,
+  2460,
+  2519,
+  2582,
+  2599,
+  2656,
+  2658,
+  2663
+ ]
+}

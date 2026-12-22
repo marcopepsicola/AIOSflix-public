@@ -1,0 +1,410 @@
+{
+ "id": "X-PICKER-TO-HOME",
+ "frame": 124,
+ "components": [
+  {
+   "name": "BillboardImageFade",
+   "what": "opacity",
+   "probe": "--at 1000,240,8",
+   "instances": [
+    {
+     "frames": [
+      120,
+      132
+     ],
+     "trace": [
+      [
+       120,
+       0.0
+      ],
+      [
+       121,
+       -0.0042
+      ],
+      [
+       122,
+       0.3107
+      ],
+      [
+       123,
+       0.5476
+      ],
+      [
+       124,
+       0.7005
+      ],
+      [
+       125,
+       0.7878
+      ],
+      [
+       126,
+       0.7986
+      ],
+      [
+       127,
+       0.8935
+      ],
+      [
+       128,
+       1.0027
+      ],
+      [
+       129,
+       1.0027
+      ],
+      [
+       130,
+       1.0
+      ],
+      [
+       131,
+       1.0
+      ],
+      [
+       132,
+       1.0
+      ]
+     ],
+     "t0": 121.003,
+     "move": 122
+    }
+   ],
+   "delay_ms": 1,
+   "duration_ms": 242,
+   "curve": "cubic-bezier(0.64,1.34,1.00,0.45)",
+   "alpha": "AlphaFunction(new Vector2(0.64f, 1.34f), new Vector2(1.00f, 0.45f))",
+   "fit": {
+    "rms": 0.002,
+    "max": 0.0042,
+    "units": "rgb",
+    "rms_native": 0.08,
+    "max_native": 0.17,
+    "n": 13
+   },
+   "refs": {
+    "linear": 0.0706,
+    "ease": 0.0407,
+    "ease-out": 0.0496,
+    "ease-in-out": 0.0665
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 73,
+    "90": 240,
+    "98": 242
+   },
+   "fit_args": "--nodup (see README)"
+  },
+  {
+   "name": "TopBarFade",
+   "what": "opacity",
+   "probe": "--at 1832,72,3",
+   "instances": [
+    {
+     "frames": [
+      120,
+      132
+     ],
+     "trace": [
+      [
+       120,
+       0.0
+      ],
+      [
+       121,
+       0.0
+      ],
+      [
+       122,
+       0.1597
+      ],
+      [
+       123,
+       0.5206
+      ],
+      [
+       124,
+       0.7385
+      ],
+      [
+       125,
+       0.9367
+      ],
+      [
+       126,
+       0.9333
+      ],
+      [
+       127,
+       0.9734
+      ],
+      [
+       128,
+       1.0
+      ],
+      [
+       129,
+       1.0
+      ],
+      [
+       130,
+       1.0
+      ],
+      [
+       131,
+       1.0
+      ],
+      [
+       132,
+       1.0
+      ]
+     ],
+     "t0": 121.832,
+     "move": 122
+    }
+   ],
+   "delay_ms": 34,
+   "duration_ms": 133,
+   "curve": "cubic-bezier(0.09,0.54,0.99,0.88)",
+   "alpha": "AlphaFunction(new Vector2(0.09f, 0.54f), new Vector2(0.99f, 0.88f))",
+   "fit": {
+    "rms": 0.0077,
+    "max": 0.0266,
+    "units": "rgb",
+    "rms_native": 1.37,
+    "max_native": 4.73,
+    "n": 12
+   },
+   "refs": {
+    "linear": 0.026,
+    "ease": 0.0144,
+    "ease-out": 0.0123,
+    "ease-in-out": 0.022
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 44,
+    "90": 120,
+    "98": 132
+   },
+   "fit_args": "--nodup (see README)"
+  },
+  {
+   "name": "PickerFadeOut",
+   "what": "opacity",
+   "probe": "--at 292,240,6",
+   "instances": [
+    {
+     "frames": [
+      120,
+      132
+     ],
+     "trace": [
+      [
+       120,
+       0.0
+      ],
+      [
+       121,
+       -0.0028
+      ],
+      [
+       122,
+       0.3604
+      ],
+      [
+       123,
+       0.6051
+      ],
+      [
+       124,
+       0.6808
+      ],
+      [
+       125,
+       0.7669
+      ],
+      [
+       126,
+       0.7711
+      ],
+      [
+       127,
+       0.8743
+      ],
+      [
+       128,
+       0.9978
+      ],
+      [
+       129,
+       0.9978
+      ],
+      [
+       130,
+       1.0
+      ],
+      [
+       131,
+       1.0
+      ],
+      [
+       132,
+       1.0
+      ]
+     ],
+     "t0": 121.667,
+     "move": 122
+    }
+   ],
+   "delay_ms": 28,
+   "duration_ms": 254,
+   "curve": "cubic-bezier(0.00,0.90,0.69,0.64)",
+   "alpha": "AlphaFunction(new Vector2(0.00f, 0.90f), new Vector2(0.69f, 0.64f))",
+   "fit": {
+    "rms": 0.0059,
+    "max": 0.0153,
+    "units": "rgb",
+    "rms_native": 0.85,
+    "max_native": 2.22,
+    "n": 12
+   },
+   "refs": {
+    "linear": 0.0681,
+    "ease": 0.0478,
+    "ease-out": 0.056,
+    "ease-in-out": 0.0713
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 32,
+    "90": 225,
+    "98": 250
+   },
+   "fit_args": "--nodup (see README)"
+  },
+  {
+   "name": "BillboardLogoFade",
+   "what": "opacity",
+   "probe": "--at 370,460,15,5",
+   "instances": [
+    {
+     "frames": [
+      120,
+      132
+     ],
+     "trace": [
+      [
+       120,
+       0.0
+      ],
+      [
+       121,
+       0.0129
+      ],
+      [
+       122,
+       0.3758
+      ],
+      [
+       123,
+       0.6018
+      ],
+      [
+       124,
+       0.7037
+      ],
+      [
+       125,
+       0.8037
+      ],
+      [
+       126,
+       0.7863
+      ],
+      [
+       127,
+       0.9163
+      ],
+      [
+       128,
+       1.0379
+      ],
+      [
+       129,
+       1.0379
+      ],
+      [
+       130,
+       1.0
+      ],
+      [
+       131,
+       1.0
+      ],
+      [
+       132,
+       1.0
+      ]
+     ],
+     "t0": 120.985,
+     "move": 122
+    }
+   ],
+   "delay_ms": 0,
+   "duration_ms": 244,
+   "curve": "cubic-bezier(0.44,1.22,0.95,0.52)",
+   "alpha": "AlphaFunction(new Vector2(0.44f, 1.22f), new Vector2(0.95f, 0.52f))",
+   "fit": {
+    "rms": 0.0179,
+    "max": 0.0379,
+    "units": "rgb",
+    "rms_native": 0.89,
+    "max_native": 1.89,
+    "n": 13
+   },
+   "refs": {
+    "linear": 0.0791,
+    "ease": 0.0519,
+    "ease-out": 0.0602,
+    "ease-in-out": 0.075
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 61,
+    "90": 239,
+    "98": 244
+   },
+   "fit_args": "--nodup (see README)"
+  }
+ ],
+ "durations": {
+  "BillboardImageFade": 242,
+  "TopBarFade": 133,
+  "PickerFadeOut": 254,
+  "BillboardLogoFade": 244
+ },
+ "values": {
+  "BillboardImageFadeMs": 242,
+  "TopBarFadeMs": 133,
+  "PickerFadeOutMs": 254,
+  "BillboardLogoFadeMs": 244,
+  "BillboardImageFadeDelayMs": 1,
+  "TopBarFadeDelayMs": 34,
+  "PickerFadeOutDelayMs": 28,
+  "BillboardLogoFadeDelayMs": 0
+ },
+ "curves": {
+  "BillboardImageFade": "cubic-bezier(0.64,1.34,1.00,0.45)",
+  "TopBarFade": "cubic-bezier(0.09,0.54,0.99,0.88)",
+  "PickerFadeOut": "cubic-bezier(0.00,0.90,0.69,0.64)",
+  "BillboardLogoFade": "cubic-bezier(0.44,1.22,0.95,0.52)"
+ },
+ "static": {
+  "note": "billboard frame (x 56..1860, y ~ 144) does not move or scale; picker profile list and Home billboard cross-fade in place"
+ },
+ "moves": [
+  122
+ ]
+}

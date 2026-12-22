@@ -1,0 +1,1117 @@
+{
+ "metas": [
+  {
+   "id": "demo-076",
+   "type": "series",
+   "name": "The Golden Archive",
+   "genres": [
+    "Fantasy",
+    "Adventure"
+   ],
+   "imdbRating": "6.4",
+   "poster": "res/demo/img/demo-076.png",
+   "background": "res/demo/img/demo-076-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Golden Archive follows a small town through one unusual season.",
+   "releaseInfo": "2017-2019",
+   "runtime": "2 Seasons",
+   "videos": [
+    {
+     "id": "demo-076:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-076-bg.png",
+     "overview": "Season 1, episode 1 of The Golden Archive."
+    },
+    {
+     "id": "demo-076:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-076-bg.png",
+     "overview": "Season 1, episode 2 of The Golden Archive."
+    },
+    {
+     "id": "demo-076:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-076-bg.png",
+     "overview": "Season 1, episode 3 of The Golden Archive."
+    },
+    {
+     "id": "demo-076:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-076-bg.png",
+     "overview": "Season 2, episode 1 of The Golden Archive."
+    },
+    {
+     "id": "demo-076:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-076-bg.png",
+     "overview": "Season 2, episode 2 of The Golden Archive."
+    },
+    {
+     "id": "demo-076:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-076-bg.png",
+     "overview": "Season 2, episode 3 of The Golden Archive."
+    }
+   ]
+  },
+  {
+   "id": "demo-077",
+   "type": "series",
+   "name": "The Glass Archive",
+   "genres": [
+    "Mystery",
+    "Comedy"
+   ],
+   "imdbRating": "7.3",
+   "poster": "res/demo/img/demo-077.png",
+   "background": "res/demo/img/demo-077-bg.png",
+   "posterShape": "poster",
+   "description": "An original mystery tale: The Glass Archive follows a small town through one unusual season.",
+   "releaseInfo": "2024-2030",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-077:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-077-bg.png",
+     "overview": "Season 1, episode 1 of The Glass Archive."
+    },
+    {
+     "id": "demo-077:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-077-bg.png",
+     "overview": "Season 1, episode 2 of The Glass Archive."
+    },
+    {
+     "id": "demo-077:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-077-bg.png",
+     "overview": "Season 1, episode 3 of The Glass Archive."
+    },
+    {
+     "id": "demo-077:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-077-bg.png",
+     "overview": "Season 2, episode 1 of The Glass Archive."
+    },
+    {
+     "id": "demo-077:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-077-bg.png",
+     "overview": "Season 2, episode 2 of The Glass Archive."
+    },
+    {
+     "id": "demo-077:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-077-bg.png",
+     "overview": "Season 2, episode 3 of The Glass Archive."
+    }
+   ],
+   "badges": [
+    "New Season"
+   ],
+   "quote": "\"Quietly gripping\" - Le Matin"
+  },
+  {
+   "id": "demo-078",
+   "type": "series",
+   "name": "The Northern Signal",
+   "genres": [
+    "Fantasy",
+    "Drama"
+   ],
+   "imdbRating": "5.8",
+   "poster": "res/demo/img/demo-078.png",
+   "background": "res/demo/img/demo-078-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Northern Signal follows a small town through one unusual season.",
+   "releaseInfo": "2010-2012",
+   "runtime": "2 Seasons",
+   "videos": [
+    {
+     "id": "demo-078:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-078-bg.png",
+     "overview": "Season 1, episode 1 of The Northern Signal."
+    },
+    {
+     "id": "demo-078:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-078-bg.png",
+     "overview": "Season 1, episode 2 of The Northern Signal."
+    },
+    {
+     "id": "demo-078:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-078-bg.png",
+     "overview": "Season 1, episode 3 of The Northern Signal."
+    },
+    {
+     "id": "demo-078:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-078-bg.png",
+     "overview": "Season 2, episode 1 of The Northern Signal."
+    },
+    {
+     "id": "demo-078:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-078-bg.png",
+     "overview": "Season 2, episode 2 of The Northern Signal."
+    },
+    {
+     "id": "demo-078:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-078-bg.png",
+     "overview": "Season 2, episode 3 of The Northern Signal."
+    }
+   ]
+  },
+  {
+   "id": "demo-079",
+   "type": "series",
+   "name": "The Paper Kingdom",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "imdbRating": "5.6",
+   "poster": "res/demo/img/demo-079.png",
+   "background": "res/demo/img/demo-079-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Paper Kingdom follows a small town through one unusual season.",
+   "releaseInfo": "2017-2023",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-079:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-079-bg.png",
+     "overview": "Season 1, episode 1 of The Paper Kingdom."
+    },
+    {
+     "id": "demo-079:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-079-bg.png",
+     "overview": "Season 1, episode 2 of The Paper Kingdom."
+    },
+    {
+     "id": "demo-079:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-079-bg.png",
+     "overview": "Season 1, episode 3 of The Paper Kingdom."
+    },
+    {
+     "id": "demo-079:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-079-bg.png",
+     "overview": "Season 2, episode 1 of The Paper Kingdom."
+    },
+    {
+     "id": "demo-079:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-079-bg.png",
+     "overview": "Season 2, episode 2 of The Paper Kingdom."
+    },
+    {
+     "id": "demo-079:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-079-bg.png",
+     "overview": "Season 2, episode 3 of The Paper Kingdom."
+    }
+   ],
+   "logo": "res/demo/img/demo-079-logo.png",
+   "quote": "\"Tender and hilarious\" - Le Matin"
+  },
+  {
+   "id": "demo-080",
+   "type": "series",
+   "name": "The Northern Harbor",
+   "genres": [
+    "Family",
+    "Fantasy"
+   ],
+   "imdbRating": "8.7",
+   "poster": "res/demo/img/demo-080.png",
+   "background": "res/demo/img/demo-080-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Northern Harbor follows a small town through one unusual season.",
+   "releaseInfo": "2012-2018",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-080:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-080-bg.png",
+     "overview": "Season 1, episode 1 of The Northern Harbor."
+    },
+    {
+     "id": "demo-080:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-080-bg.png",
+     "overview": "Season 1, episode 2 of The Northern Harbor."
+    },
+    {
+     "id": "demo-080:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-080-bg.png",
+     "overview": "Season 1, episode 3 of The Northern Harbor."
+    },
+    {
+     "id": "demo-080:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-080-bg.png",
+     "overview": "Season 2, episode 1 of The Northern Harbor."
+    },
+    {
+     "id": "demo-080:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-080-bg.png",
+     "overview": "Season 2, episode 2 of The Northern Harbor."
+    },
+    {
+     "id": "demo-080:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-080-bg.png",
+     "overview": "Season 2, episode 3 of The Northern Harbor."
+    }
+   ],
+   "badges": [
+    "New Season"
+   ]
+  },
+  {
+   "id": "demo-081",
+   "type": "series",
+   "name": "The Last Tide",
+   "genres": [
+    "Family",
+    "Mystery"
+   ],
+   "imdbRating": "8.3",
+   "poster": "res/demo/img/demo-081.png",
+   "background": "res/demo/img/demo-081-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Last Tide follows a small town through one unusual season.",
+   "releaseInfo": "2023-2025",
+   "runtime": "2 Seasons",
+   "videos": [
+    {
+     "id": "demo-081:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-081-bg.png",
+     "overview": "Season 1, episode 1 of The Last Tide."
+    },
+    {
+     "id": "demo-081:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-081-bg.png",
+     "overview": "Season 1, episode 2 of The Last Tide."
+    },
+    {
+     "id": "demo-081:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-081-bg.png",
+     "overview": "Season 1, episode 3 of The Last Tide."
+    },
+    {
+     "id": "demo-081:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-081-bg.png",
+     "overview": "Season 2, episode 1 of The Last Tide."
+    },
+    {
+     "id": "demo-081:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-081-bg.png",
+     "overview": "Season 2, episode 2 of The Last Tide."
+    },
+    {
+     "id": "demo-081:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-081-bg.png",
+     "overview": "Season 2, episode 3 of The Last Tide."
+    }
+   ],
+   "quote": "\"Quietly gripping\" - Le Matin"
+  },
+  {
+   "id": "demo-082",
+   "type": "series",
+   "name": "The Hollow Tide",
+   "genres": [
+    "Family",
+    "Sci-Fi"
+   ],
+   "imdbRating": "5.7",
+   "poster": "res/demo/img/demo-082.png",
+   "background": "res/demo/img/demo-082-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Hollow Tide follows a small town through one unusual season.",
+   "releaseInfo": "2024-2030",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-082:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-082-bg.png",
+     "overview": "Season 1, episode 1 of The Hollow Tide."
+    },
+    {
+     "id": "demo-082:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-082-bg.png",
+     "overview": "Season 1, episode 2 of The Hollow Tide."
+    },
+    {
+     "id": "demo-082:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-082-bg.png",
+     "overview": "Season 1, episode 3 of The Hollow Tide."
+    },
+    {
+     "id": "demo-082:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-082-bg.png",
+     "overview": "Season 2, episode 1 of The Hollow Tide."
+    },
+    {
+     "id": "demo-082:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-082-bg.png",
+     "overview": "Season 2, episode 2 of The Hollow Tide."
+    },
+    {
+     "id": "demo-082:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-082-bg.png",
+     "overview": "Season 2, episode 3 of The Hollow Tide."
+    }
+   ],
+   "badges": [
+    "New Season"
+   ],
+   "rank": 1
+  },
+  {
+   "id": "demo-083",
+   "type": "series",
+   "name": "The Paper Tide",
+   "genres": [
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "imdbRating": "8.9",
+   "poster": "res/demo/img/demo-083.png",
+   "background": "res/demo/img/demo-083-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Paper Tide follows a small town through one unusual season.",
+   "releaseInfo": "2024-2029",
+   "runtime": "5 Seasons",
+   "videos": [
+    {
+     "id": "demo-083:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-083-bg.png",
+     "overview": "Season 1, episode 1 of The Paper Tide."
+    },
+    {
+     "id": "demo-083:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-083-bg.png",
+     "overview": "Season 1, episode 2 of The Paper Tide."
+    },
+    {
+     "id": "demo-083:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-083-bg.png",
+     "overview": "Season 1, episode 3 of The Paper Tide."
+    },
+    {
+     "id": "demo-083:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-083-bg.png",
+     "overview": "Season 2, episode 1 of The Paper Tide."
+    },
+    {
+     "id": "demo-083:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-083-bg.png",
+     "overview": "Season 2, episode 2 of The Paper Tide."
+    },
+    {
+     "id": "demo-083:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-083-bg.png",
+     "overview": "Season 2, episode 3 of The Paper Tide."
+    }
+   ],
+   "badges": [
+    "New Season"
+   ]
+  },
+  {
+   "id": "demo-084",
+   "type": "series",
+   "name": "The Hidden Mirror",
+   "genres": [
+    "Drama",
+    "Documentary"
+   ],
+   "imdbRating": "5.8",
+   "poster": "res/demo/img/demo-084.png",
+   "background": "res/demo/img/demo-084-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Hidden Mirror follows a small town through one unusual season.",
+   "releaseInfo": "2009-2011",
+   "runtime": "2 Seasons",
+   "videos": [
+    {
+     "id": "demo-084:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-084-bg.png",
+     "overview": "Season 1, episode 1 of The Hidden Mirror."
+    },
+    {
+     "id": "demo-084:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-084-bg.png",
+     "overview": "Season 1, episode 2 of The Hidden Mirror."
+    },
+    {
+     "id": "demo-084:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-084-bg.png",
+     "overview": "Season 1, episode 3 of The Hidden Mirror."
+    },
+    {
+     "id": "demo-084:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-084-bg.png",
+     "overview": "Season 2, episode 1 of The Hidden Mirror."
+    },
+    {
+     "id": "demo-084:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-084-bg.png",
+     "overview": "Season 2, episode 2 of The Hidden Mirror."
+    },
+    {
+     "id": "demo-084:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-084-bg.png",
+     "overview": "Season 2, episode 3 of The Hidden Mirror."
+    }
+   ],
+   "logo": "res/demo/img/demo-084-logo.png",
+   "quote": "\"Tender and hilarious\" - The Courier"
+  },
+  {
+   "id": "demo-085",
+   "type": "series",
+   "name": "The Velvet Archive",
+   "genres": [
+    "Comedy",
+    "Mystery"
+   ],
+   "imdbRating": "8.6",
+   "poster": "res/demo/img/demo-085.png",
+   "background": "res/demo/img/demo-085-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Velvet Archive follows a small town through one unusual season.",
+   "releaseInfo": "2009-2015",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-085:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-085-bg.png",
+     "overview": "Season 1, episode 1 of The Velvet Archive."
+    },
+    {
+     "id": "demo-085:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-085-bg.png",
+     "overview": "Season 1, episode 2 of The Velvet Archive."
+    },
+    {
+     "id": "demo-085:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-085-bg.png",
+     "overview": "Season 1, episode 3 of The Velvet Archive."
+    },
+    {
+     "id": "demo-085:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-085-bg.png",
+     "overview": "Season 2, episode 1 of The Velvet Archive."
+    },
+    {
+     "id": "demo-085:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-085-bg.png",
+     "overview": "Season 2, episode 2 of The Velvet Archive."
+    },
+    {
+     "id": "demo-085:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-085-bg.png",
+     "overview": "Season 2, episode 3 of The Velvet Archive."
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "demo-086",
+   "type": "series",
+   "name": "The Northern Winter",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "imdbRating": "7.2",
+   "poster": "res/demo/img/demo-086.png",
+   "background": "res/demo/img/demo-086-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Northern Winter follows a small town through one unusual season.",
+   "releaseInfo": "2010-2016",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-086:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-086-bg.png",
+     "overview": "Season 1, episode 1 of The Northern Winter."
+    },
+    {
+     "id": "demo-086:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-086-bg.png",
+     "overview": "Season 1, episode 2 of The Northern Winter."
+    },
+    {
+     "id": "demo-086:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-086-bg.png",
+     "overview": "Season 1, episode 3 of The Northern Winter."
+    },
+    {
+     "id": "demo-086:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-086-bg.png",
+     "overview": "Season 2, episode 1 of The Northern Winter."
+    },
+    {
+     "id": "demo-086:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-086-bg.png",
+     "overview": "Season 2, episode 2 of The Northern Winter."
+    },
+    {
+     "id": "demo-086:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-086-bg.png",
+     "overview": "Season 2, episode 3 of The Northern Winter."
+    }
+   ]
+  },
+  {
+   "id": "demo-087",
+   "type": "series",
+   "name": "The Last Bridge",
+   "genres": [
+    "Fantasy",
+    "Comedy"
+   ],
+   "imdbRating": "7.9",
+   "poster": "res/demo/img/demo-087.png",
+   "background": "res/demo/img/demo-087-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Last Bridge follows a small town through one unusual season.",
+   "releaseInfo": "2010-2016",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-087:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-087-bg.png",
+     "overview": "Season 1, episode 1 of The Last Bridge."
+    },
+    {
+     "id": "demo-087:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-087-bg.png",
+     "overview": "Season 1, episode 2 of The Last Bridge."
+    },
+    {
+     "id": "demo-087:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-087-bg.png",
+     "overview": "Season 1, episode 3 of The Last Bridge."
+    },
+    {
+     "id": "demo-087:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-087-bg.png",
+     "overview": "Season 2, episode 1 of The Last Bridge."
+    },
+    {
+     "id": "demo-087:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-087-bg.png",
+     "overview": "Season 2, episode 2 of The Last Bridge."
+    },
+    {
+     "id": "demo-087:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-087-bg.png",
+     "overview": "Season 2, episode 3 of The Last Bridge."
+    }
+   ],
+   "badges": [
+    "New Season"
+   ],
+   "rank": 3
+  },
+  {
+   "id": "demo-088",
+   "type": "series",
+   "name": "The Distant Winter",
+   "genres": [
+    "Thriller",
+    "Comedy"
+   ],
+   "imdbRating": "8.6",
+   "poster": "res/demo/img/demo-088.png",
+   "background": "res/demo/img/demo-088-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Distant Winter follows a small town through one unusual season.",
+   "releaseInfo": "2015-2021",
+   "runtime": "6 Seasons",
+   "videos": [
+    {
+     "id": "demo-088:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-088-bg.png",
+     "overview": "Season 1, episode 1 of The Distant Winter."
+    },
+    {
+     "id": "demo-088:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-088-bg.png",
+     "overview": "Season 1, episode 2 of The Distant Winter."
+    },
+    {
+     "id": "demo-088:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-088-bg.png",
+     "overview": "Season 1, episode 3 of The Distant Winter."
+    },
+    {
+     "id": "demo-088:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-088-bg.png",
+     "overview": "Season 2, episode 1 of The Distant Winter."
+    },
+    {
+     "id": "demo-088:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-088-bg.png",
+     "overview": "Season 2, episode 2 of The Distant Winter."
+    },
+    {
+     "id": "demo-088:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-088-bg.png",
+     "overview": "Season 2, episode 3 of The Distant Winter."
+    }
+   ],
+   "logo": "res/demo/img/demo-088-logo.png",
+   "badges": [
+    "New Season"
+   ]
+  },
+  {
+   "id": "demo-089",
+   "type": "series",
+   "name": "The Velvet Winter",
+   "genres": [
+    "Romance",
+    "Mystery"
+   ],
+   "imdbRating": "5.8",
+   "poster": "res/demo/img/demo-089.png",
+   "background": "res/demo/img/demo-089-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Velvet Winter follows a small town through one unusual season.",
+   "releaseInfo": "2017-2018",
+   "runtime": "1 Season",
+   "videos": [
+    {
+     "id": "demo-089:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-089-bg.png",
+     "overview": "Season 1, episode 1 of The Velvet Winter."
+    },
+    {
+     "id": "demo-089:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-089-bg.png",
+     "overview": "Season 1, episode 2 of The Velvet Winter."
+    },
+    {
+     "id": "demo-089:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-089-bg.png",
+     "overview": "Season 1, episode 3 of The Velvet Winter."
+    },
+    {
+     "id": "demo-089:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-089-bg.png",
+     "overview": "Season 2, episode 1 of The Velvet Winter."
+    },
+    {
+     "id": "demo-089:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-089-bg.png",
+     "overview": "Season 2, episode 2 of The Velvet Winter."
+    },
+    {
+     "id": "demo-089:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-089-bg.png",
+     "overview": "Season 2, episode 3 of The Velvet Winter."
+    }
+   ],
+   "logo": "res/demo/img/demo-089-logo.png",
+   "badges": [
+    "New Season"
+   ]
+  },
+  {
+   "id": "demo-090",
+   "type": "series",
+   "name": "The Crimson Letters",
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "imdbRating": "7.7",
+   "poster": "res/demo/img/demo-090.png",
+   "background": "res/demo/img/demo-090-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Crimson Letters follows a small town through one unusual season.",
+   "releaseInfo": "2018-2021",
+   "runtime": "3 Seasons",
+   "videos": [
+    {
+     "id": "demo-090:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-090-bg.png",
+     "overview": "Season 1, episode 1 of The Crimson Letters."
+    },
+    {
+     "id": "demo-090:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-090-bg.png",
+     "overview": "Season 1, episode 2 of The Crimson Letters."
+    },
+    {
+     "id": "demo-090:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-090-bg.png",
+     "overview": "Season 1, episode 3 of The Crimson Letters."
+    },
+    {
+     "id": "demo-090:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-090-bg.png",
+     "overview": "Season 2, episode 1 of The Crimson Letters."
+    },
+    {
+     "id": "demo-090:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-090-bg.png",
+     "overview": "Season 2, episode 2 of The Crimson Letters."
+    },
+    {
+     "id": "demo-090:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-090-bg.png",
+     "overview": "Season 2, episode 3 of The Crimson Letters."
+    }
+   ],
+   "logo": "res/demo/img/demo-090-logo.png"
+  }
+ ]
+}

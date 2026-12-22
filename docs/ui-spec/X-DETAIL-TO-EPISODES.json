@@ -1,0 +1,694 @@
+{
+ "id": "X-DETAIL-TO-EPISODES",
+ "frame": 1770,
+ "components": [
+  {
+   "name": "DetailContentOff",
+   "what": "opacity",
+   "probe": "--at 400,152,30,6",
+   "instances": [
+    {
+     "frames": [
+      1745,
+      1749
+     ],
+     "trace": [
+      [
+       1745,
+       0.0
+      ],
+      [
+       1746,
+       0.0
+      ],
+      [
+       1747,
+       0.0
+      ],
+      [
+       1748,
+       1.0
+      ],
+      [
+       1749,
+       1.0
+      ]
+     ],
+     "move": 1748
+    }
+   ],
+   "delay_ms": 0,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.71,0.44,0.31,0.63)",
+   "alpha": "AlphaFunction(new Vector2(0.71f, 0.44f), new Vector2(0.31f, 0.63f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "assumed": true,
+   "assumed_like": "BannerDim"
+  },
+  {
+   "name": "BackdropOff",
+   "what": "opacity",
+   "probe": "--at 1560,300,60,40",
+   "instances": [
+    {
+     "frames": [
+      1748,
+      1752
+     ],
+     "trace": [
+      [
+       1748,
+       0.0
+      ],
+      [
+       1749,
+       0.0
+      ],
+      [
+       1750,
+       0.8982
+      ],
+      [
+       1751,
+       1.0
+      ],
+      [
+       1752,
+       1.0
+      ]
+     ],
+     "move": 1750
+    }
+   ],
+   "delay_ms": 80,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.71,0.44,0.31,0.63)",
+   "alpha": "AlphaFunction(new Vector2(0.71f, 0.44f), new Vector2(0.31f, 0.63f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "assumed": true,
+   "assumed_like": "BannerDim"
+  },
+  {
+   "name": "LogoAppear",
+   "what": "opacity",
+   "probe": "--at 400,152,30,6",
+   "instances": [
+    {
+     "frames": [
+      1755,
+      1759
+     ],
+     "trace": [
+      [
+       1755,
+       0.0
+      ],
+      [
+       1756,
+       0.0
+      ],
+      [
+       1757,
+       1.0
+      ],
+      [
+       1758,
+       1.0
+      ],
+      [
+       1759,
+       1.0
+      ]
+     ],
+     "move": 1757
+    }
+   ],
+   "delay_ms": 360,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.71,0.44,0.31,0.63)",
+   "alpha": "AlphaFunction(new Vector2(0.71f, 0.44f), new Vector2(0.31f, 0.63f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "assumed": true,
+   "assumed_like": "BannerDim"
+  },
+  {
+   "name": "PanelAppear",
+   "what": "opacity",
+   "probe": "--at 300,378,20,3",
+   "instances": [
+    {
+     "frames": [
+      1761,
+      1765
+     ],
+     "trace": [
+      [
+       1761,
+       0.0
+      ],
+      [
+       1762,
+       0.0
+      ],
+      [
+       1763,
+       1.0
+      ],
+      [
+       1764,
+       1.0
+      ],
+      [
+       1765,
+       1.0
+      ]
+     ],
+     "move": 1763
+    }
+   ],
+   "delay_ms": 600,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.71,0.44,0.31,0.63)",
+   "alpha": "AlphaFunction(new Vector2(0.71f, 0.44f), new Vector2(0.31f, 0.63f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "note": "selector column + thumbnail/banner appear in the same frame",
+   "assumed": true,
+   "assumed_like": "BannerDim"
+  },
+  {
+   "name": "BannerDim",
+   "what": "opacity",
+   "probe": "--at 1800,60,40,8",
+   "instances": [
+    {
+     "frames": [
+      1763,
+      1783
+     ],
+     "trace": [
+      [
+       1763,
+       0.0
+      ],
+      [
+       1764,
+       0.0056
+      ],
+      [
+       1765,
+       0.0228
+      ],
+      [
+       1766,
+       0.063
+      ],
+      [
+       1767,
+       0.1014
+      ],
+      [
+       1768,
+       0.185
+      ],
+      [
+       1769,
+       0.2495
+      ],
+      [
+       1770,
+       0.3256
+      ],
+      [
+       1771,
+       0.3256
+      ],
+      [
+       1772,
+       0.5758
+      ],
+      [
+       1773,
+       0.7019
+      ],
+      [
+       1774,
+       0.7726
+      ],
+      [
+       1775,
+       0.8313
+      ],
+      [
+       1776,
+       0.9039
+      ],
+      [
+       1777,
+       0.9417
+      ],
+      [
+       1778,
+       0.9815
+      ],
+      [
+       1779,
+       0.9957
+      ],
+      [
+       1780,
+       1.0
+      ],
+      [
+       1781,
+       1.0
+      ],
+      [
+       1782,
+       1.0
+      ],
+      [
+       1783,
+       1.0
+      ]
+     ],
+     "t0": 1764.64,
+     "move": 1764
+    }
+   ],
+   "delay_ms": 686,
+   "duration_ms": 551,
+   "curve": "cubic-bezier(0.71,0.44,0.31,0.63)",
+   "alpha": "AlphaFunction(new Vector2(0.71f, 0.44f), new Vector2(0.31f, 0.63f))",
+   "fit": {
+    "rms": 0.006,
+    "max": 0.0159,
+    "units": "rgb",
+    "rms_native": 1.74,
+    "max_native": 4.59,
+    "n": 20
+   },
+   "refs": {
+    "linear": 0.0275,
+    "ease": 0.0307,
+    "ease-out": 0.0271,
+    "ease-in-out": 0.0116
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 273,
+    "90": 462,
+    "98": 534
+   },
+   "fit_args": "--nodup (see README)"
+  },
+  {
+   "name": "ListRowsAppear",
+   "what": "opacity",
+   "probe": "--at 700,800,60,20",
+   "instances": [
+    {
+     "frames": [
+      1770,
+      1774
+     ],
+     "trace": [
+      [
+       1770,
+       0.0
+      ],
+      [
+       1771,
+       0.0
+      ],
+      [
+       1772,
+       1.0756
+      ],
+      [
+       1773,
+       0.9898
+      ],
+      [
+       1774,
+       1.0
+      ]
+     ],
+     "move": 1772
+    }
+   ],
+   "delay_ms": 960,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.71,0.44,0.31,0.63)",
+   "alpha": "AlphaFunction(new Vector2(0.71f, 0.44f), new Vector2(0.31f, 0.63f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "assumed": true,
+   "assumed_like": "BannerDim"
+  },
+  {
+   "name": "TextReflow",
+   "what": "edge",
+   "probe": "video_frames.py trace 1771-1777 --vshift 1260,190,420,100,100 --ref-last",
+   "instances": [
+    {
+     "frames": [
+      1771,
+      1777
+     ],
+     "trace": [
+      [
+       1771,
+       210.0146
+      ],
+      [
+       1772,
+       209.9825
+      ],
+      [
+       1773,
+       209.9934
+      ],
+      [
+       1774,
+       188.9946
+      ],
+      [
+       1775,
+       189.0043
+      ],
+      [
+       1776,
+       188.9996
+      ],
+      [
+       1777,
+       188.9925
+      ]
+     ],
+     "move": 1774
+    }
+   ],
+   "delay_ms": 1040,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.71,0.44,0.31,0.63)",
+   "alpha": "AlphaFunction(new Vector2(0.71f, 0.44f), new Vector2(0.31f, 0.63f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "note": "episode-1 text block steps up 21 units (210 -> 189); not a slide",
+   "assumed": true,
+   "assumed_like": "BannerDim"
+  },
+  {
+   "name": "BackSplashOff",
+   "what": "opacity",
+   "probe": "--at 950,540,20,40",
+   "instances": [
+    {
+     "frames": [
+      1903,
+      1906
+     ],
+     "trace": [
+      [
+       1903,
+       0.0
+      ],
+      [
+       1904,
+       -0.0015
+      ],
+      [
+       1905,
+       1.0069
+      ],
+      [
+       1906,
+       1.0
+      ]
+     ],
+     "move": 1905
+    }
+   ],
+   "delay_ms": 0,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.27,0.50,0.00,0.66)",
+   "alpha": "AlphaFunction(new Vector2(0.27f, 0.50f), new Vector2(0.00f, 0.66f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "note": "large red N splash + detail logo vanish",
+   "assumed": true,
+   "assumed_like": "BackDetailFadeOut"
+  },
+  {
+   "name": "BackDetailFadeOut",
+   "what": "opacity",
+   "probe": "--at 400,680,25,2",
+   "instances": [
+    {
+     "frames": [
+      1904,
+      1921
+     ],
+     "trace": [
+      [
+       1904,
+       0.0
+      ],
+      [
+       1905,
+       0.0527
+      ],
+      [
+       1906,
+       0.2481
+      ],
+      [
+       1907,
+       0.5201
+      ],
+      [
+       1908,
+       0.5201
+      ],
+      [
+       1909,
+       0.6744
+      ],
+      [
+       1910,
+       0.772
+      ],
+      [
+       1911,
+       0.8172
+      ],
+      [
+       1912,
+       0.8747
+      ],
+      [
+       1913,
+       0.8905
+      ],
+      [
+       1914,
+       0.9029
+      ],
+      [
+       1915,
+       0.9295
+      ],
+      [
+       1916,
+       1.0021
+      ],
+      [
+       1917,
+       1.0
+      ],
+      [
+       1918,
+       1.0
+      ],
+      [
+       1919,
+       1.0
+      ],
+      [
+       1920,
+       1.0
+      ],
+      [
+       1921,
+       1.0
+      ]
+     ],
+     "t0": 1904.707,
+     "move": 1905
+    }
+   ],
+   "delay_ms": 8,
+   "duration_ms": 476,
+   "curve": "cubic-bezier(0.27,0.50,0.00,0.66)",
+   "alpha": "AlphaFunction(new Vector2(0.27f, 0.50f), new Vector2(0.00f, 0.66f))",
+   "fit": {
+    "rms": 0.0142,
+    "max": 0.0318,
+    "units": "rgb",
+    "rms_native": 5.21,
+    "max_native": 11.67,
+    "n": 17
+   },
+   "refs": {
+    "linear": 0.0642,
+    "ease": 0.0369,
+    "ease-out": 0.0487,
+    "ease-in-out": 0.0616
+   },
+   "short": null,
+   "reach_ms": {
+    "50": 92,
+    "90": 350,
+    "98": 448
+   },
+   "fit_args": "--nodup (see README)"
+  },
+  {
+   "name": "BackHomeSnap",
+   "what": "opacity",
+   "probe": "--at 500,450,40",
+   "instances": [
+    {
+     "frames": [
+      1920,
+      1923
+     ],
+     "trace": [
+      [
+       1920,
+       0.0
+      ],
+      [
+       1921,
+       0.0
+      ],
+      [
+       1922,
+       1.0
+      ],
+      [
+       1923,
+       1.0
+      ]
+     ],
+     "move": 1922
+    }
+   ],
+   "delay_ms": 680,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.27,0.50,0.00,0.66)",
+   "alpha": "AlphaFunction(new Vector2(0.27f, 0.50f), new Vector2(0.00f, 0.66f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "note": "Home rows from dim (~25 %) to full brightness in one frame",
+   "assumed": true,
+   "assumed_like": "BackDetailFadeOut"
+  },
+  {
+   "name": "BackTopBarAppear",
+   "what": "opacity",
+   "probe": "--at 1160,70,20,4",
+   "instances": [
+    {
+     "frames": [
+      1922,
+      1926
+     ],
+     "trace": [
+      [
+       1922,
+       0.0
+      ],
+      [
+       1923,
+       0.0
+      ],
+      [
+       1924,
+       1.0
+      ],
+      [
+       1925,
+       1.0
+      ],
+      [
+       1926,
+       1.0
+      ]
+     ],
+     "move": 1924
+    }
+   ],
+   "delay_ms": 760,
+   "duration_ms": 40,
+   "curve": "cubic-bezier(0.27,0.50,0.00,0.66)",
+   "alpha": "AlphaFunction(new Vector2(0.27f, 0.50f), new Vector2(0.00f, 0.66f))",
+   "fit": null,
+   "refs": null,
+   "reach_ms": null,
+   "short": "<3 frames, duration <= 40 ms",
+   "assumed": true,
+   "assumed_like": "BackDetailFadeOut"
+  }
+ ],
+ "durations": {
+  "BannerDim": 551,
+  "BackDetailFadeOut": 476
+ },
+ "values": {
+  "BannerDimMs": 551,
+  "BackDetailFadeOutMs": 476,
+  "DetailContentOffDelayMs": 0,
+  "BackdropOffDelayMs": 80,
+  "LogoAppearDelayMs": 360,
+  "PanelAppearDelayMs": 600,
+  "BannerDimDelayMs": 686,
+  "ListRowsAppearDelayMs": 960,
+  "TextReflowDelayMs": 1040,
+  "BackSplashOffDelayMs": 0,
+  "BackDetailFadeOutDelayMs": 8,
+  "BackHomeSnapDelayMs": 680,
+  "BackTopBarAppearDelayMs": 760
+ },
+ "curves": {
+  "BannerDim": "cubic-bezier(0.71,0.44,0.31,0.63)",
+  "BackDetailFadeOut": "cubic-bezier(0.27,0.50,0.00,0.66)"
+ },
+ "static": {
+  "note": "no slide: the Episodes & More page pops in step by step (data loading, 'undefined' labels f1763-1764 become 'Trailers & More' on f1765); right panel x never moves (thumb left edge 260 tile px on f1763-1766); logo+meta left column stays"
+ },
+ "moves": {
+  "forward": 1747,
+  "back": 1904
+ }
+}

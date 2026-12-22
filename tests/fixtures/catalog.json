@@ -1,0 +1,4 @@
+{"metas":[
+ {"id":"m1","type":"movie","name":"Alpha Film","poster":"http://x/p.jpg","genres":["Drama","Comedy"],"imdbRating":"7.5","releaseInfo":"2020","description":"d","unknownField":{"a":1}},
+ {"id":"m2","type":"movie","poster":"http://x/q.jpg"},
+ {"id":"m3","type":"series","name":"Beta Show","imdbRating":8.1,"runtime":"2 Seasons","background":"b","logo":"l"}]}

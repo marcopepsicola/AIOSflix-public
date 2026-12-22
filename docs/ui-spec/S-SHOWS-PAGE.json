@@ -1,0 +1,288 @@
+{
+ "id": "S-SHOWS-PAGE",
+ "frame": 2137,
+ "group": [
+  "detail"
+ ],
+ "overlays": [
+  {
+   "frame": 2037,
+   "boxes": [
+    "ShowsSkelCard1",
+    "ShowsSkelCard2",
+    "ShowsSkelCard3",
+    "ShowsSkelCard4",
+    "ShowsSkelCard5",
+    "ShowsSkelCard6",
+    "ShowsTabPillFocus"
+   ]
+  },
+  {
+   "frame": 2060,
+   "boxes": [
+    "ShowsSkelCard1",
+    "ShowsSkelCard2",
+    "ShowsSkelCard3",
+    "ShowsSkelCard4",
+    "ShowsSkelCard5",
+    "ShowsSkelCard6",
+    "ShowsTabPillFocus"
+   ]
+  },
+  {
+   "frame": 2100,
+   "boxes": [
+    "ShowsTabPillFocus",
+    "ShowsFrame",
+    "ShowsTagA",
+    "ShowsLogoA",
+    "ShowsMetaA",
+    "ShowsQuote",
+    "ShowsBbRowTitle",
+    "ShowsPeekCard1"
+   ]
+  },
+  {
+   "frame": 2112,
+   "boxes": [
+    "ShowsTabPillFocus",
+    "ShowsFrame",
+    "ShowsTagA",
+    "ShowsLogoA",
+    "ShowsMetaA",
+    "ShowsQuote",
+    "ShowsBbRowTitle",
+    "ShowsPeekCard1"
+   ]
+  },
+  {
+   "frame": 2125,
+   "boxes": [
+    "ShowsTabPillRest",
+    "ShowsFrame",
+    "ShowsTagB",
+    "ShowsLogoB",
+    "ShowsMetaB",
+    "ShowsSynopsisB",
+    "ShowsPlayB",
+    "ShowsMoreB",
+    "ShowsQuote",
+    "ShowsBbRowTitle",
+    "ShowsPeekCard1"
+   ]
+  },
+  {
+   "frame": 2140,
+   "boxes": [
+    "ShowsTabPillRest",
+    "ShowsFrame",
+    "ShowsTagB",
+    "ShowsLogoB",
+    "ShowsMetaB",
+    "ShowsSynopsisB",
+    "ShowsPlayB",
+    "ShowsMoreB",
+    "ShowsQuote",
+    "ShowsBbRowTitle",
+    "ShowsPeekCard1"
+   ]
+  },
+  {
+   "frame": 2162,
+   "boxes": [
+    "ShowsTabPillRest",
+    "ShowsRowTitle",
+    "ShowsCard",
+    "ShowsMeta",
+    "ShowsSynopsis",
+    "ShowsPeekTitle"
+   ]
+  },
+  {
+   "frame": 2187,
+   "boxes": [
+    "ShowsTabPillRest",
+    "ShowsRowTitle",
+    "ShowsCard",
+    "ShowsMeta",
+    "ShowsSynopsis",
+    "ShowsPeekTitle"
+   ]
+  }
+ ],
+ "boxes": {
+  "ShowsSkelCard1": [
+   69,
+   1001,
+   311,
+   79
+  ],
+  "ShowsSkelCard2": [
+   398,
+   1001,
+   311,
+   79
+  ],
+  "ShowsSkelCard3": [
+   727,
+   1001,
+   311,
+   79
+  ],
+  "ShowsSkelCard4": [
+   1055,
+   1001,
+   311,
+   79
+  ],
+  "ShowsSkelCard5": [
+   1383,
+   1001,
+   311,
+   79
+  ],
+  "ShowsSkelCard6": [
+   1712,
+   1001,
+   208,
+   79
+  ],
+  "ShowsTabPillFocus": [
+   705,
+   33,
+   170,
+   75
+  ],
+  "ShowsTabPillRest": [
+   747,
+   36,
+   141,
+   63
+  ],
+  "ShowsFrame": [
+   67,
+   141,
+   1793,
+   771
+  ],
+  "ShowsTagA": [
+   102,
+   582,
+   147,
+   36
+  ],
+  "ShowsLogoA": [
+   102,
+   627,
+   567,
+   162
+  ],
+  "ShowsMetaA": [
+   102,
+   828,
+   459,
+   24
+  ],
+  "ShowsTagB": [
+   102,
+   330,
+   147,
+   36
+  ],
+  "ShowsLogoB": [
+   102,
+   378,
+   558,
+   162
+  ],
+  "ShowsMetaB": [
+   102,
+   582,
+   459,
+   21
+  ],
+  "ShowsSynopsisB": [
+   102,
+   636,
+   771,
+   105
+  ],
+  "ShowsPlayB": [
+   98,
+   792,
+   200,
+   84
+  ],
+  "ShowsMoreB": [
+   313,
+   792,
+   225,
+   84
+  ],
+  "ShowsQuote": [
+   1320,
+   819,
+   501,
+   57
+  ],
+  "ShowsBbRowTitle": [
+   75,
+   951,
+   636,
+   30
+  ],
+  "ShowsPeekCard1": [
+   69,
+   1001,
+   310,
+   79
+  ],
+  "ShowsRowTitle": [
+   72,
+   153,
+   642,
+   30
+  ],
+  "ShowsCard": [
+   64,
+   198,
+   908,
+   512
+  ],
+  "ShowsMeta": [
+   72,
+   732,
+   459,
+   24
+  ],
+  "ShowsSynopsis": [
+   72,
+   777,
+   984,
+   102
+  ],
+  "ShowsPeekTitle": [
+   75,
+   948,
+   306,
+   30
+  ]
+ },
+ "colours": {
+  "ShowsBg": "#060606",
+  "ShowsSkelFill": "#151515",
+  "ShowsPillRest": "#2C2C2C",
+  "ShowsPillFocus": "#FFFFFF",
+  "ShowsQuoteBackingEdge": "#2C2D1F",
+  "ShowsAmbientTop": "#29404B"
+ },
+ "values": {
+  "ShowsSkelCardW": 311,
+  "ShowsSkelPitch": 329,
+  "ShowsSkelGap": 18,
+  "ShowsSkelTop": 1001,
+  "ShowsSkelRadius": 9,
+  "ShowsBillboardShiftAB": 249,
+  "ShowsQuoteRadius": 8
+ }
+}

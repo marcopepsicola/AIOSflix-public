@@ -1,0 +1,11 @@
+{
+  "Items": [
+    {
+      "Id": "b2000000000000000000000000000002", "Name": "Episode Four", "Type": "Episode",
+      "SeriesName": "Other Show", "ParentIndexNumber": 2, "IndexNumber": 4,
+      "SeriesProviderIds": { "Imdb": "tt0000789" }, "RunTimeTicks": 30000000000,
+      "UserData": { "PlaybackPositionTicks": 0 }
+    }
+  ],
+  "TotalRecordCount": 1
+}

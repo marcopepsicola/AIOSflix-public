@@ -1,0 +1,9 @@
+{"meta":{"id":"tt-syn-1","type":"series","name":"Synthetic Show","poster":"https://img.example.test/p.jpg","genres":["Drama"],"extraUnknown":{"a":1},
+"videos":[
+{"id":"tt-syn-1:2:1","season":2,"episode":1,"title":"Two One"},
+{"id":"tt-syn-1:1:2","season":1,"episode":2,"title":"One Two","released":"2021-01-02T00:00:00.000Z","thumbnail":"https://img.example.test/t.jpg","overview":"Second."},
+{"id":"tt-syn-1:0:1","season":0,"episode":1,"title":"Special"},
+{"id":"tt-syn-1:1:1","season":1,"episode":1},
+{"id":"tt-syn-1:x"},
+{"title":"no id, dropped"}
+]}}

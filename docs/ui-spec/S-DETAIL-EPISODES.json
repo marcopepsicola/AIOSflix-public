@@ -1,0 +1,275 @@
+{
+ "id": "S-DETAIL-EPISODES",
+ "frame": 1850,
+ "group": [
+  "detail"
+ ],
+ "overlays": [
+  {
+   "frame": 1810,
+   "boxes": [
+    "EpsSeriesTag",
+    "EpsTitleArt",
+    "EpsMeta",
+    "EpsRating",
+    "EpsSeasonRow",
+    "EpsSeasonLabel",
+    "EpsSeasonCount",
+    "EpsTrailersLabel",
+    "EpsTrailersCount",
+    "EpsThumb1",
+    "EpsFocusRing",
+    "EpsLabel1",
+    "EpsTitle1",
+    "EpsSyn1",
+    "EpsRun1",
+    "EpsThumb2",
+    "EpsLabel2",
+    "EpsTitle2",
+    "EpsSyn2",
+    "EpsRun2",
+    "EpsThumb3",
+    "EpsLabel3",
+    "EpsTitle3",
+    "EpsSyn3",
+    "EpsRun3",
+    "EpsThumb4",
+    "EpsTitle4"
+   ]
+  },
+  {
+   "frame": 1850,
+   "boxes": [
+    "EpsSeriesTag",
+    "EpsTitleArt",
+    "EpsMeta",
+    "EpsRating",
+    "EpsSeasonRow",
+    "EpsSeasonLabel",
+    "EpsSeasonCount",
+    "EpsTrailersLabel",
+    "EpsTrailersCount",
+    "EpsThumb1",
+    "EpsFocusRing",
+    "EpsLabel1",
+    "EpsTitle1",
+    "EpsSyn1",
+    "EpsRun1",
+    "EpsThumb2",
+    "EpsLabel2",
+    "EpsTitle2",
+    "EpsSyn2",
+    "EpsRun2",
+    "EpsThumb3",
+    "EpsLabel3",
+    "EpsTitle3",
+    "EpsSyn3",
+    "EpsRun3",
+    "EpsThumb4",
+    "EpsTitle4"
+   ]
+  }
+ ],
+ "boxes": {
+  "EpsSeriesTag": [
+   66,
+   96,
+   108,
+   27
+  ],
+  "EpsTitleArt": [
+   72,
+   126,
+   393,
+   78
+  ],
+  "EpsMeta": [
+   72,
+   234,
+   219,
+   24
+  ],
+  "EpsRating": [
+   312,
+   228,
+   48,
+   30
+  ],
+  "EpsSeasonRow": [
+   68,
+   346,
+   546,
+   63
+  ],
+  "EpsSeasonLabel": [
+   102,
+   369,
+   102,
+   21
+  ],
+  "EpsSeasonCount": [
+   462,
+   369,
+   120,
+   21
+  ],
+  "EpsTrailersLabel": [
+   105,
+   438,
+   204,
+   21
+  ],
+  "EpsTrailersCount": [
+   510,
+   441,
+   72,
+   15
+  ],
+  "EpsThumb1": [
+   780,
+   143,
+   450,
+   252
+  ],
+  "EpsFocusRing": [
+   775,
+   138,
+   460,
+   261
+  ],
+  "EpsLabel1": [
+   804,
+   354,
+   111,
+   21
+  ],
+  "EpsTitle1": [
+   1272,
+   186,
+   144,
+   21
+  ],
+  "EpsSyn1": [
+   1269,
+   231,
+   558,
+   87
+  ],
+  "EpsRun1": [
+   1269,
+   336,
+   63,
+   21
+  ],
+  "EpsThumb2": [
+   780,
+   425,
+   450,
+   252
+  ],
+  "EpsLabel2": [
+   804,
+   636,
+   120,
+   24
+  ],
+  "EpsTitle2": [
+   1272,
+   468,
+   261,
+   21
+  ],
+  "EpsSyn2": [
+   1269,
+   513,
+   558,
+   87
+  ],
+  "EpsRun2": [
+   1269,
+   618,
+   63,
+   21
+  ],
+  "EpsThumb3": [
+   780,
+   707,
+   450,
+   252
+  ],
+  "EpsLabel3": [
+   804,
+   918,
+   120,
+   21
+  ],
+  "EpsTitle3": [
+   1272,
+   750,
+   264,
+   21
+  ],
+  "EpsSyn3": [
+   1269,
+   795,
+   585,
+   84
+  ],
+  "EpsRun3": [
+   1269,
+   900,
+   63,
+   21
+  ],
+  "EpsThumb4": [
+   780,
+   989,
+   450,
+   91
+  ],
+  "EpsTitle4": [
+   1269,
+   1032,
+   129,
+   21
+  ]
+ },
+ "colours": {
+  "EpsBg": "#060606",
+  "EpsSeasonFill": "#444444",
+  "EpsSeasonText": "#C2C2C2",
+  "EpsSeasonCount": "#B2B2B2",
+  "EpsTrailersText": "#C4C4C4",
+  "EpsTrailersCount": "#8F8F8F",
+  "EpsRatingFill": "#4A4A4A",
+  "EpsRatingText": "#C0C0C0",
+  "EpsRing": "#FFFFFF",
+  "EpsTitleText": "#FFFFFF",
+  "EpsSynText": "#A9ABAB",
+  "EpsRunText": "#6F6F6C",
+  "EpsMetaText": "#9E9E9E"
+ },
+ "values": {
+  "EpsListX": 780,
+  "EpsThumbW": 450,
+  "EpsThumbH": 252,
+  "EpsPitch": 282,
+  "EpsRingThick": 5,
+  "EpsThumbRadius": 12,
+  "EpsTextX": 1269,
+  "EpsTitleSize": 29,
+  "EpsTitleWeight": 700,
+  "EpsSynSize": 25,
+  "EpsSynLine": 33,
+  "EpsRunSize": 25,
+  "EpsLabelSize": 29,
+  "EpsLabelWeight": 500,
+  "EpsSeasonX": 68,
+  "EpsSeasonW": 546,
+  "EpsSeasonH": 63,
+  "EpsSeasonRadius": 6,
+  "EpsSeasonLabelSize": 29,
+  "EpsMetaSize": 24,
+  "EpsLeftX": 72
+ }
+}

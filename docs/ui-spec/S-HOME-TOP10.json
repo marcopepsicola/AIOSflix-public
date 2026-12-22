@@ -1,0 +1,197 @@
+{
+ "id": "S-HOME-TOP10",
+ "frame": 900,
+ "group": [
+  "home-rows"
+ ],
+ "overlays": [
+  {
+   "frame": 900,
+   "boxes": [
+    "RowTitle",
+    "CardR1",
+    "Num1",
+    "Num2R",
+    "Num3R",
+    "PosterR2",
+    "PosterR3",
+    "MetaR1",
+    "SynopsisR1"
+   ]
+  },
+  {
+   "frame": 2400,
+   "boxes": [
+    "RowTitle",
+    "CardR1",
+    "Num1",
+    "Num2R",
+    "Num3R",
+    "PosterR2",
+    "PosterR3",
+    "MetaR1",
+    "SynopsisR1"
+   ]
+  },
+  {
+   "frame": 1000,
+   "boxes": [
+    "RowTitle",
+    "CardRn",
+    "Num2L",
+    "PosterNext",
+    "PosterNext2"
+   ]
+  },
+  {
+   "frame": 1050,
+   "boxes": [
+    "RowTitle",
+    "CardRn",
+    "Num2L",
+    "PosterNext",
+    "PosterNext2"
+   ]
+  },
+  {
+   "frame": 1100,
+   "boxes": [
+    "RowTitle",
+    "CardRn",
+    "Num3L",
+    "Num4R",
+    "PosterNext",
+    "PosterNext2"
+   ]
+  },
+  {
+   "frame": 1140,
+   "boxes": [
+    "RowTitle",
+    "CardRn",
+    "Num3L",
+    "Num4R",
+    "PosterNext",
+    "PosterNext2"
+   ]
+  }
+ ],
+ "boxes": {
+  "RowTitle": [
+   72,
+   153,
+   519,
+   30
+  ],
+  "CardR1": [
+   192,
+   198,
+   907,
+   512
+  ],
+  "CardRn": [
+   194,
+   198,
+   908,
+   512
+  ],
+  "Num1": [
+   114,
+   210,
+   78,
+   219
+  ],
+  "Num2R": [
+   1128,
+   204,
+   117,
+   222
+  ],
+  "Num3R": [
+   1587,
+   204,
+   108,
+   219
+  ],
+  "Num2L": [
+   81,
+   204,
+   113,
+   222
+  ],
+  "Num3L": [
+   81,
+   204,
+   113,
+   219
+  ],
+  "Num4R": [
+   1125,
+   204,
+   120,
+   222
+  ],
+  "PosterR2": [
+   1244,
+   200,
+   311,
+   505
+  ],
+  "PosterR3": [
+   1704,
+   200,
+   216,
+   505
+  ],
+  "PosterNext": [
+   1248,
+   200,
+   311,
+   505
+  ],
+  "PosterNext2": [
+   1708,
+   200,
+   212,
+   505
+  ],
+  "MetaR1": [
+   198,
+   732,
+   462,
+   24
+  ],
+  "SynopsisR1": [
+   198,
+   774,
+   984,
+   105
+  ]
+ },
+ "colours": {
+  "PageBg": "#060606",
+  "NumeralOutline": "#7D7D7D",
+  "NumeralOutlineFar": "#515151",
+  "NumeralFill": "#060606",
+  "RowTitle": "#FFFFFF"
+ },
+ "values": {
+  "NumeralSize": 300,
+  "NumeralDigitH": 219,
+  "NumeralTop": 204,
+  "NumeralOutline": 4,
+  "NumeralWeight": 700,
+  "NumeralLeftOfPoster": 117,
+  "NumeralZone": 149,
+  "NumeralGapAfterCard": 30,
+  "NumeralVisible2": 117,
+  "NumeralVisible3": 108,
+  "NumeralHiddenUnderPoster": 40,
+  "CardRankShiftX": 128,
+  "PosterW": 311,
+  "PosterH": 505,
+  "PosterPitch": 460,
+  "RowTitleSize": 32,
+  "TextInsetInCard": 7
+ }
+}

@@ -1,0 +1,4 @@
+{"success":true,"data":{"profiles":[
+ {"id":"p1","uuid":"u-1","label":"Alpha","alias":null,"needsRelink":false,"lastOpenedAt":1700000000000,"createdAt":1,"updatedAt":2,"future":"x"},
+ {"id":"p2","uuid":"u-2","label":"Beta","alias":"beta","needsRelink":true,"createdAt":3,"updatedAt":4},
+ {"label":"broken, no id"}],"limit":50}}

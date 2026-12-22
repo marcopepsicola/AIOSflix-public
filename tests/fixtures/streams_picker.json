@@ -1,0 +1,7 @@
+{"streams":[
+{"name":"[TB] 1080p","description":"Movie.1080p.DTS-HD 4.2 GB","url":"https://cdn.example.test/dts.mkv","behaviorHints":{"filename":"Movie.1080p.DTS.mkv"}},
+{"name":"[RD] 4K","description":"Movie 2160p 12.5 GB","url":"https://cdn.example.test/hdr.mkv","behaviorHints":{"proxyHeaders":{"request":{"Referer":"https://x.example.test/"}}}},
+{"name":"[RD] 720p","description":"Movie 720p 1.1 GB","url":"https://cdn.example.test/a.mkv","behaviorHints":{"proxyHeaders":{"request":{"User-Agent":"ua","cookie":"c=1"}}}},
+{"name":"Plain","description":"no info","url":"https://cdn.example.test/b.mkv","behaviorHints":{"videoSize":734003200}},
+{"name":"Torrent","infoHash":"0123456789abcdef0123456789abcdef01234567"}
+]}

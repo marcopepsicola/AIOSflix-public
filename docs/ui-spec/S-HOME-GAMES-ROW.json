@@ -1,0 +1,92 @@
+{
+ "id": "S-HOME-GAMES-ROW",
+ "frame": 1600,
+ "group": [
+  "home-rows"
+ ],
+ "overlays": [
+  {
+   "frame": 1600,
+   "boxes": [
+    "GamesTitle",
+    "BetaTag",
+    "BetaText",
+    "GamesPeek1",
+    "GamesPeek2"
+   ]
+  },
+  {
+   "frame": 1606,
+   "boxes": [
+    "GamesTitle",
+    "BetaTag",
+    "BetaText",
+    "GamesPeek1",
+    "GamesPeek2"
+   ]
+  },
+  {
+   "frame": 1620,
+   "boxes": [
+    "GamesTitle",
+    "BetaTag",
+    "BetaText",
+    "GamesPeek1",
+    "GamesPeek2"
+   ]
+  }
+ ],
+ "boxes": {
+  "GamesTitle": [
+   72,
+   948,
+   105,
+   24
+  ],
+  "BetaTag": [
+   194,
+   938,
+   86,
+   40
+  ],
+  "BetaText": [
+   213,
+   951,
+   49,
+   15
+  ],
+  "GamesPeek1": [
+   67,
+   998,
+   312,
+   82
+  ],
+  "GamesPeek2": [
+   396,
+   998,
+   311,
+   82
+  ]
+ },
+ "colours": {
+  "GamesTitle": "#808080",
+  "BetaBorder": "#5A2834",
+  "BetaBorderShown": "#2D141A",
+  "BetaText": "#9E9E9E",
+  "BetaTextShown": "#4F5151",
+  "BetaFill": "#060606"
+ },
+ "values": {
+  "GamesTitleSize": 32,
+  "GamesTitleWeight": 700,
+  "BetaH": 40,
+  "BetaW": 86,
+  "BetaRadius": 6,
+  "BetaBorderW": 3,
+  "BetaTextSize": 18,
+  "BetaTextWeight": 700,
+  "BetaGapAfterTitle": 17,
+  "BetaPadX": 19,
+  "PeekRowDimX100": 50
+ }
+}

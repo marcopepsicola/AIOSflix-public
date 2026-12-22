@@ -1,0 +1,18 @@
+{
+  "Items": [
+    {
+      "Id": "a14100000000000001c8000000010000", "Name": "Synthetic Movie", "Type": "Movie",
+      "ProviderIds": { "Imdb": "tt0000456" }, "RunTimeTicks": 72000000000,
+      "UserData": { "PlaybackPositionTicks": 18000000000, "Played": false }
+    },
+    {
+      "Id": "a1410200000000007b00010002000000", "Name": "Episode Two", "Type": "Episode",
+      "SeriesName": "Synthetic Show", "ParentIndexNumber": 1, "IndexNumber": 2,
+      "ProviderIds": { "Imdb": "tt0000123" }, "SeriesProviderIds": { "Imdb": "tt0000123" },
+      "RunTimeTicks": 27000000000, "UserData": { "PlaybackPositionTicks": 9000000000 }
+    },
+    { "Id": "b2000000000000000000000000000001", "Name": "No Imdb", "Type": "Movie", "ProviderIds": {} }
+  ],
+  "TotalRecordCount": 3,
+  "StartIndex": 0
+}

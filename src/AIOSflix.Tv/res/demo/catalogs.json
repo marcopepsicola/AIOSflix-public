@@ -1,0 +1,82 @@
+[
+ {
+  "type": "movie",
+  "id": "demo-trending",
+  "name": "Trending Now",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "series",
+  "id": "demo-new",
+  "name": "New Releases",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "movie",
+  "id": "demo-drama",
+  "name": "Quiet Dramas",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "series",
+  "id": "demo-scifi",
+  "name": "Strange Futures",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "movie",
+  "id": "demo-comedy",
+  "name": "Light Laughs",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "series",
+  "id": "demo-docs",
+  "name": "True Stories",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "channel",
+  "id": "demo-channels",
+  "name": "Live Channels",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ },
+ {
+  "type": "series",
+  "id": "demo-top10",
+  "name": "Top 10 TV Shows Today",
+  "extra": [
+   {
+    "name": "skip"
+   }
+  ]
+ }
+]

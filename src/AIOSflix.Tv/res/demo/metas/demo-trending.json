@@ -1,0 +1,278 @@
+{
+ "metas": [
+  {
+   "id": "demo-001",
+   "type": "movie",
+   "name": "The Golden Lantern",
+   "genres": [
+    "Mystery",
+    "Drama"
+   ],
+   "imdbRating": "5.8",
+   "poster": "res/demo/img/demo-001.png",
+   "background": "res/demo/img/demo-001-bg.png",
+   "posterShape": "poster",
+   "description": "An original mystery tale: The Golden Lantern follows a small town through one unusual season.",
+   "releaseInfo": "2015",
+   "runtime": "92 min",
+   "logo": "res/demo/img/demo-001-logo.png",
+   "badges": [
+    "Recently Added"
+   ]
+  },
+  {
+   "id": "demo-002",
+   "type": "movie",
+   "name": "The Golden Kingdom",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "imdbRating": "6.3",
+   "poster": "res/demo/img/demo-002.png",
+   "background": "res/demo/img/demo-002-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Golden Kingdom follows a small town through one unusual season.",
+   "releaseInfo": "2000",
+   "runtime": "135 min",
+   "badges": [
+    "Recently Added"
+   ],
+   "quote": "\"Wonderfully strange\" - The Courier"
+  },
+  {
+   "id": "demo-003",
+   "type": "movie",
+   "name": "The Paper Harbor",
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "imdbRating": "7.5",
+   "poster": "res/demo/img/demo-003.png",
+   "background": "res/demo/img/demo-003-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Paper Harbor follows a small town through one unusual season.",
+   "releaseInfo": "1999",
+   "runtime": "152 min"
+  },
+  {
+   "id": "demo-004",
+   "type": "movie",
+   "name": "The Silent Signal",
+   "genres": [
+    "Family",
+    "Drama"
+   ],
+   "imdbRating": "7.6",
+   "poster": "res/demo/img/demo-004.png",
+   "background": "res/demo/img/demo-004-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Silent Signal follows a small town through one unusual season.",
+   "releaseInfo": "2010",
+   "runtime": "86 min",
+   "rank": 1
+  },
+  {
+   "id": "demo-005",
+   "type": "movie",
+   "name": "The Northern Orchard",
+   "genres": [
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "imdbRating": "6.6",
+   "poster": "res/demo/img/demo-005.png",
+   "background": "res/demo/img/demo-005-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Northern Orchard follows a small town through one unusual season.",
+   "releaseInfo": "2002",
+   "runtime": "149 min"
+  },
+  {
+   "id": "demo-006",
+   "type": "movie",
+   "name": "The Silent Kingdom",
+   "genres": [
+    "Thriller",
+    "Fantasy"
+   ],
+   "imdbRating": "8.5",
+   "poster": "res/demo/img/demo-006.png",
+   "background": "res/demo/img/demo-006-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Silent Kingdom follows a small town through one unusual season.",
+   "releaseInfo": "2003",
+   "runtime": "93 min",
+   "logo": "res/demo/img/demo-006-logo.png"
+  },
+  {
+   "id": "demo-007",
+   "type": "movie",
+   "name": "The Crimson Kingdom",
+   "genres": [
+    "Documentary",
+    "Adventure"
+   ],
+   "imdbRating": "5.9",
+   "poster": "res/demo/img/demo-007.png",
+   "background": "res/demo/img/demo-007-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Crimson Kingdom follows a small town through one unusual season.",
+   "releaseInfo": "2020",
+   "runtime": "88 min",
+   "badges": [
+    "Recently Added"
+   ],
+   "quote": "\"A joy to watch\" - Le Matin"
+  },
+  {
+   "id": "demo-008",
+   "type": "movie",
+   "name": "The Crimson Orchard",
+   "genres": [
+    "Family",
+    "Documentary"
+   ],
+   "imdbRating": "7.3",
+   "poster": "res/demo/img/demo-008.png",
+   "background": "res/demo/img/demo-008-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Crimson Orchard follows a small town through one unusual season.",
+   "releaseInfo": "2015",
+   "runtime": "134 min"
+  },
+  {
+   "id": "demo-009",
+   "type": "movie",
+   "name": "The Iron Archive",
+   "genres": [
+    "Romance",
+    "Family"
+   ],
+   "imdbRating": "6.8",
+   "poster": "res/demo/img/demo-009.png",
+   "background": "res/demo/img/demo-009-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Iron Archive follows a small town through one unusual season.",
+   "releaseInfo": "2005",
+   "runtime": "103 min",
+   "logo": "res/demo/img/demo-009-logo.png",
+   "rank": 3
+  },
+  {
+   "id": "demo-010",
+   "type": "movie",
+   "name": "The Distant Station",
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "imdbRating": "7.6",
+   "poster": "res/demo/img/demo-010.png",
+   "background": "res/demo/img/demo-010-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Distant Station follows a small town through one unusual season.",
+   "releaseInfo": "2014",
+   "runtime": "143 min",
+   "badges": [
+    "Recently Added"
+   ],
+   "quote": "\"A joy to watch\" - The Courier"
+  },
+  {
+   "id": "demo-011",
+   "type": "movie",
+   "name": "The Last Archive",
+   "genres": [
+    "Romance",
+    "Thriller"
+   ],
+   "imdbRating": "7.8",
+   "poster": "res/demo/img/demo-011.png",
+   "background": "res/demo/img/demo-011-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Last Archive follows a small town through one unusual season.",
+   "releaseInfo": "2000",
+   "runtime": "95 min",
+   "rank": 1,
+   "quote": "\"A joy to watch\" - Daily Post"
+  },
+  {
+   "id": "demo-012",
+   "type": "movie",
+   "name": "The Wandering Compass",
+   "genres": [
+    "Sci-Fi",
+    "Adventure"
+   ],
+   "imdbRating": "6.1",
+   "poster": "res/demo/img/demo-012.png",
+   "background": "res/demo/img/demo-012-bg.png",
+   "posterShape": "poster",
+   "description": "An original sci-fi tale: The Wandering Compass follows a small town through one unusual season.",
+   "releaseInfo": "2013",
+   "runtime": "133 min",
+   "logo": "res/demo/img/demo-012-logo.png",
+   "quote": "\"Quietly gripping\" - Daily Post"
+  },
+  {
+   "id": "demo-013",
+   "type": "movie",
+   "name": "The Glass Letters",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "imdbRating": "7.6",
+   "poster": "res/demo/img/demo-013.png",
+   "background": "res/demo/img/demo-013-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Glass Letters follows a small town through one unusual season.",
+   "releaseInfo": "2024",
+   "runtime": "120 min",
+   "logo": "res/demo/img/demo-013-logo.png",
+   "badges": [
+    "Recently Added"
+   ]
+  },
+  {
+   "id": "demo-014",
+   "type": "movie",
+   "name": "The Golden Tide",
+   "genres": [
+    "Adventure",
+    "Romance"
+   ],
+   "imdbRating": "7.6",
+   "poster": "res/demo/img/demo-014.png",
+   "background": "res/demo/img/demo-014-bg.png",
+   "posterShape": "poster",
+   "description": "An original adventure tale: The Golden Tide follows a small town through one unusual season.",
+   "releaseInfo": "2012",
+   "runtime": "88 min",
+   "logo": "res/demo/img/demo-014-logo.png"
+  },
+  {
+   "id": "demo-015",
+   "type": "movie",
+   "name": "The Hidden Harbor",
+   "genres": [
+    "Thriller",
+    "Romance"
+   ],
+   "imdbRating": "8.1",
+   "poster": "res/demo/img/demo-015.png",
+   "background": "res/demo/img/demo-015-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Hidden Harbor follows a small town through one unusual season.",
+   "releaseInfo": "2000",
+   "runtime": "87 min",
+   "logo": "res/demo/img/demo-015-logo.png",
+   "badges": [
+    "Recently Added"
+   ],
+   "quote": "\"Quietly gripping\" - Daily Post"
+  }
+ ]
+}

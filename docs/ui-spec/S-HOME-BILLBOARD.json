@@ -1,0 +1,153 @@
+{
+ "id": "S-HOME-BILLBOARD",
+ "frame": 150,
+ "group": [
+  "home-rows"
+ ],
+ "overlays": [
+  {
+   "frame": 150,
+   "boxes": [
+    "BillboardFrame",
+    "BillboardTitle",
+    "BillboardMeta",
+    "BillboardSynopsis",
+    "BillboardPlay",
+    "BillboardPlayIcon",
+    "BillboardPlayLabel",
+    "BillboardMore",
+    "BillboardMoreLabel",
+    "BillboardBadge",
+    "BillboardRowTitle",
+    "BillboardRowCard1"
+   ]
+  },
+  {
+   "frame": 221,
+   "boxes": [
+    "BillboardFrame",
+    "BillboardTitle",
+    "BillboardMeta",
+    "BillboardSynopsis",
+    "BillboardPlay",
+    "BillboardPlayIcon",
+    "BillboardPlayLabel",
+    "BillboardMore",
+    "BillboardMoreLabel",
+    "BillboardBadge",
+    "BillboardRowTitle",
+    "BillboardRowCard1"
+   ]
+  }
+ ],
+ "boxes": {
+  "BillboardFrame": [
+   67,
+   141,
+   1793,
+   771
+  ],
+  "BillboardTitle": [
+   99,
+   462,
+   540,
+   81
+  ],
+  "BillboardMeta": [
+   102,
+   582,
+   459,
+   21
+  ],
+  "BillboardSynopsis": [
+   102,
+   636,
+   684,
+   105
+  ],
+  "BillboardPlay": [
+   98,
+   792,
+   200,
+   84
+  ],
+  "BillboardPlayIcon": [
+   150,
+   822,
+   24,
+   27
+  ],
+  "BillboardPlayLabel": [
+   195,
+   822,
+   57,
+   27
+  ],
+  "BillboardMore": [
+   313,
+   792,
+   225,
+   84
+  ],
+  "BillboardMoreLabel": [
+   360,
+   825,
+   129,
+   21
+  ],
+  "BillboardBadge": [
+   1494,
+   834,
+   312,
+   30
+  ],
+  "BillboardRowTitle": [
+   75,
+   951,
+   294,
+   24
+  ],
+  "BillboardRowCard1": [
+   68,
+   999,
+   310,
+   81
+  ]
+ },
+ "colours": {
+  "BillboardPlayFill": "#FFFFFF",
+  "BillboardPlayText": "#0B0B0B",
+  "BillboardMoreFill": "#606162",
+  "BillboardMoreText": "#FFFFFF",
+  "BillboardFrameBorder": "#3D3C3F",
+  "BillboardBgTop": "#3C3A4C",
+  "BillboardBgBottom": "#090909",
+  "BillboardSynopsisText": "#F8F8F3",
+  "BillboardMetaText": "#EEEEEE",
+  "BillboardBadgeText": "#FFFFFF",
+  "BillboardRowTitleText": "#7E7C7D"
+ },
+ "values": {
+  "BillboardX": 67,
+  "BillboardY": 141,
+  "BillboardW": 1793,
+  "BillboardH": 771,
+  "BillboardRadius": 32,
+  "BillboardMetaSize": 24,
+  "BillboardMetaWeight": 700,
+  "BillboardSynopsisSize": 25,
+  "BillboardSynopsisWeight": 400,
+  "BillboardSynopsisLine": 39,
+  "BillboardButtonH": 84,
+  "BillboardPlayW": 200,
+  "BillboardMoreW": 225,
+  "BillboardButtonGap": 15,
+  "BillboardButtonRadius": 42,
+  "BillboardButtonSize": 27,
+  "BillboardButtonWeight": 500,
+  "BillboardBadgeSize": 22,
+  "BillboardBadgeWeight": 700,
+  "BillboardRowTitleSize": 32,
+  "BillboardRowPeekTop": 999
+ }
+}

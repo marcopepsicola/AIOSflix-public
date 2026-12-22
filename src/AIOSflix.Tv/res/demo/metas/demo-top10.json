@@ -1,0 +1,745 @@
+{
+ "metas": [
+  {
+   "id": "demo-106",
+   "type": "series",
+   "name": "The Hollow Compass",
+   "genres": [
+    "Fantasy",
+    "Adventure"
+   ],
+   "imdbRating": "6.2",
+   "poster": "res/demo/img/demo-106.png",
+   "background": "res/demo/img/demo-106-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Hollow Compass follows a small town through one unusual season.",
+   "releaseInfo": "2019-2023",
+   "runtime": "4 Seasons",
+   "videos": [
+    {
+     "id": "demo-106:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-106-bg.png",
+     "overview": "Season 1, episode 1 of The Hollow Compass."
+    },
+    {
+     "id": "demo-106:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-106-bg.png",
+     "overview": "Season 1, episode 2 of The Hollow Compass."
+    },
+    {
+     "id": "demo-106:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-106-bg.png",
+     "overview": "Season 1, episode 3 of The Hollow Compass."
+    },
+    {
+     "id": "demo-106:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-106-bg.png",
+     "overview": "Season 2, episode 1 of The Hollow Compass."
+    },
+    {
+     "id": "demo-106:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-106-bg.png",
+     "overview": "Season 2, episode 2 of The Hollow Compass."
+    },
+    {
+     "id": "demo-106:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-106-bg.png",
+     "overview": "Season 2, episode 3 of The Hollow Compass."
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "demo-107",
+   "type": "series",
+   "name": "The Last Orchard",
+   "genres": [
+    "Mystery",
+    "Fantasy"
+   ],
+   "imdbRating": "7.5",
+   "poster": "res/demo/img/demo-107.png",
+   "background": "res/demo/img/demo-107-bg.png",
+   "posterShape": "poster",
+   "description": "An original mystery tale: The Last Orchard follows a small town through one unusual season.",
+   "releaseInfo": "2010-2011",
+   "runtime": "1 Season",
+   "videos": [
+    {
+     "id": "demo-107:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-107-bg.png",
+     "overview": "Season 1, episode 1 of The Last Orchard."
+    },
+    {
+     "id": "demo-107:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-107-bg.png",
+     "overview": "Season 1, episode 2 of The Last Orchard."
+    },
+    {
+     "id": "demo-107:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-107-bg.png",
+     "overview": "Season 1, episode 3 of The Last Orchard."
+    },
+    {
+     "id": "demo-107:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-107-bg.png",
+     "overview": "Season 2, episode 1 of The Last Orchard."
+    },
+    {
+     "id": "demo-107:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-107-bg.png",
+     "overview": "Season 2, episode 2 of The Last Orchard."
+    },
+    {
+     "id": "demo-107:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-107-bg.png",
+     "overview": "Season 2, episode 3 of The Last Orchard."
+    }
+   ],
+   "rank": 2,
+   "quote": "\"Quietly gripping\" - Le Matin"
+  },
+  {
+   "id": "demo-108",
+   "type": "series",
+   "name": "The Paper Winter",
+   "genres": [
+    "Family",
+    "Sci-Fi"
+   ],
+   "imdbRating": "7.9",
+   "poster": "res/demo/img/demo-108.png",
+   "background": "res/demo/img/demo-108-bg.png",
+   "posterShape": "poster",
+   "description": "An original family tale: The Paper Winter follows a small town through one unusual season.",
+   "releaseInfo": "2017-2021",
+   "runtime": "4 Seasons",
+   "videos": [
+    {
+     "id": "demo-108:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-108-bg.png",
+     "overview": "Season 1, episode 1 of The Paper Winter."
+    },
+    {
+     "id": "demo-108:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-108-bg.png",
+     "overview": "Season 1, episode 2 of The Paper Winter."
+    },
+    {
+     "id": "demo-108:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-108-bg.png",
+     "overview": "Season 1, episode 3 of The Paper Winter."
+    },
+    {
+     "id": "demo-108:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-108-bg.png",
+     "overview": "Season 2, episode 1 of The Paper Winter."
+    },
+    {
+     "id": "demo-108:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-108-bg.png",
+     "overview": "Season 2, episode 2 of The Paper Winter."
+    },
+    {
+     "id": "demo-108:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-108-bg.png",
+     "overview": "Season 2, episode 3 of The Paper Winter."
+    }
+   ],
+   "logo": "res/demo/img/demo-108-logo.png",
+   "badges": [
+    "New Season"
+   ],
+   "rank": 3
+  },
+  {
+   "id": "demo-109",
+   "type": "series",
+   "name": "The Glass Summer",
+   "genres": [
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "imdbRating": "6.1",
+   "poster": "res/demo/img/demo-109.png",
+   "background": "res/demo/img/demo-109-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Glass Summer follows a small town through one unusual season.",
+   "releaseInfo": "2021-2024",
+   "runtime": "3 Seasons",
+   "videos": [
+    {
+     "id": "demo-109:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-109-bg.png",
+     "overview": "Season 1, episode 1 of The Glass Summer."
+    },
+    {
+     "id": "demo-109:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-109-bg.png",
+     "overview": "Season 1, episode 2 of The Glass Summer."
+    },
+    {
+     "id": "demo-109:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-109-bg.png",
+     "overview": "Season 1, episode 3 of The Glass Summer."
+    },
+    {
+     "id": "demo-109:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-109-bg.png",
+     "overview": "Season 2, episode 1 of The Glass Summer."
+    },
+    {
+     "id": "demo-109:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-109-bg.png",
+     "overview": "Season 2, episode 2 of The Glass Summer."
+    },
+    {
+     "id": "demo-109:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-109-bg.png",
+     "overview": "Season 2, episode 3 of The Glass Summer."
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "id": "demo-110",
+   "type": "series",
+   "name": "The Distant Letters",
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ],
+   "imdbRating": "7.9",
+   "poster": "res/demo/img/demo-110.png",
+   "background": "res/demo/img/demo-110-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Distant Letters follows a small town through one unusual season.",
+   "releaseInfo": "2017-2021",
+   "runtime": "4 Seasons",
+   "videos": [
+    {
+     "id": "demo-110:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-110-bg.png",
+     "overview": "Season 1, episode 1 of The Distant Letters."
+    },
+    {
+     "id": "demo-110:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-110-bg.png",
+     "overview": "Season 1, episode 2 of The Distant Letters."
+    },
+    {
+     "id": "demo-110:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-110-bg.png",
+     "overview": "Season 1, episode 3 of The Distant Letters."
+    },
+    {
+     "id": "demo-110:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-110-bg.png",
+     "overview": "Season 2, episode 1 of The Distant Letters."
+    },
+    {
+     "id": "demo-110:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-110-bg.png",
+     "overview": "Season 2, episode 2 of The Distant Letters."
+    },
+    {
+     "id": "demo-110:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-110-bg.png",
+     "overview": "Season 2, episode 3 of The Distant Letters."
+    }
+   ],
+   "rank": 5,
+   "quote": "\"Wonderfully strange\" - Le Matin"
+  },
+  {
+   "id": "demo-111",
+   "type": "series",
+   "name": "The Copper Letters",
+   "genres": [
+    "Sci-Fi",
+    "Comedy"
+   ],
+   "imdbRating": "6.3",
+   "poster": "res/demo/img/demo-111.png",
+   "background": "res/demo/img/demo-111-bg.png",
+   "posterShape": "poster",
+   "description": "An original sci-fi tale: The Copper Letters follows a small town through one unusual season.",
+   "releaseInfo": "2023-2028",
+   "runtime": "5 Seasons",
+   "videos": [
+    {
+     "id": "demo-111:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-111-bg.png",
+     "overview": "Season 1, episode 1 of The Copper Letters."
+    },
+    {
+     "id": "demo-111:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-111-bg.png",
+     "overview": "Season 1, episode 2 of The Copper Letters."
+    },
+    {
+     "id": "demo-111:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-111-bg.png",
+     "overview": "Season 1, episode 3 of The Copper Letters."
+    },
+    {
+     "id": "demo-111:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-111-bg.png",
+     "overview": "Season 2, episode 1 of The Copper Letters."
+    },
+    {
+     "id": "demo-111:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-111-bg.png",
+     "overview": "Season 2, episode 2 of The Copper Letters."
+    },
+    {
+     "id": "demo-111:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-111-bg.png",
+     "overview": "Season 2, episode 3 of The Copper Letters."
+    }
+   ],
+   "badges": [
+    "New Season"
+   ],
+   "rank": 6
+  },
+  {
+   "id": "demo-112",
+   "type": "series",
+   "name": "The Wandering Signal",
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "imdbRating": "6.1",
+   "poster": "res/demo/img/demo-112.png",
+   "background": "res/demo/img/demo-112-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Wandering Signal follows a small town through one unusual season.",
+   "releaseInfo": "2010-2013",
+   "runtime": "3 Seasons",
+   "videos": [
+    {
+     "id": "demo-112:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-112-bg.png",
+     "overview": "Season 1, episode 1 of The Wandering Signal."
+    },
+    {
+     "id": "demo-112:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-112-bg.png",
+     "overview": "Season 1, episode 2 of The Wandering Signal."
+    },
+    {
+     "id": "demo-112:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-112-bg.png",
+     "overview": "Season 1, episode 3 of The Wandering Signal."
+    },
+    {
+     "id": "demo-112:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-112-bg.png",
+     "overview": "Season 2, episode 1 of The Wandering Signal."
+    },
+    {
+     "id": "demo-112:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-112-bg.png",
+     "overview": "Season 2, episode 2 of The Wandering Signal."
+    },
+    {
+     "id": "demo-112:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-112-bg.png",
+     "overview": "Season 2, episode 3 of The Wandering Signal."
+    }
+   ],
+   "logo": "res/demo/img/demo-112-logo.png",
+   "rank": 7
+  },
+  {
+   "id": "demo-113",
+   "type": "series",
+   "name": "The Northern Archive",
+   "genres": [
+    "Thriller",
+    "Documentary"
+   ],
+   "imdbRating": "8.8",
+   "poster": "res/demo/img/demo-113.png",
+   "background": "res/demo/img/demo-113-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Northern Archive follows a small town through one unusual season.",
+   "releaseInfo": "2021-2025",
+   "runtime": "4 Seasons",
+   "videos": [
+    {
+     "id": "demo-113:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-113-bg.png",
+     "overview": "Season 1, episode 1 of The Northern Archive."
+    },
+    {
+     "id": "demo-113:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-113-bg.png",
+     "overview": "Season 1, episode 2 of The Northern Archive."
+    },
+    {
+     "id": "demo-113:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-113-bg.png",
+     "overview": "Season 1, episode 3 of The Northern Archive."
+    },
+    {
+     "id": "demo-113:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-113-bg.png",
+     "overview": "Season 2, episode 1 of The Northern Archive."
+    },
+    {
+     "id": "demo-113:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-113-bg.png",
+     "overview": "Season 2, episode 2 of The Northern Archive."
+    },
+    {
+     "id": "demo-113:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-113-bg.png",
+     "overview": "Season 2, episode 3 of The Northern Archive."
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "id": "demo-114",
+   "type": "series",
+   "name": "The Golden Station",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "imdbRating": "6.5",
+   "poster": "res/demo/img/demo-114.png",
+   "background": "res/demo/img/demo-114-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Golden Station follows a small town through one unusual season.",
+   "releaseInfo": "2019-2021",
+   "runtime": "2 Seasons",
+   "videos": [
+    {
+     "id": "demo-114:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-114-bg.png",
+     "overview": "Season 1, episode 1 of The Golden Station."
+    },
+    {
+     "id": "demo-114:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-114-bg.png",
+     "overview": "Season 1, episode 2 of The Golden Station."
+    },
+    {
+     "id": "demo-114:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-114-bg.png",
+     "overview": "Season 1, episode 3 of The Golden Station."
+    },
+    {
+     "id": "demo-114:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-114-bg.png",
+     "overview": "Season 2, episode 1 of The Golden Station."
+    },
+    {
+     "id": "demo-114:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-114-bg.png",
+     "overview": "Season 2, episode 2 of The Golden Station."
+    },
+    {
+     "id": "demo-114:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-114-bg.png",
+     "overview": "Season 2, episode 3 of The Golden Station."
+    }
+   ],
+   "logo": "res/demo/img/demo-114-logo.png",
+   "rank": 9
+  },
+  {
+   "id": "demo-115",
+   "type": "series",
+   "name": "The Iron Mirror",
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "imdbRating": "6.5",
+   "poster": "res/demo/img/demo-115.png",
+   "background": "res/demo/img/demo-115-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Iron Mirror follows a small town through one unusual season.",
+   "releaseInfo": "2015-2019",
+   "runtime": "4 Seasons",
+   "videos": [
+    {
+     "id": "demo-115:1:1",
+     "season": 1,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2021-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-115-bg.png",
+     "overview": "Season 1, episode 1 of The Iron Mirror."
+    },
+    {
+     "id": "demo-115:1:2",
+     "season": 1,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2021-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-115-bg.png",
+     "overview": "Season 1, episode 2 of The Iron Mirror."
+    },
+    {
+     "id": "demo-115:1:3",
+     "season": 1,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2021-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-115-bg.png",
+     "overview": "Season 1, episode 3 of The Iron Mirror."
+    },
+    {
+     "id": "demo-115:2:1",
+     "season": 2,
+     "episode": 1,
+     "title": "Episode 1",
+     "released": "2022-01-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-115-bg.png",
+     "overview": "Season 2, episode 1 of The Iron Mirror."
+    },
+    {
+     "id": "demo-115:2:2",
+     "season": 2,
+     "episode": 2,
+     "title": "Episode 2",
+     "released": "2022-02-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-115-bg.png",
+     "overview": "Season 2, episode 2 of The Iron Mirror."
+    },
+    {
+     "id": "demo-115:2:3",
+     "season": 2,
+     "episode": 3,
+     "title": "Episode 3",
+     "released": "2022-03-01T00:00:00.000Z",
+     "thumbnail": "res/demo/img/demo-115-bg.png",
+     "overview": "Season 2, episode 3 of The Iron Mirror."
+    }
+   ],
+   "rank": 10
+  }
+ ]
+}

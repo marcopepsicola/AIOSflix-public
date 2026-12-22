@@ -1,0 +1,16 @@
+<Project Sdk="Tizen.NET.Sdk/1.2.1">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>tizen80</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AIOSflix.Core\AIOSflix.Core.csproj" />
+  </ItemGroup>
+  <Target Name="CopyTpkToDist" AfterTargets="TizenPackage" Condition="'$(Configuration)' == 'Release'">
+    <ItemGroup>
+      <TpkFiles Include="$(OutDir)*.tpk" />
+    </ItemGroup>
+    <Copy SourceFiles="@(TpkFiles)" DestinationFiles="$(MSBuildThisFileDirectory)..\..\dist\AIOSflix.tpk" />
+  </Target>
+</Project>

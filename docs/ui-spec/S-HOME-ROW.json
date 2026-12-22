@@ -1,0 +1,359 @@
+{
+ "id": "S-HOME-ROW",
+ "frame": 300,
+ "group": [
+  "home-rows"
+ ],
+ "overlays": [
+  {
+   "frame": 300,
+   "boxes": [
+    "Card",
+    "Poster1",
+    "Poster2",
+    "PeekPoster1",
+    "PeekPoster2",
+    "RowTitleA",
+    "PeekTitleA",
+    "MetaA",
+    "SynopsisA",
+    "PillNewSeason",
+    "PillRankA",
+    "IconNewSeason",
+    "IconRankA",
+    "MarkA",
+    "TitleArtA"
+   ]
+  },
+  {
+   "frame": 330,
+   "boxes": [
+    "Card",
+    "Poster1",
+    "Poster2",
+    "PeekPoster1",
+    "PeekPoster2",
+    "RowTitleA",
+    "PeekTitleA",
+    "MetaA",
+    "SynopsisA",
+    "PillNewSeason",
+    "PillRankA",
+    "IconNewSeason",
+    "IconRankA",
+    "MarkA",
+    "TitleArtA"
+   ]
+  },
+  {
+   "frame": 700,
+   "boxes": [
+    "Card",
+    "Poster1",
+    "Poster2",
+    "PeekPoster1",
+    "PeekPoster2",
+    "RowTitleB",
+    "PeekTitleB",
+    "MetaB",
+    "SynopsisB",
+    "PillRecentlyAdded",
+    "PillRankB",
+    "MarkB",
+    "TitleArtB"
+   ]
+  },
+  {
+   "frame": 720,
+   "boxes": [
+    "Card",
+    "Poster1",
+    "Poster2",
+    "PeekPoster1",
+    "PeekPoster2",
+    "RowTitleB",
+    "PeekTitleB",
+    "MetaB",
+    "SynopsisB",
+    "PillRecentlyAdded",
+    "PillRankB",
+    "MarkB",
+    "TitleArtB"
+   ]
+  },
+  {
+   "frame": 1600,
+   "boxes": [
+    "Card",
+    "Poster1",
+    "Poster2",
+    "PeekPoster1",
+    "PeekPoster2",
+    "RowTitleC",
+    "MetaC",
+    "SynopsisC",
+    "PillQuote",
+    "MarkC",
+    "TitleArtC"
+   ]
+  },
+  {
+   "frame": 1606,
+   "boxes": [
+    "Card",
+    "Poster1",
+    "Poster2",
+    "PeekPoster1",
+    "PeekPoster2",
+    "RowTitleC",
+    "MetaC",
+    "SynopsisC",
+    "PillQuote",
+    "MarkC",
+    "TitleArtC"
+   ]
+  }
+ ],
+ "boxes": {
+  "Card": [
+   64,
+   198,
+   908,
+   512
+  ],
+  "Poster1": [
+   988,
+   200,
+   311,
+   505
+  ],
+  "Poster2": [
+   1317,
+   200,
+   311,
+   505
+  ],
+  "PeekPoster1": [
+   67,
+   998,
+   312,
+   82
+  ],
+  "PeekPoster2": [
+   396,
+   998,
+   311,
+   82
+  ],
+  "RowTitleA": [
+   72,
+   153,
+   297,
+   24
+  ],
+  "PeekTitleA": [
+   72,
+   948,
+   357,
+   30
+  ],
+  "MetaA": [
+   72,
+   732,
+   459,
+   24
+  ],
+  "SynopsisA": [
+   72,
+   777,
+   984,
+   102
+  ],
+  "PillNewSeason": [
+   532,
+   629,
+   187,
+   54
+  ],
+  "PillRankA": [
+   731,
+   629,
+   218,
+   54
+  ],
+  "IconNewSeason": [
+   546,
+   642,
+   30,
+   27
+  ],
+  "IconRankA": [
+   750,
+   642,
+   27,
+   27
+  ],
+  "MarkA": [
+   84,
+   563,
+   96,
+   23
+  ],
+  "TitleArtA": [
+   87,
+   591,
+   237,
+   90
+  ],
+  "RowTitleB": [
+   72,
+   150,
+   357,
+   33
+  ],
+  "PeekTitleB": [
+   72,
+   948,
+   519,
+   30
+  ],
+  "MetaB": [
+   72,
+   729,
+   582,
+   24
+  ],
+  "SynopsisB": [
+   72,
+   774,
+   993,
+   99
+  ],
+  "PillRecentlyAdded": [
+   492,
+   629,
+   226,
+   54
+  ],
+  "PillRankB": [
+   725,
+   629,
+   224,
+   54
+  ],
+  "MarkB": [
+   84,
+   548,
+   93,
+   24
+  ],
+  "TitleArtB": [
+   87,
+   579,
+   138,
+   99
+  ],
+  "RowTitleC": [
+   72,
+   153,
+   204,
+   24
+  ],
+  "MetaC": [
+   72,
+   732,
+   489,
+   24
+  ],
+  "SynopsisC": [
+   72,
+   774,
+   936,
+   102
+  ],
+  "PillQuote": [
+   523,
+   629,
+   426,
+   54
+  ],
+  "MarkC": [
+   84,
+   605,
+   93,
+   24
+  ],
+  "TitleArtC": [
+   87,
+   636,
+   237,
+   42
+  ]
+ },
+ "colours": {
+  "PageBg": "#060606",
+  "RowTitle": "#FFFFFF",
+  "PeekTitle": "#808080",
+  "CardBorder": "#E6E6E6",
+  "Meta": "#FFFFFF",
+  "MetaSepDot": "#808080",
+  "Synopsis": "#B3B3B3",
+  "BadgePill": "#B3000000",
+  "BadgeText": "#FFFFFF",
+  "SeriesText": "#999999",
+  "SeriesN": "#E50914"
+ },
+ "values": {
+  "RowTitleSize": 32,
+  "RowTitleWeight": 700,
+  "RowTitleX": 72,
+  "RowTitleCapTop": 152,
+  "PeekTitleCapTop": 948,
+  "RowPitch": 797,
+  "CardBorder": 4,
+  "CardRadius": 14,
+  "CardImageRadius": 10,
+  "PosterRadius": 10,
+  "PosterW": 311,
+  "PosterH": 505,
+  "PosterGap": 18,
+  "PosterPitch": 329,
+  "FocusSlotW": 902,
+  "FocusScaleXx100": 290,
+  "FocusScaleYx100": 100,
+  "BorderOutset": 3,
+  "PeekPosterTop": 998,
+  "RowLeft": 67,
+  "TitleArtInsetX": 23,
+  "TitleArtBottomInset": 28,
+  "MarkNW": 16,
+  "MarkNH": 24,
+  "MarkSeriesSize": 12,
+  "MarkGapToArt": 6,
+  "BadgeH": 54,
+  "BadgeRadius": 8,
+  "BadgeGap": 12,
+  "BadgePadX": 14,
+  "BadgeIconSize": 27,
+  "BadgeIconGap": 10,
+  "BadgeTextSize": 20,
+  "BadgeTextWeight": 700,
+  "BadgeRightInset": 20,
+  "BadgeBottomInset": 26,
+  "MetaSize": 24,
+  "MetaWeight": 500,
+  "MetaCapTop": 734,
+  "MetaBaseline": 751,
+  "MetaDot": 6,
+  "MetaGap": 15,
+  "MetaCcW": 30,
+  "MetaCcH": 24,
+  "SynopsisSize": 28,
+  "SynopsisWeight": 400,
+  "SynopsisLine": 39,
+  "SynopsisMaxLines": 3,
+  "SynopsisW": 1000,
+  "SynopsisCapTop": 776,
+  "SynopsisBaseline": 797
+ }
+}

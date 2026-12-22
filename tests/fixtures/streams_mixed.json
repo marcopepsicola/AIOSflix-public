@@ -1,0 +1,8 @@
+{"streams":[
+{"name":"HTTP","description":"d1","url":"https://cdn.example.test/v.mkv","futureField":{"x":1},"behaviorHints":{"notWebReady":true,"bingeGroup":"bg1","videoHash":"abc123","videoSize":1234567890,"filename":"My File.mkv","proxyHeaders":{"request":{"User-Agent":"UA-X","Cookie":"c=1"},"response":{"X":"y"}}}},
+{"name":"P2P","infoHash":"0123456789abcdef0123456789abcdef01234567","fileIdx":3},
+{"name":"YT","ytId":"abcDEF12345"},
+{"name":"Ext","externalUrl":"https://web.example.test/open"},
+{"name":"Err","description":"bad","streamData":{"type":"error","error":{"title":"Provider down","description":"x"}}},
+{"name":"Stat","externalUrl":"https://stats.example.test/","streamData":{"type":"statistic"}}
+]}

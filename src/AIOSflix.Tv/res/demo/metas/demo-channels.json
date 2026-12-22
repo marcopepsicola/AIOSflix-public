@@ -1,0 +1,274 @@
+{
+ "metas": [
+  {
+   "id": "demo-091",
+   "type": "channel",
+   "name": "The Velvet Tide",
+   "genres": [
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "imdbRating": "5.5",
+   "poster": "res/demo/img/demo-091.png",
+   "background": "res/demo/img/demo-091-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Velvet Tide follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "badges": [
+    "Recently Added"
+   ]
+  },
+  {
+   "id": "demo-092",
+   "type": "channel",
+   "name": "The Glass Winter",
+   "genres": [
+    "Thriller",
+    "Comedy"
+   ],
+   "imdbRating": "8.1",
+   "poster": "res/demo/img/demo-092.png",
+   "background": "res/demo/img/demo-092-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Glass Winter follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "logo": "res/demo/img/demo-092-logo.png"
+  },
+  {
+   "id": "demo-093",
+   "type": "channel",
+   "name": "The Midnight Station",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "imdbRating": "6.2",
+   "poster": "res/demo/img/demo-093.png",
+   "background": "res/demo/img/demo-093-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Midnight Station follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "badges": [
+    "Recently Added"
+   ],
+   "rank": 6,
+   "quote": "\"Quietly gripping\" - Le Matin"
+  },
+  {
+   "id": "demo-094",
+   "type": "channel",
+   "name": "The Silent Summer",
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "imdbRating": "6.6",
+   "poster": "res/demo/img/demo-094.png",
+   "background": "res/demo/img/demo-094-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Silent Summer follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7"
+  },
+  {
+   "id": "demo-095",
+   "type": "channel",
+   "name": "The Silent Mirror",
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "imdbRating": "9.2",
+   "poster": "res/demo/img/demo-095.png",
+   "background": "res/demo/img/demo-095-bg.png",
+   "posterShape": "poster",
+   "description": "An original fantasy tale: The Silent Mirror follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "badges": [
+    "Recently Added"
+   ],
+   "quote": "\"A joy to watch\" - Le Matin"
+  },
+  {
+   "id": "demo-096",
+   "type": "channel",
+   "name": "The Paper Signal",
+   "genres": [
+    "Documentary",
+    "Comedy"
+   ],
+   "imdbRating": "7.7",
+   "poster": "res/demo/img/demo-096.png",
+   "background": "res/demo/img/demo-096-bg.png",
+   "posterShape": "poster",
+   "description": "An original documentary tale: The Paper Signal follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "logo": "res/demo/img/demo-096-logo.png"
+  },
+  {
+   "id": "demo-097",
+   "type": "channel",
+   "name": "The Velvet Bridge",
+   "genres": [
+    "Thriller",
+    "Comedy"
+   ],
+   "imdbRating": "8.1",
+   "poster": "res/demo/img/demo-097.png",
+   "background": "res/demo/img/demo-097-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Velvet Bridge follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7"
+  },
+  {
+   "id": "demo-098",
+   "type": "channel",
+   "name": "The Last Summer",
+   "genres": [
+    "Romance",
+    "Mystery"
+   ],
+   "imdbRating": "5.6",
+   "poster": "res/demo/img/demo-098.png",
+   "background": "res/demo/img/demo-098-bg.png",
+   "posterShape": "poster",
+   "description": "An original romance tale: The Last Summer follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "logo": "res/demo/img/demo-098-logo.png"
+  },
+  {
+   "id": "demo-099",
+   "type": "channel",
+   "name": "The Paper Garden",
+   "genres": [
+    "Sci-Fi",
+    "Mystery"
+   ],
+   "imdbRating": "6.8",
+   "poster": "res/demo/img/demo-099.png",
+   "background": "res/demo/img/demo-099-bg.png",
+   "posterShape": "poster",
+   "description": "An original sci-fi tale: The Paper Garden follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "logo": "res/demo/img/demo-099-logo.png",
+   "rank": 2
+  },
+  {
+   "id": "demo-100",
+   "type": "channel",
+   "name": "The Hidden Archive",
+   "genres": [
+    "Drama",
+    "Adventure"
+   ],
+   "imdbRating": "8.3",
+   "poster": "res/demo/img/demo-100.png",
+   "background": "res/demo/img/demo-100-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Hidden Archive follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "rank": 8
+  },
+  {
+   "id": "demo-101",
+   "type": "channel",
+   "name": "The Hidden Compass",
+   "genres": [
+    "Comedy",
+    "Documentary"
+   ],
+   "imdbRating": "8.1",
+   "poster": "res/demo/img/demo-101.png",
+   "background": "res/demo/img/demo-101-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Hidden Compass follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "quote": "\"Tender and hilarious\" - Daily Post"
+  },
+  {
+   "id": "demo-102",
+   "type": "channel",
+   "name": "The Hollow Garden",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "imdbRating": "7.0",
+   "poster": "res/demo/img/demo-102.png",
+   "background": "res/demo/img/demo-102-bg.png",
+   "posterShape": "poster",
+   "description": "An original adventure tale: The Hollow Garden follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "logo": "res/demo/img/demo-102-logo.png",
+   "badges": [
+    "Recently Added"
+   ]
+  },
+  {
+   "id": "demo-103",
+   "type": "channel",
+   "name": "The Hidden Kingdom",
+   "genres": [
+    "Comedy",
+    "Adventure"
+   ],
+   "imdbRating": "8.9",
+   "poster": "res/demo/img/demo-103.png",
+   "background": "res/demo/img/demo-103-bg.png",
+   "posterShape": "poster",
+   "description": "An original comedy tale: The Hidden Kingdom follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "logo": "res/demo/img/demo-103-logo.png"
+  },
+  {
+   "id": "demo-104",
+   "type": "channel",
+   "name": "The Iron Garden",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "imdbRating": "5.9",
+   "poster": "res/demo/img/demo-104.png",
+   "background": "res/demo/img/demo-104-bg.png",
+   "posterShape": "poster",
+   "description": "An original drama tale: The Iron Garden follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "badges": [
+    "Recently Added"
+   ],
+   "quote": "\"Quietly gripping\" - The Courier"
+  },
+  {
+   "id": "demo-105",
+   "type": "channel",
+   "name": "The Hidden Letters",
+   "genres": [
+    "Thriller",
+    "Sci-Fi"
+   ],
+   "imdbRating": "6.4",
+   "poster": "res/demo/img/demo-105.png",
+   "background": "res/demo/img/demo-105-bg.png",
+   "posterShape": "poster",
+   "description": "An original thriller tale: The Hidden Letters follows a small town through one unusual season.",
+   "releaseInfo": "Live",
+   "runtime": "24/7",
+   "logo": "res/demo/img/demo-105-logo.png",
+   "rank": 8
+  }
+ ]
+}
